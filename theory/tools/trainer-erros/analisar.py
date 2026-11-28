@@ -39,9 +39,10 @@ novas = ["erro_tipo", "faixa_stack", "familia_mao", "spot"]
 cols = [c for c in rows[0].keys() if c not in novas]
 for r in rows:
     cen = r["cenario"]
-    eff = min(float(r["hero_bb"]), float(r["vilao_bb"])) if r["vilao_bb"] else float(r["hero_bb"])
+    nums = [float(x) for x in (r["hero_bb"], r["vilao_bb"]) if x]
+    eff = min(nums) if nums else None
     r["erro_tipo"] = f'{acao(r["minha_acao"], cen)}>{acao(r["acao_certa"], cen)}'
-    r["faixa_stack"] = faixa(eff)
+    r["faixa_stack"] = faixa(eff) if eff is not None else "n/d"
     r["familia_mao"] = familia(r["mao"])
     vs = f' vs {r["vilao_pos"]}' if r["vilao_pos"] else ""
     r["spot"] = f'{r["hero_pos"]}{vs} | {cen} | {r["faixa_stack"]}'
