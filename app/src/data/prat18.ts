@@ -553,13 +553,6 @@ const variacoes18: SituacaoRiver[] = [
     true,
     [
       [
-        "v9-2",
-        ["8h", "3h"],
-        "B25",
-        "Second pair",
-        "com sequência de low cards, second pair aposta B25.",
-      ],
-      [
         "v9-3",
         ["Qd", "8c"],
         "B25",
