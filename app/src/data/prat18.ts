@@ -1247,6 +1247,17 @@ const coach18: SituacaoRiver[] = [
     "Air sem blocker",
     "river de flush: sem blocker para apostar alto, os outros blefes elegíveis usam o size baixo, B25. Não exigir blocker para o blefe baixo."
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 29/11/2026: RNG 1 a 50 aposta B70, 51 a 100 dá check.
+  coach(
+    "u1-ultimo-par",
+    "Flush",
+    ["Tc", "9d", "8c", "Td", "Qc"],
+    ["Kd", "8d"],
+    "B70",
+    "Último par com sequência e flush possíveis",
+    "quatro cartas para a sequência no river com flush possível: o último par ou pocket abaixo dele blefa B70 em 50%. Com RNG de 1 a 50, B70. De 51 a 100, check.",
+    { ate: 50, acao: "B70", senao: "CHECK" }
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
