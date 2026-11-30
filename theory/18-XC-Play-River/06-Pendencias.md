@@ -42,7 +42,7 @@ A linha "B40 Valor" está em branco no TXT.
 Na mão 5 (J-6-3, turn T, river Q), o instrutor fala em pote para dois pares e B25 para J-x. O guideline de high card no river usa B40 e B70.
 
 **Falta saber (coach):** se a mão 5 segue os sizes B40 e B70.
-**Status:** aberta.
+**Status:** aberta. Enquanto isso, as 10 mãos desse board saíram da prática (a mão 5 e as variações com 6-x, dois pares e J-x), porque a resposta depende do conflito entre o B25 e pote da fala e o B40 e B70 do guideline.
 
 ---
 
