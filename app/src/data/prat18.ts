@@ -592,16 +592,16 @@ const variacoes18: SituacaoRiver[] = [
       [
         "v7-2",
         ["Qs", "4h"],
-        "B25",
-        "Second pair",
-        "correção final do professor: second pairs sempre usam o menor size da situação (B25).",
+        "B100",
+        "Q-x",
+        "no high card no turn o BTN está capado e o range dele se concentra em 66, 77, 99, TT e JJ: o Q-x é forte o bastante para fazer pote.",
       ],
       [
         "v7-3",
         ["Qh", "6c"],
-        "B25",
-        "Second pair",
-        "correção final do professor: second pairs sempre usam o menor size da situação (B25).",
+        "B100",
+        "Q-x",
+        "no high card no turn o BTN está capado e o range dele se concentra em 66, 77, 99, TT e JJ: o Q-x é forte o bastante para fazer pote.",
       ],
       [
         "v7-4",
@@ -636,16 +636,16 @@ const variacoes18: SituacaoRiver[] = [
       [
         "v8-2",
         ["Qs", "4h"],
-        "B25",
-        "Second pair",
-        "correção final do professor: second pairs sempre usam o menor size da situação (B25), qualquer kicker.",
+        "B70",
+        "Q-x",
+        "na mudança de nuts no river o BTN ainda tem mais mãos que acertaram: o size alto desce para B70, para o valor continuar sendo pago.",
       ],
       [
         "v8-3",
         ["Qh", "6c"],
-        "B25",
-        "Second pair",
-        "correção final do professor: second pairs sempre usam o menor size da situação (B25).",
+        "B70",
+        "Q-x",
+        "na mudança de nuts no river o BTN ainda tem mais mãos que acertaram: o size alto desce para B70, para o valor continuar sendo pago.",
       ],
       [
         "v8-4",
@@ -1539,10 +1539,10 @@ export const situacoes18: SituacaoRiver[] = [
       tipo: "High card no turn",
       board: ["Qd", "5c", "2h", "Ks", "8d"],
       hero: ["Qc", "9h"],
-      certa: "B25",
-      classe: "Second pair com high card no turn",
+      certa: "B100",
+      classe: "Q-x com high card no turn",
       porque:
-        "correção final do professor: second pairs sempre usam o menor size da situação (B25), qualquer kicker e mesmo com draws bustados.",
+        "no high card no turn o BTN está capado e o range dele se concentra em 66, 77, 99, TT e JJ: o Q-x é forte o bastante para fazer pote.",
       ilustrativo: true,
     },
     1 / 3
@@ -1553,10 +1553,10 @@ export const situacoes18: SituacaoRiver[] = [
       tipo: "High card no river",
       board: ["Qd", "5c", "2h", "8s", "Kd"],
       hero: ["Qc", "9h"],
-      certa: "B25",
-      classe: "Second pair com high card no river",
+      certa: "B70",
+      classe: "Q-x com high card no river",
       porque:
-        "correção final do professor: second pairs sempre usam o menor size da situação (B25), qualquer kicker e mesmo com draws bustados.",
+        "na mudança de nuts no river o BTN ainda tem mais mãos que acertaram: o size alto desce para B70, para o valor continuar sendo pago.",
       ilustrativo: true,
     },
     1 / 3
