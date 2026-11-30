@@ -351,6 +351,53 @@ export const BOARDS_BB: BoardBBTreino[] = [
     estrategia: "range",
     grupo: "Range",
   },
+  {
+    id: "aa2",
+    nome: "A-A-2, dobrado seco",
+    board: ["As", "Ah", "2s"],
+    size: "B25",
+    estrategia: "range",
+    grupo: "Range",
+    freq: 100,
+  },
+  {
+    id: "kt5fd",
+    nome: "K-T-5, com flush draw",
+    board: ["Kc", "5c", "Ts"],
+    size: "B70",
+    estrategia: "split70",
+    grupo: "B70",
+  },
+  {
+    id: "q98",
+    nome: "Q-9-8, com seguida possível",
+    board: ["Qd", "9c", "8h"],
+    size: "B40",
+    estrategia: "split40",
+    grupo: "B40",
+    criterio:
+      "Com seguida possível no range offsuit de check/call do SB (como QJo em KT9): split B40.",
+  },
+  {
+    id: "k72",
+    nome: "K-7-2, high card",
+    board: ["2s", "7d", "Kd"],
+    size: "B25",
+    estrategia: "split25",
+    grupo: "B25",
+    criterio:
+      "Uma carta alta e duas baixas (abaixo do 8x, que o SB quase não defende offsuit): size baixo, muito thin value, B25.",
+  },
+  {
+    id: "874m",
+    nome: "8-7-4, monotone",
+    board: ["4s", "8s", "7s"],
+    size: "B25",
+    estrategia: "split25",
+    img1: "mono",
+    grupo: "B25",
+    monotone: true,
+  },
 ]
 
 const R = "23456789TJQKA"
