@@ -415,61 +415,6 @@ const variacoes18: SituacaoRiver[] = [
       "o 9 é carta que o BTN blefa: o 4-9 é péssimo call.",
     ],
   ]),
-  // Mão 5 (J-6-3-T-Q): a dama é carta que o BTN overblefa.
-  ...lote(
-    "High card no river",
-    ["Jh", "6s", "3s", "Td", "Qc"],
-    0.25,
-    40,
-    false,
-    [
-      [
-        "v5-c1",
-        ["8c", "6h"],
-        "CHECKCALL",
-        "6-x",
-        "o 6-x desbloqueia os bluffs do BTN e paga em frequência muito alta.",
-      ],
-      [
-        "v5-c2",
-        ["6d", "4c"],
-        "CHECKCALL",
-        "6-x",
-        "o 6-x desbloqueia os bluffs do BTN e paga em frequência muito alta.",
-      ],
-      [
-        "v5-c3",
-        ["7c", "6h"],
-        "CHECKCALL",
-        "6-x",
-        "há bluffs naturais antes dele, então o 6-x não aposta e paga.",
-      ],
-      [
-        "v5-d1",
-        ["Jc", "6c"],
-        "B100",
-        "Dois pares",
-        "dois pares apostam em pote.",
-      ],
-      [
-        "v5-d2",
-        ["Js", "6h"],
-        "B100",
-        "Dois pares",
-        "dois pares apostam em pote.",
-      ],
-      [
-        "v5-d3",
-        ["Jd", "3d"],
-        "B100",
-        "Dois pares",
-        "dois pares apostam em pote.",
-      ],
-      ["v5-j1", ["Jc", "7c"], "B25", "J-x", "o J-x aposta B25."],
-      ["v5-j2", ["Jd", "2d"], "B25", "J-x", "o J-x aposta B25."],
-      ["v5-j3", ["Js", "4d"], "B25", "J-x", "o J-x aposta B25."],
-    ]
-  ),
   // Mão 6 (J-6-T-3-5): blank. Os J-x vão all-in com 18bb, e o botão de all-in não existe aqui.
   ...lote("Blank", ["Jh", "6d", "Ts", "3c", "5c"], 1 / 3, 18, false, [
     [
@@ -1477,19 +1422,6 @@ export const situacoes18: SituacaoRiver[] = [
         "o Q-8 extrai de 55 a TT e de A high, então aposta baixo. Os J-x vão no pote. Na dobra simples o top pair usa o size baixo, B25. O B40 também serve, como na aula.",
     },
     0.5
-  ),
-  primeira(
-    {
-      id: "x5-96",
-      tipo: "High card no river",
-      board: ["Jh", "6s", "3s", "Td", "Qc"],
-      hero: ["9c", "6h"],
-      certa: "CHECKCALL",
-      classe: "Second pair do flop",
-      porque:
-        "há bluffs naturais antes dele e a dama no river é uma carta que o BTN overblefa: o 6-x paga em frequência muito alta.",
-    },
-    0.25
   ),
   primeira(
     {
