@@ -119,7 +119,7 @@ Não é um conflito com a tabela "sequência no turn" do guideline (B25 e B100):
 
 O estudo guiado manda check, justificado por "third pair abaixo de kicker J fora dos melhores third pairs". Esse corte parecia equívoco, porque com o A e o K no board deixaria só o Q-J. No áudio do coach de 12/11/2026, ele diz que quando bate o ás (lido como "wise" na transcrição) no river é uma carta muito ruim e a estratégia tende a um bet muito alto ou check.
 
-**Status:** resolvida. O check se mantém. Vale também o motivo do estudo: o trainer (mão 39, 26/11/2026) confirma que os melhores third pairs têm kicker J ou maior e compõem o B25, então o T-Q fica fora. O motivo do áudio (ás no river) soma. A prática passou a usar a mesma regra em outras mãos (third pair com kicker A, K ou Q em J-6-T-3-5 e A-4 em J-Q-4-J-3 foram para B25). A mão voltou ao treino. O ponto "ás" vem da transcrição automática, e o dono confirmou ser provável.
+**Status:** resolvida. O check se mantém. Vale também o motivo do estudo: o trainer (mão 39, 26/11/2026) confirma que os melhores third pairs têm kicker J ou maior e compõem o B25, então o T-Q fica fora. O motivo do áudio (ás no river) soma. As mãos de third pair com kicker A, K ou Q em J-6-T-3-5 e A-4 em J-Q-4-J-3 foram tiradas da prática: a resposta B25 era extrapolação desta regra para boards que o trainer não cobre, e divergia da aula. A mão voltou ao treino. O ponto "ás" vem da transcrição automática, e o dono confirmou ser provável.
 
 ---
 

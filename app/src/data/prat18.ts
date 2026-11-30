@@ -385,13 +385,6 @@ const variacoes18: SituacaoRiver[] = [
       "4-x",
       "4-x com kicker que não bloqueia bluff paga, de 4-2 a 4-8.",
     ],
-    [
-      "v4-c4",
-      ["Ah", "4c"],
-      "B25",
-      "Third pair com kicker A",
-      "os melhores third pairs têm kicker J ou maior e compõem o B25, sem completar draws do board. Abaixo do J, o third pair fica em check.",
-    ],
     ["v4-f1", ["Ac", "9h"], "CHECKFOLD", "A high", "o A-9 off é check-fold."],
     [
       "v4-f2",
@@ -484,39 +477,11 @@ const variacoes18: SituacaoRiver[] = [
     ["v6-c2", ["6s", "7c"], "CHECKCALL", "6-x", "6-2, 6-4, 6-7 e 6-8 pagam."],
     ["v6-c3", ["6c", "8h"], "CHECKCALL", "6-x", "6-2, 6-4, 6-7 e 6-8 pagam."],
     [
-      "v6-a1",
-      ["Ac", "6c"],
-      "B25",
-      "Third pair com kicker A",
-      "os melhores third pairs têm kicker J ou maior e compõem o B25, sem completar draws do board. Abaixo do J, o third pair fica em check.",
-    ],
-    [
-      "v6-a2",
-      ["Ad", "6h"],
-      "B25",
-      "Third pair com kicker A",
-      "os melhores third pairs têm kicker J ou maior e compõem o B25, sem completar draws do board. Abaixo do J, o third pair fica em check.",
-    ],
-    [
       "v6-f1",
       ["9d", "6c"],
       "CHECKFOLD",
       "6-9",
       "o 9 é carta que o BTN blefa: o 6-9 é fold.",
-    ],
-    [
-      "v6-f2",
-      ["Qh", "6c"],
-      "B25",
-      "Third pair com kicker Q",
-      "os melhores third pairs têm kicker J ou maior e compõem o B25, sem completar draws do board. Abaixo do J, o third pair fica em check.",
-    ],
-    [
-      "v6-f3",
-      ["Kc", "6h"],
-      "B25",
-      "Third pair com kicker K",
-      "os melhores third pairs têm kicker J ou maior e compõem o B25, sem completar draws do board. Abaixo do J, o third pair fica em check.",
     ],
   ]),
   // Guideline por runout. Os boards a partir daqui são ilustrativos, só a regra vem da aula.
