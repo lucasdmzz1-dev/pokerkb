@@ -16,6 +16,7 @@ O TXT diz "B100 Blefe: J high ou menor". Na fala, o instrutor diz que os bluffs 
 
 **Falta saber (coach):** se no flush o bluff do B100 é J high ou menor ou J high ou maior.
 **Status:** aberta. O guideline registra os dois.
+**Dados do trainer (29/11/2026):** no river de flush, o bluff com carta do naipe do flush (blocker) vai em B100 (K♥ em 2♥ 6♠ Q♥ A♣ 3♥ e 9♦T♥ em K♦ 2♦ 5♦ K♥ 8♣). O air sem carta do naipe, mesmo J high, vai em B25. Isso mostra que o B100 do flush depende do blocker; o corte exato de carta alta continua sem resposta.
 
 ---
 
@@ -118,3 +119,11 @@ Não é um conflito com a tabela "sequência no turn" do guideline (B25 e B100):
 O estudo guiado manda check, justificado por "third pair abaixo de kicker J fora dos melhores third pairs". Esse corte parecia equívoco, porque com o A e o K no board deixaria só o Q-J. No áudio do coach de 12/11/2026, ele diz que quando bate o ás (lido como "wise" na transcrição) no river é uma carta muito ruim e a estratégia tende a um bet muito alto ou check.
 
 **Status:** resolvida. O check se mantém. Vale também o motivo do estudo: o trainer (mão 39, 26/11/2026) confirma que os melhores third pairs têm kicker J ou maior e compõem o B25, então o T-Q fica fora. O motivo do áudio (ás no river) soma. A prática passou a usar a mesma regra em outras mãos (third pair com kicker A, K ou Q em J-6-T-3-5 e A-4 em J-Q-4-J-3 foram para B25). A mão voltou ao treino. O ponto "ás" vem da transcrição automática, e o dono confirmou ser provável.
+
+---
+
+# 14 — Q-x em Q-5-2-K-8 e Q-5-2-8-K (second pair)
+
+O TXT do guideline (mostrado na aula) põe o Q-x em B100 no Q-5-2-K-8 (high card no turn) e em B70 no Q-5-2-8-K (high card no river), com o range do BTN concentrado em 66, 77, 99, TT e JJ. O estudo e o trainer do time mandam o second pair no menor size da situação, B25, com qualquer kicker (a mão 39 do treino de 29/11/2026 repete a regra).
+
+**Status:** a prática segue o trainer (correção do instrutor vale mais que o TXT na ordem de prioridade): Q-x em B25 nos dois boards. Falta o coach dizer se o exemplo do TXT é anterior à correção.

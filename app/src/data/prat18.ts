@@ -1258,6 +1258,142 @@ const coach18: SituacaoRiver[] = [
     "quatro cartas para a sequência no river com flush possível: o último par ou pocket abaixo dele blefa B70 em 50%. Com RNG de 1 a 50, B70. De 51 a 100, check.",
     { ate: 50, acao: "B70", senao: "CHECK" }
   ),
+  coach(
+    "u29-air-sequencia",
+    "Sequência",
+    ["Ts", "8c", "9c", "8s", "Jh"],
+    ["4c", "6h"],
+    "B40",
+    "Air sem par com quatro cartas abertas",
+    "quatro cartas abertas para a sequência no river, sem flush possível: a mão sem par próprio blefa B40."
+  ),
+  coach(
+    "u32-third-pair",
+    "Flush",
+    ["8h", "Jh", "Tc", "2h", "3d"],
+    ["4d", "8d"],
+    "CHECK",
+    "Third pair abaixo do kicker J",
+    "third pair abaixo de kicker J está fora dos melhores third pairs: fica em check."
+  ),
+  coach(
+    "u33-k-high-blocker",
+    "Flush",
+    ["2h", "6s", "Qh", "Ac", "3h"],
+    ["Kh", "8c"],
+    "B100",
+    "K high com carta do naipe do flush",
+    "river de flush: blefe elegível com carta do naipe do flush usa B100. O K♥ é o blocker."
+  ),
+  coach(
+    "u34-flush-par",
+    "Flush",
+    ["8s", "5d", "6d", "Jd", "9d"],
+    ["4c", "4s"],
+    "CHECK",
+    "Um par",
+    FLUSH_UM_PAR
+  ),
+  coach(
+    "u35-trinca",
+    "Blank",
+    ["7h", "7d", "9c", "2h", "3d"],
+    ["8s", "7s"],
+    "B100",
+    "Trinca",
+    "trinca ou melhor usa B100, com a reserva de check-raise das mãos selecionadas."
+  ),
+  coach(
+    "u36-dois-pares-dobra",
+    "Flush",
+    ["6c", "Kh", "4h", "Kd", "Jh"],
+    ["8d", "6d"],
+    "CHECK",
+    "Par com a dobra do board",
+    DOBRA_SIMPLES
+  ),
+  coach(
+    "u37-a-high",
+    "Flush",
+    ["3d", "5s", "4c", "Jc", "7c"],
+    ["8d", "As"],
+    "B40",
+    "A high com quatro cartas para a sequência",
+    "quatro cartas para a sequência no river com flush possível: air sem par próprio, inclusive A high, blefa B40."
+  ),
+  coach(
+    "u38-flush",
+    "Flush",
+    ["6s", "9d", "Js", "5s", "3s"],
+    ["7c", "8s"],
+    "B100",
+    "Flush e sequência",
+    "trinca ou melhor usa B100, com a reserva de check-raise das mãos selecionadas."
+  ),
+  coach(
+    "u39-second-pair",
+    "Flush",
+    ["3d", "6d", "5d", "2h", "8c"],
+    ["6s", "Qs"],
+    "B25",
+    "Second pair",
+    SECOND_PAIR
+  ),
+  coach(
+    "u40-trinca-sequencia",
+    "Flush",
+    ["4h", "4c", "2c", "Ac", "5d"],
+    ["4s", "6h"],
+    "CHECK",
+    "Trinca com quatro cartas para a sequência e flush possível",
+    "quatro cartas para a sequência no river com flush possível: fora dos grupos de aposta deste spot."
+  ),
+  coach(
+    "u43-segundo-par-dobra",
+    "Dobra",
+    ["Ks", "Tc", "8c", "5s", "Kd"],
+    ["Td", "Qd"],
+    "CHECK",
+    "Segundo par na dobra",
+    DOBRA_SIMPLES
+  ),
+  coach(
+    "u45-t-high",
+    "High card no river",
+    ["7c", "5c", "5s", "3h", "Ah"],
+    ["8c", "Ts"],
+    "B70",
+    "T high sem par",
+    "T high sem par usa o size alto, que aqui é B70, conforme as considerações finais do guideline."
+  ),
+  coach(
+    "u46-nuts-turn",
+    "High card no river",
+    ["4d", "5s", "6c", "9c", "Ks"],
+    ["7d", "8s"],
+    "B70",
+    "Sequência que já era nuts no turn",
+    "já era nuts no turn: 75% bet e 25% check para buscar o check-raise se o vilão apostar. Com RNG de 1 a 75, B70. De 76 a 100, check.",
+    { ate: 75, acao: "B70", senao: "CHECK" }
+  ),
+  coach(
+    "u47-full",
+    "Dobra",
+    ["4d", "Ts", "6d", "4h", "6s"],
+    ["6h", "8c"],
+    "B100",
+    "Full house",
+    "trinca ou melhor usa B100, com a reserva de check-raise das mãos selecionadas."
+  ),
+  coach(
+    "u48-bluff-naipe",
+    "Flush",
+    ["Kd", "2d", "5d", "Kh", "8c"],
+    ["9d", "Th"],
+    "B100",
+    "Bluff com carta do naipe do flush",
+    "river de flush: blefe elegível com carta do naipe do flush usa B100."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
