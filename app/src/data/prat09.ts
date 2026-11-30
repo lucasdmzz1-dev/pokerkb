@@ -943,6 +943,15 @@ const extras: Base[] = [
     classe: "A-high",
     porque: AHIGH,
   },
+  {
+    id: "n46",
+    tipo: T_DOBRA,
+    board: ["4h", "9h", "Qd", "5h", "4c"],
+    hero: ["4d", "6d"],
+    certa: "B100",
+    classe: "Trinca",
+    porque: "na dobra do river, trincas ou melhor usam B100.",
+  },
 ]
 
 export const situacoes09: SituacaoRiver[] = [...lista, ...extras].map(btn)
