@@ -1377,6 +1377,33 @@ const coach18: SituacaoRiver[] = [
     { ate: 75, acao: "B70", senao: "CHECK" }
   ),
   coach(
+    "r01-9-high",
+    "Blank",
+    ["Qc", "Jh", "Kh", "5d", "7s"],
+    ["9d", "6h"],
+    "B25",
+    "9 high sem par",
+    "9 high ou menor sem par blefa no size baixo, B25."
+  ),
+  coach(
+    "r04-segundo-par-b40",
+    "Sequência",
+    ["5d", "7s", "8s", "6c", "Qd"],
+    ["Ah", "8c"],
+    "B40",
+    "Segundo par com a sequência possível no turn",
+    "a sequência ficou possível no turn e o B40 é o único size no river. O segundo par usa B40 sempre."
+  ),
+  coach(
+    "r08-flush-abaixo-nuts",
+    "Flush",
+    ["6c", "Js", "Jc", "9c", "8c"],
+    ["Kc", "6s"],
+    "B25",
+    "Flush abaixo do nut flush em board dobrado",
+    "board dobrado com quatro cartas do mesmo naipe: o flush abaixo do nut flush aposta B25 em 100%. Quanto mais alto o flush dentro do grupo, maior a frequência."
+  ),
+  coach(
     "u47-full",
     "Dobra",
     ["4d", "Ts", "6d", "4h", "6s"],

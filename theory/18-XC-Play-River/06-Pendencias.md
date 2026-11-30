@@ -109,8 +109,9 @@ Caso esclarecido pelo dono em 12/11/2026: o flop já tem sequência em formaçã
 Não é um conflito com a tabela "sequência no turn" do guideline (B25 e B100): é um caso que o guideline não trata.
 
 **Board de exemplo (trainer, 26/11/2026):** 4♥ 5♦ 2♦ 3♣ 5♥ (mão 36). O turn 3♣ completa quatro cartas para a sequência, e o único size no river é o B40. Q♠2♣ (quarto ou quinto par) fica em check.
-**Falta saber (coach):** as mãos que apostam o B40 nesse board (quais pares apostam, em que frequência o último e o quarto par blefam).
-**Status:** aberta. A prática tem só a mão 36 (check). A transcrição do áudio é automática e tem trechos truncados.
+**Segundo exemplo (trainer, revisão dos erros de 29/11/2026):** 5♦ 7♠ 8♠ 6♣ Q♦. O turn 6♣ completa quatro cartas (5-6-7-8), e o trainer diz que "segundo par usa B40 sempre": A♥8♣ aposta B40.
+**Falta saber (coach):** o resto do range que aposta o B40 nesse board (sequência feita, pares de cima e em que frequência o último e o quarto par blefam).
+**Status:** aberta em parte. A prática tem a mão 36 (quarto ou quinto par em check) e o A♥8♣ (segundo par em B40). A transcrição do áudio é automática e tem trechos truncados.
 
 ---
 
