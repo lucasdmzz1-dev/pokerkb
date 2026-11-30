@@ -535,20 +535,6 @@ const variacoes18: SituacaoRiver[] = [
         "top pairs ou melhor vão no size alto, que com a high card no turn é o pote.",
       ],
       [
-        "v7-2",
-        ["Qs", "4h"],
-        "B100",
-        "Q-x",
-        "no high card no turn o BTN está capado e o range dele se concentra em 66, 77, 99, TT e JJ: o Q-x é forte o bastante para fazer pote.",
-      ],
-      [
-        "v7-3",
-        ["Qh", "6c"],
-        "B100",
-        "Q-x",
-        "no high card no turn o BTN está capado e o range dele se concentra em 66, 77, 99, TT e JJ: o Q-x é forte o bastante para fazer pote.",
-      ],
-      [
         "v7-4",
         ["Jc", "3c"],
         "B100",
@@ -577,20 +563,6 @@ const variacoes18: SituacaoRiver[] = [
         "B70",
         "Top pair",
         "com a high card no river o size alto desce para B70.",
-      ],
-      [
-        "v8-2",
-        ["Qs", "4h"],
-        "B70",
-        "Q-x",
-        "na mudança de nuts no river o BTN ainda tem mais mãos que acertaram: o size alto desce para B70, para o valor continuar sendo pago.",
-      ],
-      [
-        "v8-3",
-        ["Qh", "6c"],
-        "B70",
-        "Q-x",
-        "na mudança de nuts no river o BTN ainda tem mais mãos que acertaram: o size alto desce para B70, para o valor continuar sendo pago.",
       ],
       [
         "v8-4",
@@ -643,6 +615,41 @@ const variacoes18: SituacaoRiver[] = [
         "Sequência feita",
         "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
       ],
+      [
+        "v9-6",
+        ["9h", "Kd"],
+        "B100",
+        "Sequência feita",
+        "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
+      ],
+      [
+        "v9-7",
+        ["4d", "Jc"],
+        "B100",
+        "Sequência feita",
+        "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
+      ],
+      [
+        "v9-8",
+        ["Qh", "7h"],
+        "B25",
+        "Dois pares",
+        "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
+      ],
+      [
+        "v9-9",
+        ["8c", "5c"],
+        "B25",
+        "Dois pares",
+        "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
+      ],
+      [
+        "v9-10",
+        ["7d", "5d"],
+        "B25",
+        "Dois pares",
+        "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
+      ],
     ]
   ),
   // Q-9-2-T-J (aula, ilustrativo): a sequência vem de Broadway. O BTN tem muito K-x, então só
@@ -681,6 +688,41 @@ const variacoes18: SituacaoRiver[] = [
         "CHECKCALL",
         "Sequência no 8",
         "a sequência para baixo vai de check-call: o 8 não aposta por valor nesse board.",
+      ],
+      [
+        "v10-5",
+        ["Kd", "6s"],
+        "B100",
+        "Sequência no K",
+        "quando a sequência vem de Broadway o BTN tem muito K-x: só o K aposta por valor, em B100.",
+      ],
+      [
+        "v10-6",
+        ["Kc", "5h"],
+        "B100",
+        "Sequência no K",
+        "quando a sequência vem de Broadway o BTN tem muito K-x: só o K aposta por valor, em B100.",
+      ],
+      [
+        "v10-7",
+        ["9h", "Tc"],
+        "CHECKCALL",
+        "Dois pares",
+        "os dois pares ganham mais no check-call, porque desbloqueiam o que o BTN blefa. Só o K aposta por valor.",
+      ],
+      [
+        "v10-8",
+        ["Qh", "Jd"],
+        "CHECKCALL",
+        "Dois pares",
+        "os dois pares ganham mais no check-call, porque desbloqueiam o que o BTN blefa. Só o K aposta por valor.",
+      ],
+      [
+        "v10-9",
+        ["Qc", "Td"],
+        "CHECKCALL",
+        "Dois pares",
+        "os dois pares ganham mais no check-call, porque desbloqueiam o que o BTN blefa. Só o K aposta por valor.",
       ],
     ]
   ),
@@ -1492,34 +1534,6 @@ export const situacoes18: SituacaoRiver[] = [
     )
   ),
   // Exercícios 9 e 10: o size muda com a ordem da high card e com a sequência.
-  primeira(
-    {
-      id: "x9-turn",
-      tipo: "High card no turn",
-      board: ["Qd", "5c", "2h", "Ks", "8d"],
-      hero: ["Qc", "9h"],
-      certa: "B100",
-      classe: "Q-x com high card no turn",
-      porque:
-        "no high card no turn o BTN está capado e o range dele se concentra em 66, 77, 99, TT e JJ: o Q-x é forte o bastante para fazer pote.",
-      ilustrativo: true,
-    },
-    1 / 3
-  ),
-  primeira(
-    {
-      id: "x9-river",
-      tipo: "High card no river",
-      board: ["Qd", "5c", "2h", "8s", "Kd"],
-      hero: ["Qc", "9h"],
-      certa: "B70",
-      classe: "Q-x com high card no river",
-      porque:
-        "na mudança de nuts no river o BTN ainda tem mais mãos que acertaram: o size alto desce para B70, para o valor continuar sendo pago.",
-      ilustrativo: true,
-    },
-    1 / 3
-  ),
   primeira(
     {
       id: "x10-baixa",
