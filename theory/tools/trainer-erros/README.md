@@ -52,3 +52,6 @@ Rodar `python analisar.py` (ou `python analisar.py late`) nesta pasta. O script 
 - `familia_mao`: par baixo/médio/alto, Ax suited/off, Kx suited/off, broadway, conectadas suited, Qx/Jx/Tx, baixas.
 - `spot`: hero vs vilão | cenário | faixa de stack. É o tema de estudo (ex.: `SB vs BTN | Facing RFI | 10-15bb`).
 Cortes do relatório: posição+cenário, spot, tipo de erro, família de mão e faixa de stack. Só tirar conclusão com n >= 5 por spot. Early_mid e late nunca se misturam.
+
+## Causas (`causa`)
+`fold_demais`, `call_demais` (pagou onde devia foldar), `passivo_demais` (pagou onde devia subir ou dar all-in), `open_demais`, `limp_demais`, `3bet_demais`, `4bet_demais`, `shove_demais` (all-in onde devia foldar ou pagar) e `agressao_errada` (subiu ou deu all-in, mas o certo era outra agressão: tamanho ou tipo).
