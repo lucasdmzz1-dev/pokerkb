@@ -1397,6 +1397,16 @@ const coach18: SituacaoRiver[] = [
     "Dois pares com quatro cartas abertas para a sequência",
     "quatro cartas abertas para a sequência no river, sem flush possível: pares e demais mãos fora do range de aposta ficam em check."
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 30/11/2026.
+  coach(
+    "u38-trinca-board-ases",
+    "Dobra",
+    ["As", "2s", "Ac", "Ah", "Ts"],
+    ["6c", "8c"],
+    "B100",
+    "Trinca de ases do board",
+    "trinca ou melhor usa B100. A trinca de ases está no board e a mão joga com ela."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
