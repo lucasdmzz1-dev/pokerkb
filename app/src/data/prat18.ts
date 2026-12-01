@@ -1491,6 +1491,16 @@ const coach18: SituacaoRiver[] = [
     "Second pair com high card no river",
     "correção final do professor: second pairs sempre usam o menor size da situação (B40), qualquer kicker e mesmo com draws bustados."
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 30/11/2026.
+  coach(
+    "u22-top-pair-dois-pares-board",
+    "Dobra",
+    ["2c", "2s", "6s", "6c", "Jd"],
+    ["Jc", "5c"],
+    "B25",
+    "Top pair em board com dois pares",
+    "board dobrado: trincas ganham prioridade no valor alto. Top pair ou overpair usa o size baixo, B25."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
