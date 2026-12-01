@@ -1366,6 +1366,16 @@ const coach18: SituacaoRiver[] = [
     "Bluff com carta do naipe do flush",
     "river de flush: blefe elegível com carta do naipe do flush usa B100."
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 30/11/2026.
+  coach(
+    "u30-cinco-naipe",
+    "Flush",
+    ["4h", "Jh", "Th", "Ah", "6h"],
+    ["9d", "Qd"],
+    "B40",
+    "Cinco do naipe no board, sem melhorar o flush",
+    "cinco cartas do mesmo naipe no board: a mão não melhora o flush comunitário e usa apenas B40 para blefar."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
