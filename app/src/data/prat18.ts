@@ -1417,6 +1417,16 @@ const coach18: SituacaoRiver[] = [
     "Full house com high card no river",
     "trincas ou melhor pertencem ao valor de size alto, que no high card no river é B70."
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 30/11/2026.
+  coach(
+    "u-flush-abaixo-k",
+    "Flush",
+    ["5d", "4s", "7s", "Js", "3s"],
+    ["5s", "Th"],
+    "B40",
+    "Flush abaixo de K com quatro cartas para a sequência",
+    "quatro cartas para a sequência no river com flush possível: o flush abaixo de K aposta B40."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
