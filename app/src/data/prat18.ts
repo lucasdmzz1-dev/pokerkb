@@ -713,7 +713,7 @@ function coach(
 const FLUSH_UM_PAR =
   "quatro cartas do mesmo naipe têm prioridade: mão com apenas um par fica em check."
 const DOBRA_SIMPLES =
-  "dobra simples no board: a força relativa da mão define o size. Segundo par e pares abaixo ficam em check."
+  "dobra simples no board: a força relativa da mão define o size. Os pares abaixo do segundo par ficam em check."
 const PAR_ABAIXO =
   "par abaixo da faixa de valor preserva showdown: não é air e não vira blefe automaticamente."
 const SECOND_PAIR =
@@ -1298,9 +1298,9 @@ const coach18: SituacaoRiver[] = [
     "Dobra",
     ["Ks", "Tc", "8c", "5s", "Kd"],
     ["Td", "Qd"],
-    "CHECK",
+    "B25",
     "Segundo par na dobra",
-    DOBRA_SIMPLES
+    SECOND_PAIR
   ),
   coach(
     "u45-t-high",
