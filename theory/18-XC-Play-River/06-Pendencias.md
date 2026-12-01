@@ -127,4 +127,4 @@ O estudo guiado manda check, justificado por "third pair abaixo de kicker J fora
 
 O TXT do guideline (mostrado na aula) põe o Q-x em B100 no Q-5-2-K-8 (high card no turn) e em B70 no Q-5-2-8-K (high card no river), com o range do BTN concentrado em 66, 77, 99, TT e JJ. O estudo e o trainer do time mandam o second pair no menor size da situação, B25, com qualquer kicker (a mão 39 do treino de 29/11/2026 repete a regra).
 
-**Status:** aberta. Enquanto o coach não responde, as seis mãos do Q-x nesses boards saíram da prática (a decisão de seguir o TXT foi desfeita por divergência). O second pair nos outros boards continua em B25, como no trainer. Falta o coach dizer se o exemplo do TXT é uma exceção ou se a correção "second pair sempre B25" veio depois dele.
+**Status:** resolvida pelo trainer (30/11/2026): "second pairs sempre usam o menor size da situação". No high card no turn o menor é B25, e no high card no river é B40, qualquer kicker. O TXT (Q-x em B100 e B70) fica como exemplo anterior à correção. As seis mãos do Q-x voltaram à prática com B25 (turn) e B40 (river).

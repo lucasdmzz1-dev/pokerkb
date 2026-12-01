@@ -1427,6 +1427,70 @@ const coach18: SituacaoRiver[] = [
     "Flush abaixo de K com quatro cartas para a sequência",
     "quatro cartas para a sequência no river com flush possível: o flush abaixo de K aposta B40."
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 30/11/2026. Confirma que o second pair usa o menor size da situação.
+  coach(
+    "u17-segundo-par-hc-river",
+    "High card no river",
+    ["7h", "2d", "9d", "4h", "Js"],
+    ["6s", "9s"],
+    "B40",
+    "Second pair com high card no river",
+    "correção final do professor: second pairs sempre usam o menor size da situação (B40), qualquer kicker e mesmo com draws bustados."
+  ),
+  coach(
+    "q-turn-1",
+    "High card no turn",
+    ["Qd", "5c", "2h", "Ks", "8d"],
+    ["Qc", "9h"],
+    "B25",
+    "Second pair com high card no turn",
+    "correção final do professor: second pairs sempre usam o menor size da situação (B25), qualquer kicker e mesmo com draws bustados."
+  ),
+  coach(
+    "q-turn-2",
+    "High card no turn",
+    ["Qd", "5c", "2h", "Ks", "8d"],
+    ["Qs", "4h"],
+    "B25",
+    "Second pair com high card no turn",
+    "correção final do professor: second pairs sempre usam o menor size da situação (B25), qualquer kicker e mesmo com draws bustados."
+  ),
+  coach(
+    "q-turn-3",
+    "High card no turn",
+    ["Qd", "5c", "2h", "Ks", "8d"],
+    ["Qh", "6c"],
+    "B25",
+    "Second pair com high card no turn",
+    "correção final do professor: second pairs sempre usam o menor size da situação (B25), qualquer kicker e mesmo com draws bustados."
+  ),
+  coach(
+    "q-river-1",
+    "High card no river",
+    ["Qd", "5c", "2h", "8s", "Kd"],
+    ["Qc", "9h"],
+    "B40",
+    "Second pair com high card no river",
+    "correção final do professor: second pairs sempre usam o menor size da situação (B40), qualquer kicker e mesmo com draws bustados."
+  ),
+  coach(
+    "q-river-2",
+    "High card no river",
+    ["Qd", "5c", "2h", "8s", "Kd"],
+    ["Qs", "4h"],
+    "B40",
+    "Second pair com high card no river",
+    "correção final do professor: second pairs sempre usam o menor size da situação (B40), qualquer kicker e mesmo com draws bustados."
+  ),
+  coach(
+    "q-river-3",
+    "High card no river",
+    ["Qd", "5c", "2h", "8s", "Kd"],
+    ["Qh", "6c"],
+    "B40",
+    "Second pair com high card no river",
+    "correção final do professor: second pairs sempre usam o menor size da situação (B40), qualquer kicker e mesmo com draws bustados."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
