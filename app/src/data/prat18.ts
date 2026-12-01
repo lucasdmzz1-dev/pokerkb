@@ -1387,6 +1387,16 @@ const coach18: SituacaoRiver[] = [
     "melhores flushes, com carta própria A, K ou Q do naipe, apostam 50% B100 e dão check 50%, para buscar o check-raise se o vilão apostar.",
     { ate: 50, acao: "B100", senao: "CHECK" }
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 30/11/2026.
+  coach(
+    "u33-dois-pares-sequencia",
+    "Sequência",
+    ["Th", "Jc", "Qd", "5c", "Kh"],
+    ["Qh", "5h"],
+    "CHECK",
+    "Dois pares com quatro cartas abertas para a sequência",
+    "quatro cartas abertas para a sequência no river, sem flush possível: pares e demais mãos fora do range de aposta ficam em check."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
