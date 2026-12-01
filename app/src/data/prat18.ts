@@ -1407,6 +1407,16 @@ const coach18: SituacaoRiver[] = [
     "Trinca de ases do board",
     "trinca ou melhor usa B100. A trinca de ases está no board e a mão joga com ela."
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 30/11/2026.
+  coach(
+    "u-full-high-card",
+    "High card no river",
+    ["5d", "7h", "7s", "8s", "Jc"],
+    ["7d", "8d"],
+    "B70",
+    "Full house com high card no river",
+    "trincas ou melhor pertencem ao valor de size alto, que no high card no river é B70."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
