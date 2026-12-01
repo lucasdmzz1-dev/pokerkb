@@ -1376,6 +1376,17 @@ const coach18: SituacaoRiver[] = [
     "Cinco do naipe no board, sem melhorar o flush",
     "cinco cartas do mesmo naipe no board: a mão não melhora o flush comunitário e usa apenas B40 para blefar."
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 30/11/2026.
+  coach(
+    "u31-flush-a",
+    "Flush",
+    ["6c", "5d", "Qd", "Td", "5s"],
+    ["8d", "Ad"],
+    "B100",
+    "Flush com o A do naipe em dobra simples",
+    "melhores flushes, com carta própria A, K ou Q do naipe, apostam 50% B100 e dão check 50%, para buscar o check-raise se o vilão apostar.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
