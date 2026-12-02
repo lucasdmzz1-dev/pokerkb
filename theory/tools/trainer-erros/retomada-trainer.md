@@ -1,0 +1,106 @@
+# Retomada: análise de erros do 4BET Trainer
+
+Leia este arquivo primeiro. Ele tem tudo para continuar o trabalho num chat novo, sem depender da conversa que o criou.
+
+## Objetivo
+O dono (meta ABI 100) joga mãos no 4BET Trainer (https://4bet-trainer.netlify.app, no Chrome dele, já logado) e quer achar **os spots específicos** em que mais erra, para estudar esses temas. Só os **BLUNDERS** importam (Impreciso, Erro e Quase Perfeito só entram na contagem da sessão). Meta: depois de muitas mãos, saber que erro e em que spot (posição, vilão, stack, tipo de mão, tipo de erro), e não temas gerais.
+
+## Dois chats, dois trabalhos
+1. **Chat das diárias:** sessões normais de `early_mid` (Fase Early + Mid) e `late` (Fase Late). O dono joga, avisa ("early feito", "late feita", "veja as de hoje"), e o chat lê e grava.
+2. **Chat dos drills:** drills de spot (E1 a E5 no early/mid, L1 e L2 no late). O chat configura o painel, o dono joga, avisa ("E3 feito"), o chat lê e grava.
+
+Os dois gravam no mesmo `erros.csv`, mas com `treino` diferente, então não se misturam: `early_mid`, `late`, `drill_E1`, `drill_E3` etc. Não editem o mesmo arquivo ao mesmo tempo sem rodar `git pull`/conferir o diff (o chat que gravar depois deve reler o CSV).
+
+## Arquivos (pasta `theory/tools/trainer-erros/`)
+| Arquivo | Função |
+|---|---|
+| `erros.csv` | Um blunder por linha (spot completo, tags e causa). Fonte de tudo. |
+| `sessoes.md` | Uma linha por sessão normal (mãos, precisão, contagem por veredito, EV). |
+| `drills.md` | Definição dos drills, ranking, e tabela de desempenho por drill. |
+| `README.md` | Colunas do CSV, tags e causas. |
+| `extrair.js` | Código para a ferramenta de JavaScript do Chrome: lê os blunders da sessão aberta. |
+| `ingerir.py` | `python ingerir.py raw.txt SESSAO TREINO DATA`: grava no CSV e roda o relatório. Idempotente. |
+| `analisar.py` | Grava as tags (`erro_tipo`, `faixa_stack`, `familia_mao`, `spot`) e imprime o ranking por treino. |
+
+## Estado em 30/11/2026
+- `early_mid`: 1.577 mãos, 224 blunders (−26,36bb). Sessões `early_mid-01` a `06`.
+- `late`: 567 mãos, 96 blunders. Sessões `late-01` a `03`.
+- `drill_E1` (SB contra open): 100 mãos, 72%, 20 blunders (−1,91bb). Base de comparação: 20 blunders por 100 mãos.
+- `drill_E2` (defesa deep 30bb+): 100 mãos, 86%, 9 blunders (−0,70bb).
+- `drill_E3` (defesa curta ≤15bb, BTN/SB/BB, NAI+AI): 100 mãos, 71%, 25 blunders (−7,69bb), sessão 265 do Trainer, 1ª rodada, já com % Field Left 30–100. A sessão 264 (87 mãos, 70%, −3,28bb) foi um começo anterior, sem o filtro de field left, e não foi gravada.
+- `ingerir.py` e `analisar.py` agora fecham o arquivo antes de reescrever o CSV (antes o relatório lia o CSV pela metade e corrompia linhas). Conferir sempre: nº de linhas do drill no CSV = nº de blunders da sessão.
+- `drill_E4` (RFI, MP/LJ/HJ/CO/BTN, 30bb+): 100 mãos, 83%, 13 blunders (−0,22bb), sessão 267, 1ª rodada. 10 de 13 foram open demais, todos baratos.
+- `drill_E5` (Facing 3bet, 15–100bb): 100 mãos, 81%, 18 blunders (−6,54bb), 1ª rodada. 10 de 18 foram fold demais (4,94bb), a maioria foldando contra shove curto de 10–15bb de stack do vilão.
+- **Rodada 2:** `drill_E1-02` feito (sessão 275 do Trainer): 100 mãos, 76%, 19 blunders (−1,87bb), contra 20 blunders (−1,98bb) na rodada 1. `drill_E2-02` feito: 100 mãos, 77%, 19 blunders (−0,88bb), contra 9 (−0,70bb) na rodada 1; fold demais 11. `drill_E3-02` feito: 100 mãos, 85%, 12 blunders (−3,66bb), contra 25 (−7,69bb) na rodada 1. `drill_E4-02` feito: 100 mãos, 82%, 13 blunders (−2,00bb), contra 13 (−0,22bb) na rodada 1; o erro passou de open demais para fold demais. `drill_E5-02` feito: 100 mãos, 84%, 15 blunders (−3,54bb), contra 18 (−6,54bb) na rodada 1. **Rodada 2 completa (E1 a E5).** A rodada 3 segue a mesma receita, com sessões `drill_EX-03`.
+- Primeira volta dos 5 drills completa (E1 a E5). E6 é reserva; L1 e L2 do late ficam fora da rotina por ora.
+- Último commit: `a93ed92`. Tudo o que veio depois (`drills.md`, `ingerir.py`, `extrair.js`, `retomada-trainer.md`, ajustes do `analisar.py`) está no stage, sem commit. Só commitar quando o dono pedir.
+- Padrões que já apareceram (early/mid): fold demais e call demais na defesa de blind/BTN contra open, stack curto (≤10bb) é a faixa mais cara, SB contra open é o spot mais caro. Nenhum spot específico passou de 5 blunders ainda; menos que isso é indício, não conclusão.
+
+## Como ler uma sessão (método barato, sem print)
+1. Abrir o Trainer no Chrome (Claude in Chrome), aba SESSIONS. Achar a sessão pela data/hora e config (a numeração do Trainer muda quando entram sessões novas, então nomear por `early_mid-NN`, `late-NN`, `drill_EX-NN`).
+2. Botão **Estudar** da sessão. Esperar carregar (sessão de 500 mãos leva ~10s).
+3. Botão "Abrir estatísticas da sessão": a janela mostra precisão, EV, config, e a contagem por veredito (Perfeito, Quase, Impreciso, Erro, Blunder). Anotar esses números para `sessoes.md`/`drills.md`. Clicar na linha **Blunder** (a lista fica só com blunders).
+4. Rodar `extrair.js` na página (ferramenta de JavaScript). Sai `window.__x`, uma linha por blunder. Ler em fatias de ~8 linhas (a resposta é cortada em ~1.500 caracteres), salvar num `raw.txt` fora da pasta do projeto (ex.: pasta temporária da sessão).
+5. `python ingerir.py raw.txt SESSAO TREINO DATA`. Nas linhas do late, ligar `RP = true` no `extrair.js` (lê o Risk Premium; 2 campos a mais).
+6. Acrescentar a linha em `sessoes.md` (sessão normal) ou na tabela de `drills.md` (drill). Responder: número da sessão, precisão, EV, contagem por veredito, e os padrões (erro mais comum, spots que repetem, maiores custos em EV, e comparação com a rodada anterior do mesmo drill).
+
+Sinais da lista de histórico: ⚠ vermelho escuro = Blunder, ✘ vermelho = Erro, ⚠ amarelo = Impreciso, ✓ verde escuro = Quase perfeito, ✓✓ = Perfeito. Cartas: 4 cores (espadas cinza, copas vermelho, ouros azul, paus verde).
+
+## Como interpretar os dados
+- O ranking considera **EV perdido e quantidade** (uma mão pode puxar o EV de um drill: o J4o no MP com 92bb em Mystery Bounty vale −3,81bb sozinho). Sempre mostrar o EV sem a maior mão.
+- `faixa_stack` do CSV é o stack **efetivo** (menor entre hero e vilão). O slider do painel é o stack do **hero**. Não misturar.
+- Em "vs ALL IN"/"vs 3BET" a ordem da lista é hero primeiro. Hero antes do vilão na ordem das posições = o hero abriu e levou 3bet/shove (`Facing 3bet`); depois = hero defendendo open (`Facing RFI`).
+- Mãos "Hand N (...)" e "MB |" no nome do torneio: mãos salvas ou Mystery Bounty, com dados de torneio parciais. Mãos com 🎲 (RNG) não trazem restantes/pagos/% do field.
+- O RNG aparece "OFF" na janela de Estatísticas e às vezes "GTO" na lista; nunca foi confirmado qual vale.
+- Frequência do solver para a mão = o número depois do rótulo, não o antes (o antes é a frequência no range inteiro).
+- Causas: `fold_demais`, `call_demais`, `passivo_demais` (pagou onde devia subir/all-in), `open_demais`, `limp_demais`, `3bet_demais`, `4bet_demais`, `shove_demais`, `agressao_errada` (subiu/all-in, mas o certo era outra agressão).
+- Não tirar conclusão de spot com menos de 5 blunders.
+
+## Painel "Configurações do Treino" (TRAINER, aba Geral)
+Regras de interação: **nunca criar drills na aba DRILLS** (o dono disse "não crie lá"), **nunca clicar em "Iniciar treino"** (é o dono que inicia), e deixar o painel configurado. Ao recarregar a página, o painel volta ao padrão: refazer tudo.
+- **Tipo de torneio:** Vanilla + Bounty (aparece "Progressive Factor 50%", deixar). **Fase:** Early + Mid (ou Late). Em Tipo e Fase, destacado = selecionado, nada destacado = todos.
+- **Cenário:** clicar em "Desmarcar todos" e ligar só o cenário do drill. Facing RFI e Facing 3bet têm NAI (vilão sem all-in) e AI (vilão all-in); por padrão os dois ligam.
+- **Posições (Hero e Vilão):** por padrão **todas selecionadas**. Para escolher, deixar todas e **tirar** as que não quer (clicar em "ALL" volta a todas). UTG some como hero em Facing RFI, e o botão do vilão que não cabe some sozinho.
+- **% Field Left (obrigatório nos drills):** mínimo **30%**, máximo 100%. Sem isso entram mãos de field curto (SeMiFT/FT), que não são early/mid de verdade. Definido pelo dono em 01/12/2026, a partir do E3 (E1 e E2 foram jogados sem o filtro). Digitar na caixa "0%" do % Field Left e dar Tab. Depois de mexer em Cenário/Blind War, conferir as posições do hero, que podem voltar a todas.
+- **Stack do hero:** caixas numéricas abaixo do slider (0 e 450); digitar o mínimo/máximo.
+- **Sessão:** Limite por **Mãos** = 100; Velocidade **Instant** (só E1 e E2 da rodada 1 foram Fast); 1 mesa; Dificuldade **Normal** (o **Close Decisions** só traz mãos com as duas melhores ações a até 0,05bb e esconderia a maior parte dos erros); Modo RNG OFF; Timebank Off.
+- Os `ref_N` do Chrome mudam quando se marca Bounty (aparece o bloco Progressive Factor). Reler as referências (`read_page` interativo / `find`) depois de marcar Bounty.
+
+## Drills (configuração completa em `drills.md`)
+| ID | Cenário | Hero | Stack do hero |
+|---|---|---|---|
+| E1 | Facing RFI (NAI+AI) | SB; vilão LJ, HJ, CO, BTN | 0 a 450 |
+| E2 | Facing RFI (só NAI) | BB, SB, BTN, CO | 30 a 450 |
+| E3 | Facing RFI (NAI+AI) | SB, BB, BTN | 0 a 15 |
+| E4 | RFI | MP, LJ, HJ, CO, BTN | 30 a 450 |
+| E5 | Facing 3bet (NAI+AI) | todos | 15 a 100 |
+| E6 (reserva) | RFI | UTG a BTN e SB | 0 a 15 |
+| L1 / L2 (late) | Facing RFI curto / RFI curto, Risk Premium Quiz | SB, BB / HJ, CO, BTN, SB | 0 a 15 |
+
+Ordem de rotina: E1, E2, E3, E4, E5. Um drill de cada vez: configurar, o dono joga as 100 mãos, avisa, o chat lê e grava, e depois configura o próximo. Comparar sempre com a rodada anterior do mesmo drill (taxa de blunders por 100 mãos).
+
+## Rodada 2 (a partir de 02/12/2026): receita pronta
+Em **todos** os drills da rodada 2 (E1 a E5): Vanilla + Bounty (PF 50%), Early + Mid, **% Field Left 30–100**, Velocidade **Instant**, 100 mãos, 1 mesa, Dificuldade **Normal**, RNG OFF, Timebank Off. E1 e E2 da rodada 1 foram jogados sem o filtro de field left e em Fast; por isso a comparação da rodada 2 com a 1 nesses dois é só aproximada.
+
+| Drill | Cenário (só esse ligado) | Hero | Vilão | Stack do hero | Sessão a gravar |
+|---|---|---|---|---|---|
+| E1 | Facing RFI, NAI + AI | SB | LJ, HJ, CO, BTN (tirar UTG, UTG1, MP) | 0 a 450 | `drill_E1-02` |
+| E2 | Facing RFI, só NAI (desligar AI) | CO, BTN, SB, BB (tirar UTG, UTG1, MP, LJ, HJ) | todos | 30 a 450 | `drill_E2-02` |
+| E3 | Facing RFI, NAI + AI | BTN, SB, BB | todos | 0 a 15 | `drill_E3-02` |
+| E4 | RFI | MP, LJ, HJ, CO, BTN (tirar UTG, UTG1) | (nenhum) | 30 a 450 | `drill_E4-02` |
+| E5 | Facing 3bet, NAI + AI | todos | todos | 15 a 100 | `drill_E5-02` |
+
+Ordem da rotina: E1, E2, E3, E4, E5. Depois de cada "EX feito": ler, gravar com `python ingerir.py raw.txt drill_EX-02 drill_EX 2026-12-02` (o `treino` continua `drill_EX`, só a sessão muda para `-02`), anotar em `drills.md` com a comparação com a rodada 1 do mesmo drill, e configurar o próximo.
+
+Ordem de cliques que funcionou (Chrome, painel recém-aberto): Bounty, Vanilla, Early, Mid, "Desmarcar todos", ligar o cenário, tirar as posições do hero (e do vilão, se for o caso), stack mín e máx, % Field Left mín = 30, Mãos, Instant, 1 mesa, Normal, OFF, Off, e por último o número de mãos = 100. Armadilhas aprendidas:
+- Conferir tudo no fim lendo a página (botões com classe `active` e os `input`), nunca confiar só no clique: mexer em cenário/Blind War reseta as posições para todas, e Blind War pode ligar sem querer.
+- O campo de mãos (50 por padrão) só aparece depois de clicar em "Mãos", e tem `ref` novo; usar `form_input` nele e nos campos de stack e % Field Left (digitar com o teclado às vezes cai no campo errado).
+- Se a aba do Chrome sair do grupo da sessão, criar de novo com `tabs_context_mcp` (createIfEmpty) e abrir o Trainer.
+- O Trainer renumera as sessões quando entra uma nova. Achar a sessão pelo horário e pela configuração (cenário, heróis, stack), nunca pelo número. Sessões incompletas (menos de 100 mãos) ou sem o filtro de field left não entram.
+- Depois de gravar, conferir que o número de linhas do drill no CSV é igual ao de blunders da sessão.
+
+## Outras regras
+- Responder em português, curto: resultado primeiro, sem recapitular o pedido. Poker em inglês quando for termo da aula ("deep", nunca "fundo").
+- Dados do dono (torneios, resultados) ficam só nesta pasta; não entram no site nem em outros módulos.
+- Antes de qualquer pergunta sobre o código do repo: `graphify query "<pergunta>"` (regra do projeto).
+- Branch de trabalho: `claude/poker-trainer-error-analysis-92f7dd`. Commitar só quando o dono pedir.

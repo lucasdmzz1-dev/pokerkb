@@ -46,9 +46,10 @@ for r in rows:
     r["familia_mao"] = familia(r["mao"])
     vs = f' vs {r["vilao_pos"]}' if r["vilao_pos"] else ""
     r["spot"] = f'{r["hero_pos"]}{vs} | {cen} | {r["faixa_stack"]}'
-csv.DictWriter(open("erros.csv", "w", newline="", encoding="utf-8"), fieldnames=cols + novas, lineterminator="\n").writeheader()
-w = csv.DictWriter(open("erros.csv", "a", newline="", encoding="utf-8"), fieldnames=cols + novas, lineterminator="\n")
-w.writerows(rows)
+with open("erros.csv", "w", newline="", encoding="utf-8") as fh:
+    w = csv.DictWriter(fh, fieldnames=cols + novas, lineterminator="\n")
+    w.writeheader()
+    w.writerows(rows)
 
 alvo = sys.argv[1] if len(sys.argv) > 1 else None
 for treino in sorted({r["treino"] for r in rows}):
