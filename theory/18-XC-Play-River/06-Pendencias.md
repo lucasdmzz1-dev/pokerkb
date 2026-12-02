@@ -17,6 +17,7 @@ O TXT diz "B100 Blefe: J high ou menor". Na fala, o instrutor diz que os bluffs 
 **Falta saber (coach):** se no flush o bluff do B100 é J high ou menor ou J high ou maior.
 **Status:** aberta. O guideline registra os dois.
 **Dados do trainer (29/11/2026):** no river de flush, o bluff com carta do naipe do flush (blocker) vai em B100 (K♥ em 2♥ 6♠ Q♥ A♣ 3♥ e 9♦T♥ em K♦ 2♦ 5♦ K♥ 8♣). O air sem carta do naipe, mesmo J high, vai em B25. Isso mostra que o B100 do flush depende do blocker; o corte exato de carta alta continua sem resposta.
+**Esclarecimento do coach (02/12/2026, Discord):** não importa se o flush está no flop ou completa no river. Quando o flush é possível, o size alto fica para as mãos com blocker do flush, e backdoors da mão não substituem o blocker.
 
 ---
 
