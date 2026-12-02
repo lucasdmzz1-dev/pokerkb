@@ -1511,6 +1511,16 @@ const coach18: SituacaoRiver[] = [
     "Air sem blocker do flush",
     "river de flush: sem blocker para apostar alto, os outros blefes elegíveis usam o size baixo, B25. Não exigir blocker para o blefe baixo."
   ),
+  // Mão do trainer do time (BB XC-XX-B, revisão dos erros), enviada em 02/12/2026.
+  coach(
+    "r05-sequencia-baixa-flush",
+    "Sequência",
+    ["8d", "Ad", "Ts", "Jd", "9s"],
+    ["7c", "Td"],
+    "B40",
+    "Sequência baixa com quatro cartas e flush possível",
+    "quatro cartas para a sequência no river com flush possível: a mão feita aposta por valor em B40. O 7-x vai mais para o B40, e o Q (sequência no topo) vai mais para o size alto."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
