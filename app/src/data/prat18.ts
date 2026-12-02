@@ -1501,6 +1501,16 @@ const coach18: SituacaoRiver[] = [
     "Top pair em board com dois pares",
     "board dobrado: trincas ganham prioridade no valor alto. Top pair ou overpair usa o size baixo, B25."
   ),
+  // Mão do trainer do time (BB XC-XX-B, revisão dos erros), enviada em 02/12/2026.
+  coach(
+    "r02-air-sem-blocker",
+    "Flush",
+    ["7s", "As", "8s", "4c", "Qd"],
+    ["Jh", "Th"],
+    "B25",
+    "Air sem blocker do flush",
+    "river de flush: sem blocker para apostar alto, os outros blefes elegíveis usam o size baixo, B25. Não exigir blocker para o blefe baixo."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
