@@ -112,6 +112,7 @@ Não é um conflito com a tabela "sequência no turn" do guideline (B25 e B100):
 **Board de exemplo (trainer, 26/11/2026):** 4♥ 5♦ 2♦ 3♣ 5♥ (mão 36). O turn 3♣ completa quatro cartas para a sequência, e o único size no river é o B40. Q♠2♣ (quarto ou quinto par) fica em check.
 **Segundo exemplo (trainer, revisão dos erros de 29/11/2026):** 5♦ 7♠ 8♠ 6♣ Q♦. O turn 6♣ completa quatro cartas (5-6-7-8), e o trainer diz que "segundo par usa B40 sempre": A♥8♣ aposta B40.
 **Falta saber (coach):** o resto do range que aposta o B40 nesse board (sequência feita, pares de cima e em que frequência o último e o quarto par blefam).
+**Esclarecimento do coach (02/12/2026, Discord), quatro cartas na sequência:** o range de valor é mais curto, então o B25 com blocker deixa de fazer sentido (nem o top pair aposta). O range fica cerca de 2/3 B40 e 1/3 em size alto: B100 se o flush fechou no turn (o BTN está capado) e B70 se fechou no river (ele não está capado). O Q (sequência no topo) vai mais para o size alto, o 7-x para o B40, e pares relevantes com Q (QJ, QT) em B40 porque bloqueiam o calling range. As proporções são aproximadas.
 **Status:** aberta em parte. A prática tem a mão 36 (quarto ou quinto par em check) e o A♥8♣ (segundo par em B40). A transcrição do áudio é automática e tem trechos truncados.
 
 ---
