@@ -12,6 +12,7 @@ export type AcaoRiver =
   | "B50"
   | "B70"
   | "B100"
+  | "ALLIN"
   | "CALL"
   | "FOLD"
 
@@ -114,6 +115,12 @@ export const META: Record<
     tecla: "4",
     cor: "bg-[#8f2f6a] hover:bg-[#a13f7a]",
   },
+  ALLIN: {
+    rotulo: "ALL-IN",
+    nome: "all-in",
+    tecla: "6",
+    cor: "bg-[#a63a3a] hover:bg-[#b84a4a]",
+  },
   B100: {
     rotulo: "POTE",
     nome: "bet pote",
@@ -123,7 +130,8 @@ export const META: Record<
   },
 }
 
-export const ehBet = (a: string) => a === "BET" || /^B\d+$/.test(a)
+export const ehBet = (a: string) =>
+  a === "BET" || a === "ALLIN" || /^B\d+$/.test(a)
 
 // Passos do pré-flop e do flop de um pote single raised em que o BB pagou. O pote
 // do flop é de 4,5bb (abertura de 2, call do BB e o blind morto do SB).
