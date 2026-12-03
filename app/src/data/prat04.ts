@@ -291,7 +291,7 @@ export const situacoes04: SituacaoRiver[] = [
       certa: "B70",
       classe: "Dois pares que bloqueiam dois pares",
       porque:
-        "o A-K bloqueia os dois pares que o BB pode ter, e a frequência deles cai, mas é o top do range e o BB ainda paga muita coisa. O size padrão é o B70.",
+        "o A-K bloqueia combos de A-x do BB e tem argumento para o B70. O B40 fica para o board molhado com sequência, em que a mão também bloqueia o top pair.",
     },
     "river"
   ),
@@ -315,11 +315,11 @@ export const situacoes04: SituacaoRiver[] = [
       tipo: "Ataque: draw completa",
       board: ["Kh", "8h", "3h", "5d", "2h"],
       hero: ["Td", "9d"],
-      certa: "B100",
-      aceita: ["B70"],
+      certa: "B70",
+      aceita: ["B100"],
       classe: "Bluff polar com o flush completo",
       porque:
-        "a quarta copa completa o draw que o T-9 representava: bluff com size alto.",
+        "a quarta copa, de carta baixa, completa o draw que o T-9 representava. Flush de carta baixa é B70.",
     },
     "river"
   ),
