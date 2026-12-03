@@ -943,6 +943,26 @@ const extras: Base[] = [
     classe: "A-high",
     porque: AHIGH,
   },
+  {
+    id: "a4-aula",
+    tipo: T_BLANK,
+    board: ["Ad", "Tc", "2s", "Jh", "3h"],
+    hero: ["Ac", "4c"],
+    certa: "B70",
+    classe: "Top pair que deu check no turn",
+    porque:
+      "o BB deu check de novo e o seu A virou uma das melhores mãos. No blank só existe um size, o B70.",
+  },
+  {
+    id: "qj-aula",
+    tipo: T_SEQ,
+    board: ["Ad", "Tc", "2s", "Jh", "Qd"],
+    hero: ["Qs", "Jc"],
+    certa: "B70",
+    classe: "Dois pares fracos no board de Broadway",
+    porque:
+      "o Q-J fez dois pares, mas não é forte o bastante para apostar pote. O B70 é o size.",
+  },
 ]
 
 export const situacoes09: SituacaoRiver[] = [...lista, ...extras].map(btn)
