@@ -218,7 +218,7 @@ export const situacoes04: SituacaoRiver[] = [
       id: "a-river-a4",
       tipo: "Ataque: river blank",
       board: [...TURN_AULA, "3h"],
-      hero: ["Ac", "4d"],
+      hero: ["Ac", "4c"],
       certa: "B70",
       aceita: ["B50"],
       classe: "Top pair que deu check no turn",
@@ -251,33 +251,6 @@ export const situacoes04: SituacaoRiver[] = [
       classe: "Bluff polar com o draw completo",
       porque:
         "a dama completa a Broadway e o 55 volta a representar valor. Bluff com size alto, porque o objetivo é gerar fold equity.",
-    },
-    "river"
-  ),
-  ataque(
-    {
-      id: "a-river-66-flush",
-      tipo: "Ataque: draw completa",
-      board: ["Ks", "9s", "4d", "2c", "7s"],
-      hero: ["6h", "6d"],
-      certa: "B100",
-      aceita: ["B70"],
-      classe: "Bluff polar com o flush completo",
-      porque:
-        "o par baixo atacou o turn como parte polar e só volta a blefar quando o flush completa. Size alto.",
-    },
-    "river"
-  ),
-  ataque(
-    {
-      id: "a-river-66-blank",
-      tipo: "Ataque: river blank",
-      board: ["Ks", "9d", "4c", "2h", "3d"],
-      hero: ["6h", "6d"],
-      certa: "CHECK",
-      classe: "Par baixo no river blank",
-      porque:
-        "no river blank só quem tem blockers reais continua blefando. O par baixo sem blockers abandona.",
     },
     "river"
   ),
@@ -395,20 +368,6 @@ export const situacoes04: SituacaoRiver[] = [
   ),
   defesa(
     {
-      id: "d-turn-din-t6",
-      tipo: "Defesa: turn dinâmico",
-      board: ["Kd", "Ts", "5c", "9h"],
-      hero: ["Tc", "6d"],
-      certa: "FOLD",
-      classe: "Second pair sem redraw",
-      porque:
-        "no turn dinâmico o second pair sem interação com o board folda, e o T-6 não tem nenhum redraw.",
-    },
-    "turn",
-    0.7
-  ),
-  defesa(
-    {
       id: "d-turn-din-5j",
       tipo: "Defesa: turn dinâmico",
       board: ["Kd", "Ts", "5c", "9h"],
@@ -423,20 +382,6 @@ export const situacoes04: SituacaoRiver[] = [
   ),
   defesa(
     {
-      id: "d-turn-din-j9",
-      tipo: "Defesa: turn dinâmico",
-      board: ["Kd", "Ts", "5c", "9h"],
-      hero: ["Js", "9c"],
-      certa: "CALL",
-      classe: "Par com redraw",
-      porque:
-        "o J-9 tem par do board e interage com a sequência, então continua mesmo no turn dinâmico.",
-    },
-    "turn",
-    0.7
-  ),
-  defesa(
-    {
       id: "d-turn-din-tj",
       tipo: "Defesa: turn dinâmico",
       board: ["Kd", "Ts", "5c", "9h"],
@@ -445,20 +390,6 @@ export const situacoes04: SituacaoRiver[] = [
       classe: "Second pair com redraw",
       porque:
         "o T-J nunca folda aqui: é par com a broca da sequência, e esse é o redraw que o turn dinâmico exige.",
-    },
-    "turn",
-    0.7
-  ),
-  defesa(
-    {
-      id: "d-turn-din-5q",
-      tipo: "Defesa: turn dinâmico",
-      board: ["Kd", "Ts", "5c", "9h"],
-      hero: ["5s", "Qd"],
-      certa: "CALL",
-      classe: "Third pair com redraw",
-      porque:
-        "o 5-Q tem par e a broca para a sequência: par com redraw continua no turn dinâmico.",
     },
     "turn",
     0.7
@@ -479,24 +410,10 @@ export const situacoes04: SituacaoRiver[] = [
   ),
   defesa(
     {
-      id: "d-river-b70-a",
-      tipo: "Defesa: river B70",
-      board: ["Qs", "8s", "3c", "2h", "5d"],
-      hero: ["As", "Qd"],
-      certa: "CALL",
-      classe: "Top pair com A♠",
-      porque:
-        "contra B70 todos os top pairs pagam, mesmo o que bloqueia os blefes de espadas. O preço ainda é bom.",
-    },
-    "river",
-    0.7
-  ),
-  defesa(
-    {
       id: "d-river-pote-sem",
       tipo: "Defesa: river pote",
-      board: ["Qs", "8s", "3c", "2h", "5d"],
-      hero: ["Qh", "Jh"],
+      board: ["Ac", "9s", "6s", "2h", "4d"],
+      hero: ["Ah", "Td"],
       certa: "CALL",
       classe: "Top pair sem ♠",
       porque:
@@ -509,8 +426,8 @@ export const situacoes04: SituacaoRiver[] = [
     {
       id: "d-river-pote-a",
       tipo: "Defesa: river pote",
-      board: ["Qs", "8s", "3c", "2h", "5d"],
-      hero: ["As", "Qd"],
+      board: ["Ac", "9s", "6s", "2h", "4d"],
+      hero: ["As", "Td"],
       certa: "FOLD",
       classe: "Top pair com A♠",
       porque:
