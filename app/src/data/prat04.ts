@@ -170,7 +170,7 @@ function spotAllIn(b: Base): SituacaoRiver {
       { nome: "BB", acao: "Check" },
     ],
     acaoVilao: "",
-    acoes: ["CHECK", "B50", "B70", "B100", "ALLIN"],
+    acoes: ["CHECK", "B50", "B70", "ALLIN"],
     ilustrativo: true,
   }
 }
@@ -201,7 +201,7 @@ function spotGeo(b: Base): SituacaoRiver {
       { nome: "BB", acao: "Check" },
     ],
     acaoVilao: "",
-    acoes: ["CHECK", "B50", "B70", "B100", "ALLIN"],
+    acoes: ["CHECK", "B50", "B70", "ALLIN"],
     ilustrativo: true,
   }
 }

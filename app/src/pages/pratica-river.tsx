@@ -433,9 +433,11 @@ function PraticaRiver({
         className={
           colunas === 2
             ? "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 md:gap-3"
-            : colunas === 5
-              ? "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-5 md:gap-3"
-              : "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-3 md:gap-3"
+            : colunas === 4
+              ? "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-4 md:gap-3"
+              : colunas === 5
+                ? "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-5 md:gap-3"
+                : "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-3 md:gap-3"
         }
       >
         {atual.acoes.map((a) => {
