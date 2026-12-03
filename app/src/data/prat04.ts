@@ -220,19 +220,6 @@ export const situacoes04: SituacaoRiver[] = [
   ),
   ataque(
     {
-      id: "a-turn-a7",
-      tipo: "Ataque: turn",
-      board: TURN_AULA,
-      hero: ["Ac", "7d"],
-      certa: "CHECK",
-      classe: "Top pair abaixo da linha do 8",
-      porque:
-        "os top pairs mais fracos dão check e podem virar value bet no river, se ele chegar capado.",
-    },
-    "turn"
-  ),
-  ataque(
-    {
       id: "a-turn-55",
       tipo: "Ataque: turn",
       board: TURN_AULA,
@@ -258,19 +245,6 @@ export const situacoes04: SituacaoRiver[] = [
         "o BB deu check de novo e o seu A virou uma das melhores mãos. Valor com size alto: no mínimo B50, e o B70 é o padrão.",
     },
     "river-check"
-  ),
-  ataque(
-    {
-      id: "a-river-55-blank",
-      tipo: "Ataque: river blank",
-      board: [...TURN_AULA, "3h"],
-      hero: ["5s", "5h"],
-      certa: "CHECK",
-      classe: "Bluff polar sem blockers",
-      porque:
-        "o 55 não bloqueia nada do valor do BB. Sem o draw completar, a mão não representa nada e abandona o bluff.",
-    },
-    "river"
   ),
   ataque(
     {
@@ -463,20 +437,6 @@ export const situacoes04: SituacaoRiver[] = [
     "turn",
     0.7
   ),
-  defesa(
-    {
-      id: "d-turn-din-tj",
-      tipo: "Defesa: turn dinâmico",
-      board: ["Kd", "Ts", "5c", "9h"],
-      hero: ["Td", "Js"],
-      certa: "CALL",
-      classe: "Second pair com redraw",
-      porque:
-        "o T-J nunca folda aqui: é par com a broca da sequência, e esse é o redraw que o turn dinâmico exige.",
-    },
-    "turn",
-    0.7
-  ),
   // Defesa: river.
   defesa(
     {
@@ -490,20 +450,6 @@ export const situacoes04: SituacaoRiver[] = [
     },
     "river",
     0.7
-  ),
-  defesa(
-    {
-      id: "d-river-pote-sem",
-      tipo: "Defesa: river pote",
-      board: ["Ac", "9s", "6s", "2h", "4d"],
-      hero: ["Ah", "Td"],
-      certa: "CALL",
-      classe: "Top pair sem ♠",
-      porque:
-        "contra pote o BB defende os top pairs que não bloqueiam os blefes naturais dele, e aqui os blefes são os flush draws de espadas.",
-    },
-    "river",
-    1
   ),
   defesa(
     {
