@@ -15,3 +15,6 @@
 | 01/12/2026 | late | 156 | 86% | 121 | 13 | 0 | 5 | 17 | -1.94 (blunders -1.76) |
 | 01/12/2026 | early_mid | 214 | 80% | 159 | 12 | 4 | 11 | 28 | -2.22 (blunders -2.04) |
 | 01/12/2026 | late | 205 | 80% | 152 | 13 | 2 | 9 | 29 | -4.08 (blunders -3.97) |
+| 02/12/2026 | early_mid | 201 | 88% | 164 | 12 | 2 | 6 | 17 | -1.50 (blunders -1.41) |
+| 03/12/2026 | early_mid | 209 | 88% | 173 | 10 | 3 | 6 | 17 | -1.64 (jogada sem filtro de % Left; contagens são da sessão inteira; no CSV ficam 9 dos 17 blunders, os 8 com field left < 30% saíram, -0.48bb) |
+| 03/12/2026 | late | 216 | 80% | 160 | 13 | 2 | 14 | 27 | -2.91 (blunders -2.69) |
