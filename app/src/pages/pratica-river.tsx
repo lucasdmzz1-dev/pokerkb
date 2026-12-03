@@ -413,9 +413,11 @@ function PraticaRiver({
         total={fila.length}
         sequencia={sequencia}
         fichasHero={
-          resp && META[resp].frac
-            ? r2(atual.pote * META[resp].frac!)
-            : undefined
+          resp === "ALLIN"
+            ? atual.stack
+            : resp && META[resp].frac
+              ? r2(atual.pote * META[resp].frac!)
+              : undefined
         }
         gen={{
           heroPos: atual.heroPos,
@@ -442,7 +444,13 @@ function PraticaRiver({
             <BotaoResposta
               key={a}
               rotulo={m.rotulo}
-              sub={m.frac ? `${fmt(r2(atual.pote * m.frac))} bb` : ""}
+              sub={
+                a === "ALLIN"
+                  ? `${fmt(atual.stack)} bb`
+                  : m.frac
+                    ? `${fmt(r2(atual.pote * m.frac))} bb`
+                    : ""
+              }
               tecla={m.tecla}
               cor={m.cor}
               estado={estadoDe(a, resp, certaNaTela)}

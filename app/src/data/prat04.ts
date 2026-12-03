@@ -143,6 +143,38 @@ function defesa(
   }
 }
 
+// Board baixo (3-4-9): flop B70 e turn B70 (regras do second barrel). O pote do river
+// fica em 25,92bb com 27,29bb atrás: SPR perto de 1, e a aposta vira all-in.
+const FLOP_BAIXO = r2(POTE_FLOP * 0.7)
+const POTE_TURN_BAIXO = r2(POTE_FLOP + 2 * FLOP_BAIXO)
+const TURN_BAIXO = r2(POTE_TURN_BAIXO * 0.7)
+
+function spotAllIn(b: Base): SituacaoRiver {
+  return {
+    ...b,
+    heroPos: "HJ",
+    vilaoPos: "BB",
+    pote: r2(POTE_TURN_BAIXO + 2 * TURN_BAIXO),
+    stack: r2(38 - FLOP_BAIXO - TURN_BAIXO),
+    passos: [
+      ...BASE,
+      { rua: "Flop" },
+      { nome: "BB", acao: "Check" },
+      { nome: "HJ", acao: `Bet ${fmt(FLOP_BAIXO)}` },
+      { nome: "BB", acao: "Call" },
+      { rua: "Turn" },
+      { nome: "BB", acao: "Check" },
+      { nome: "HJ", acao: `Bet ${fmt(TURN_BAIXO)}` },
+      { nome: "BB", acao: "Call" },
+      { rua: "River" },
+      { nome: "BB", acao: "Check" },
+    ],
+    acaoVilao: "",
+    acoes: ["CHECK", "B50", "B70", "B100", "ALLIN"],
+    ilustrativo: true,
+  }
+}
+
 const TURN_AULA = ["Ad", "Tc", "2s", "Jh"]
 
 export const situacoes04: SituacaoRiver[] = [
@@ -336,6 +368,16 @@ export const situacoes04: SituacaoRiver[] = [
     },
     "river-check"
   ),
+  spotAllIn({
+    id: "a-river-allin-range",
+    tipo: "Ataque: SPR baixo",
+    board: ["3h", "4s", "9d", "8d", "Qc"],
+    hero: ["Ad", "5c"],
+    certa: "ALLIN",
+    classe: "Bluff de range: a dama completa tudo",
+    porque:
+      "a dama completa as sequências e sobe uma carta, então o bluff é de range inteiro, com 8-x, 9-x e o resto. Com o SPR perto de 1, é all-in e não B70. Em GTO o combo de ouros seria o que não blefa, mas aqui blefa tudo.",
+  }),
   // Ataque: monotone.
   ataque(
     {
