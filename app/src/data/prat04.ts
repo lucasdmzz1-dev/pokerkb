@@ -309,6 +309,20 @@ export const situacoes04: SituacaoRiver[] = [
     },
     "river"
   ),
+  ataque(
+    {
+      id: "a-value-qj-dois-pares",
+      tipo: "Ataque: value bet",
+      board: [...TURN_AULA, "Qd"],
+      hero: ["Qs", "Jc"],
+      certa: "B70",
+      aceita: ["B40", "B50"],
+      classe: "Dois pares fracos no board de Broadway",
+      porque:
+        "o Q-J deu check no turn e fez dois pares, mas não é forte o bastante para apostar pote. O size vai de B40 a B70.",
+    },
+    "river-check"
+  ),
   // Ataque: monotone.
   ataque(
     {
