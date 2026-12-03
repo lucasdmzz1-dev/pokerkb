@@ -210,73 +210,7 @@ const TURN_AULA = ["Ad", "Tc", "2s", "Jh"]
 
 export const situacoes04: SituacaoRiver[] = [
   // Ataque: construção do range de bet no turn.
-  ataque(
-    {
-      id: "a-turn-kj",
-      tipo: "Ataque: turn",
-      board: TURN_AULA,
-      hero: ["Kh", "Jc"],
-      certa: "BET",
-      classe: "Second pair com top kicker",
-      porque:
-        "o range de bet precisa de uma mão de força absoluta no second pair: o K-J aposta sempre e pune os J-x, T-x e Q-x que pagam.",
-    },
-    "turn"
-  ),
-  ataque(
-    {
-      id: "a-turn-qj",
-      tipo: "Ataque: turn",
-      board: TURN_AULA,
-      hero: ["Qs", "Jd"],
-      certa: "CHECK",
-      classe: "Second pair sem o top kicker",
-      porque:
-        "o Q-J já ganha vezes o suficiente e aposta só o K-J como second pair. O check não perde nada: o BB também dá check com mãos melhores.",
-    },
-    "turn"
-  ),
-  ataque(
-    {
-      id: "a-turn-a8",
-      tipo: "Ataque: turn",
-      board: TURN_AULA,
-      hero: ["As", "8d"],
-      certa: "BET",
-      classe: "Pior top pair que aposta",
-      porque:
-        "na linha do 8, o A-8 ou melhor aposta. É o pior top pair do range de bet, e se tomar check-raise o fold é tranquilo.",
-    },
-    "turn"
-  ),
-  ataque(
-    {
-      id: "a-turn-55",
-      tipo: "Ataque: turn",
-      board: TURN_AULA,
-      hero: ["5s", "5h"],
-      certa: "BET",
-      classe: "Par baixo: bluff polar",
-      porque:
-        "o 55 aposta o turn porque faz foldar todos os T-x. Esse bluff só continua no river quando um draw completa.",
-    },
-    "turn"
-  ),
   // Ataque: river, com o A-T-2-J da aula.
-  ataque(
-    {
-      id: "a-river-a4",
-      tipo: "Ataque: river blank",
-      board: [...TURN_AULA, "3h"],
-      hero: ["Ac", "4c"],
-      certa: "B70",
-      aceita: ["B50"],
-      classe: "Top pair que deu check no turn",
-      porque:
-        "o BB deu check de novo e o seu A virou uma das melhores mãos. Valor com size alto: no mínimo B50, e o B70 é o padrão.",
-    },
-    "river-check"
-  ),
   ataque(
     {
       id: "a-river-a8-blank",
@@ -353,20 +287,6 @@ export const situacoes04: SituacaoRiver[] = [
     },
     "river"
   ),
-  ataque(
-    {
-      id: "a-value-qj-dois-pares",
-      tipo: "Ataque: value bet",
-      board: [...TURN_AULA, "Qd"],
-      hero: ["Qs", "Jc"],
-      certa: "B70",
-      aceita: ["B40", "B50"],
-      classe: "Dois pares fracos no board de Broadway",
-      porque:
-        "o Q-J deu check no turn e fez dois pares, mas não é forte o bastante para apostar pote. O size vai de B40 a B70.",
-    },
-    "river-check"
-  ),
   spotAllIn({
     id: "a-river-allin-range",
     tipo: "Ataque: SPR baixo",
@@ -378,19 +298,6 @@ export const situacoes04: SituacaoRiver[] = [
       "a dama completa as sequências e sobe uma carta, então o bluff é de range inteiro, com 8-x, 9-x e o resto. Com o SPR perto de 1, é all-in e não B70. Em GTO o combo de ouros seria o que não blefa, mas aqui blefa tudo.",
   }),
   // Ataque: monotone.
-  ataque(
-    {
-      id: "a-mono-turn",
-      tipo: "Ataque: monotone",
-      board: ["Kh", "8h", "3h", "5d"],
-      hero: ["Td", "9d"],
-      certa: "BET",
-      classe: "Bluff off-suit com backdoors",
-      porque:
-        "o range de bluff do turn não pode ser só de copas: o T-9 de ouros faz foldar Q-8, K-5 e 3-x e guarda bluff para o flush completar.",
-    },
-    "turn"
-  ),
   ataque(
     {
       id: "a-mono-river",
