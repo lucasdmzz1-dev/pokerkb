@@ -315,11 +315,10 @@ export const situacoes04: SituacaoRiver[] = [
       tipo: "Ataque: value bet",
       board: ["Ac", "Kh", "8s", "4d", "3c"],
       hero: ["As", "Kd"],
-      certa: "B40",
-      aceita: ["B50"],
+      certa: "B70",
       classe: "Dois pares que bloqueiam dois pares",
       porque:
-        "o A-K bloqueia os dois pares que o BB pode ter, e a frequência deles cai. Dá para apostar meio pote.",
+        "o A-K bloqueia os dois pares que o BB pode ter, e a frequência deles cai, mas é o top do range e o BB ainda paga muita coisa. O size padrão é o B70.",
     },
     "river"
   ),
