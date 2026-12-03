@@ -291,11 +291,11 @@ export const situacoes04: SituacaoRiver[] = [
       tipo: "Ataque: draw completa",
       board: [...TURN_AULA, "Qd"],
       hero: ["5s", "5h"],
-      certa: "B100",
-      aceita: ["B70"],
+      certa: "B70",
+      aceita: ["B100"],
       classe: "Bluff polar com o draw completo",
       porque:
-        "a dama completa a Broadway e o 55 volta a representar valor. Bluff com size alto, porque o objetivo é gerar fold equity.",
+        "a dama completa a Broadway e o 55 volta a representar valor. Sem blockers da sequência, o bluff fica no B70. O B100 é para quem bloqueia a sequência.",
     },
     "river"
   ),
@@ -305,11 +305,11 @@ export const situacoes04: SituacaoRiver[] = [
       tipo: "Ataque: bluff natural",
       board: ["9c", "8d", "2s", "Kh", "3d"],
       hero: ["Th", "Js"],
-      certa: "B100",
-      aceita: ["B70"],
+      certa: "B70",
+      aceita: ["B100"],
       classe: "Bluff natural: T-J com a broca perdida",
       porque:
-        "o T-J tem blockers reais e pertence ao range de continuação, então continua blefando até no river blank. Size alto.",
+        "o T-J tem blockers reais e pertence ao range de continuação, então continua blefando até no river blank. No river blank o size é um só, o B70.",
     },
     "river"
   ),
