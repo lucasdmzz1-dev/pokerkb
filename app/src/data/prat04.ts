@@ -242,6 +242,19 @@ export const situacoes04: SituacaoRiver[] = [
   ),
   ataque(
     {
+      id: "a-river-a8-blank",
+      tipo: "Ataque: river blank",
+      board: [...TURN_AULA, "6s"],
+      hero: ["As", "8d"],
+      certa: "CHECK",
+      classe: "Top pair fraco que não blefa",
+      porque:
+        "o A-8 bloqueia os A-x que o BB folda, e o alvo do blefe é justamente o que ele folda. Sem o draw completar, a mão não blefa.",
+    },
+    "river"
+  ),
+  ataque(
+    {
       id: "a-river-55-completa",
       tipo: "Ataque: draw completa",
       board: [...TURN_AULA, "Qd"],
