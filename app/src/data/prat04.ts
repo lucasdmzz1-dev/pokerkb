@@ -295,6 +295,20 @@ export const situacoes04: SituacaoRiver[] = [
     },
     "river"
   ),
+  ataque(
+    {
+      id: "a-value-ak-broadway",
+      tipo: "Ataque: value bet",
+      board: [...TURN_AULA, "Qd"],
+      hero: ["As", "Kh"],
+      certa: "B70",
+      aceita: ["B100"],
+      classe: "Nuts que bloqueiam os top pairs",
+      porque:
+        "o A-K completa a Broadway no B70 do turn e do river. O size é B70, e não maior, porque a mão bloqueia muitos top pairs que pagariam.",
+    },
+    "river"
+  ),
   // Ataque: monotone.
   ataque(
     {
