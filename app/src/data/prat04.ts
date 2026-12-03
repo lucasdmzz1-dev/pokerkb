@@ -175,6 +175,37 @@ function spotAllIn(b: Base): SituacaoRiver {
   }
 }
 
+// Turn blank com vantagem de nuts: aposta geométrica no turn (o mesmo size no turn e no
+// river) e all-in no river. Com flop de 1/3, o turn sai perto de 114% do pote.
+const GEO = (-1 + Math.sqrt(1 + (2 * (38 - FLOP)) / POTE_TURN)) / 2
+const TURN_GEO = r2(POTE_TURN * GEO)
+
+function spotGeo(b: Base): SituacaoRiver {
+  return {
+    ...b,
+    heroPos: "HJ",
+    vilaoPos: "BB",
+    pote: r2(POTE_TURN + 2 * TURN_GEO),
+    stack: r2(38 - FLOP - TURN_GEO),
+    passos: [
+      ...BASE,
+      { rua: "Flop" },
+      { nome: "BB", acao: "Check" },
+      { nome: "HJ", acao: `Bet ${fmt(FLOP)}` },
+      { nome: "BB", acao: "Call" },
+      { rua: "Turn" },
+      { nome: "BB", acao: "Check" },
+      { nome: "HJ", acao: `Bet ${fmt(TURN_GEO)}` },
+      { nome: "BB", acao: "Call" },
+      { rua: "River" },
+      { nome: "BB", acao: "Check" },
+    ],
+    acaoVilao: "",
+    acoes: ["CHECK", "B50", "B70", "B100", "ALLIN"],
+    ilustrativo: true,
+  }
+}
+
 const TURN_AULA = ["Ad", "Tc", "2s", "Jh"]
 
 export const situacoes04: SituacaoRiver[] = [
@@ -288,32 +319,26 @@ export const situacoes04: SituacaoRiver[] = [
     "river"
   ),
   // Ataque: size de valor pelo que a mão bloqueia.
-  ataque(
-    {
-      id: "a-value-k9",
-      tipo: "Ataque: value bet",
-      board: ["Kd", "9c", "4s", "2h", "7c"],
-      hero: ["Ks", "9h"],
-      certa: "B100",
-      classe: "Dois pares que não bloqueiam nada",
-      porque:
-        "o K-9 não bloqueia dois pares do BB, que nunca foldam. Value com o size máximo para extrair tudo.",
-    },
-    "river"
-  ),
-  ataque(
-    {
-      id: "a-value-ak",
-      tipo: "Ataque: value bet",
-      board: ["Ac", "Kh", "8s", "4d", "3c"],
-      hero: ["As", "Kd"],
-      certa: "B70",
-      classe: "Dois pares que bloqueiam dois pares",
-      porque:
-        "o A-K bloqueia combos de A-x do BB e tem argumento para o B70. O B40 fica para o board molhado com sequência, em que a mão também bloqueia o top pair.",
-    },
-    "river"
-  ),
+  spotGeo({
+    id: "a-value-k9",
+    tipo: "Ataque: value bet",
+    board: ["Kd", "9c", "4s", "2h", "7c"],
+    hero: ["Ks", "9h"],
+    certa: "ALLIN",
+    classe: "Dois pares que não bloqueiam nada",
+    porque:
+      "o turn blank é geométrico e o river vai de all-in. O K-9 não bloqueia dois pares, que o BB não folda, então extrai tudo.",
+  }),
+  spotGeo({
+    id: "a-value-ak",
+    tipo: "Ataque: value bet",
+    board: ["Ac", "Kh", "8s", "4d", "3c"],
+    hero: ["As", "Kd"],
+    certa: "ALLIN",
+    classe: "Dois pares no turn blank geométrico",
+    porque:
+      "o turn blank é geométrico: o mesmo size no turn e no river, e all-in no river. O A-K aposta valor com a stack toda.",
+  }),
   ataque(
     {
       id: "a-value-ak-broadway",
