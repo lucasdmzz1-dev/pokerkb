@@ -20,6 +20,7 @@ const MODULOS: Record<string, string> = {
   "15": "Bet vs Missed C-Bet",
   "17": "BB Raise Pot vs SB",
   "18": "XC e Play River",
+  "19": "Delayed C-Bet Turn OOP",
 }
 
 // Poucas mãos num tipo: a porcentagem engana, então o número de mãos aparece junto.
