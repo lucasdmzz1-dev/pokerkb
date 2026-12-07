@@ -27,6 +27,7 @@ Teoria de torneio (ChipEV, foco em 20-40bb, formato Bounty/KO), um módulo por t
 | 15 | `15-Bet-vs-Missed/` | PÓS | Finalizado |
 | 16 | `16-PKO/` | PRÉ | v1.2, regra v3 (170 mãos); arquivos de trabalho em `tools/pko/` |
 | 18 | `18-XC-Play-River/` | PÓS | v1.0: guideline, aula, 17 regras e 11 exercícios; faltam solver e Prática |
+| 19 | `19-Delayed-CBet-Turn/` | PÓS | v1.0: guideline, 2 aulas, 19 regras, 8 exercícios e exemplos para a Prática; faltam solver e Prática |
 
 O detalhe do que falta em cada módulo está no `06-Pendencias.md` dele e em `theory/retomada-main-teoria.md`.
 
