@@ -16,6 +16,7 @@ const TEMA_DO_MODULO: Record<string, Tema> = {
   "15": "bet",
   "17": "bb",
   "18": "xc",
+  "19": "delayed",
 }
 
 interface Pedido {

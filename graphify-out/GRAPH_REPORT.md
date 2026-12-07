@@ -1,17 +1,17 @@
-# Graph Report - teoria-delayed-cbet-turn-f936c7  (2026-12-07)
+# Graph Report - delayed-cbet-exercises-ff1403  (2026-12-07)
 
 ## Corpus Check
-- 365 files · ~342,753 words
+- 367 files · ~345,402 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 11 file(s) not represented in the graph (top: (none) 7, .example 1, .css 1)
 
 ## Summary
-- 3106 nodes · 6255 edges · 219 communities (185 shown, 34 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 248 edges (avg confidence: 0.87)
+- 3131 nodes · 6360 edges · 229 communities (193 shown, 36 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 249 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `302a52a5`
+- Built from commit: `c7917b13`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -37,11 +37,11 @@
 - Exemplo 88 river A dobrado (B70 value)
 - pratica-cbet40.tsx
 - 02 - CBET IP 40BB GUIDELINE.md
-- App.tsx
-- pratica.tsx
+- cards.tsx
+- treino.tsx
 - 00-Home.md
 - Theory Index
-- tipos.ts
+- teoria-modulo.tsx
 - XR Deep boards conectados
 - XR Deep boards secos
 - hud.tsx
@@ -49,7 +49,7 @@
 - C-Bet IP Short Stack (Módulo 01)
 - Probe Turn: guia visual (infografia)
 - Videoaulas – Third Barrel (aula prática)
-- pratica-bb.tsx
+- prat17.ts
 - 06 - XR SHORT GUIDELINE.md
 - 19 - DELAYED CBET TURN GUIDELINE.md
 - 05 - CBET OOP 40BB GUIDELINE.md
@@ -63,7 +63,7 @@
 - painel.ts
 - 17-BB-Raised-Pot-vs-SB-Limp/06-Pendencias.md
 - Parte 1 — Teoria
-- pratica-3bet.tsx
+- prat08.ts
 - prat05.ts
 - Third Barrel por Bluff
 - Poker Knowledge Base
@@ -72,17 +72,17 @@
 - Rule
 - prat04.ts
 - Módulo 13 — ICM e Risk Premium
-- Notas de PKO e como entram no modelo
+- Regras vivas: BTN contra 1 open em PKO
 - render
 - 🏠 Home — Poker Knowledge Base
 - Exercícios Bet Check Bet
 - MAPA-PRE-POS.md
 - Atualizações de 02/11/2026
 - Vs Third Barrel
-- pratica-river.tsx
+- shuffle
 - ranges.ts
 - 3. Board High Card Conectado
-- RelatarErro
+- pratica-delayed.tsx
 - 11. REGRAS CONSOLIDADAS
 - Parte 3 — Guideline por turn (base: 875 com flush draw)
 - Parte 4 — Padrões que se repetem em todos os turns
@@ -105,7 +105,7 @@
 - 19-Delayed-CBet-Turn/README.md
 - Guideline em imagem do instrutor (segunda versão)
 - 11-Mapa-por-Textura.md
-- pratica-oop.tsx
+- analise.tsx
 - Parte 1 — 3bet contra open
 - Construção do Split Range
 - 10-Exemplos-Pratica.md
@@ -116,7 +116,7 @@
 - SPLIT 25%
 - compilerOptions
 - scripts
-- mesa.tsx
+- pratica.tsx
 - Parte 2 — As frequências (range classes)
 - 03 — GUIDELINE DA AULA DO BB (09/11/2026)
 - icm-ranges.tsx
@@ -128,12 +128,12 @@
 - Introdução ao Second Barrel
 - Parte 3 — Os sizes
 - compilerOptions
-- Parte 5 — Como dividir o bucket na mesa
+- Playbook: coleta de árvores do 4BET Trainer por automação
 - 2. CONCEITO CENTRAL
 - Parte 6 — Ajustes por posição, stack e adversário
 - Valor é relativo ao range adversário
 - Parte 6 — Squeeze
-- rotuloMes
+- leitor.tsx
 - 12 - RETA FINAL GUIDELINE.md
 - Boards Pareados (XR Deep)
 - _TEMPLATE/12-Padroes.md
@@ -164,15 +164,15 @@
 - Exemplo K9 river Blank (B70 bluff)
 - Exemplo T6 river K (B100 bluff)
 - Notas do usuário (conhecimento de mesa)
-- Fontes Oficiais (Guideline, Videoaulas, Solver, Exercícios, Correções do instrutor)
+- Critério de Prioridade das Fontes (Instrutor > Solver > Aula > Guideline > Exercícios)
 - 17-BB-Raised-Pot-vs-SB-Limp/08-Referencias.md
-- m18.ts
+- Notas de PKO e como entram no modelo
 - Site do Poker KB
 - Contexto Obrigatório (Stack, Spot, Posição, Ranges, Street, Fonte)
 - _TEMPLATE/04-Exercicios.md
-- pratica-cbet.tsx
+- PraticaCbet
 - allowBuilds
-- teoria-modulo.tsx
+- teoria-14.tsx
 - tsconfig.json
 - Parte 1 — Como o bounty entra
 - 6. DINÂMICO AX
@@ -195,27 +195,37 @@
 - KB-003 — Module Template
 - Respostas do autor de 04/11/2026
 - 18-XC-Play-River/06-Pendencias.md
-- m12.ts
+- Pratica3bet
 - Changelog — Delayed C-Bet Turn OOP
-- m10.ts
+- Retomada do MAIN CHAT TEORIA
 - 18-XC-Play-River/02-VideoAulas.md
 - Parte 1 — O ponto de partida: o range de check atrás do BTN
-- react
+- utils.ts
 - 18-XC-Play-River/09-Decisoes.md
-- mod15.ts
+- retomada-pko.md
 - Parte 2 — O que alarga ou aperta o range
 - 18-XC-Play-River/08-Referencias.md
 - Changelog — XC e Play River
-- typescript@~6.0.2
+- tabs.tsx
 - C-Bet OOP Separado de Outros Módulos
-- Ordem de prioridade das fontes (ICM)
+- TURN — 3BET POT
 - 18-XC-Play-River/03-Solver.md
-- Decisão 2 — Cada regra começa pelo que fazer (Faça/Por quê/Exemplo)
+- 01-Guideline.md
+- _TEMPLATE/03-Solver.md
+- _TEMPLATE/07-Changelog.md
+- _TEMPLATE/08-Referencias.md
+- 3. XR por Valor
+- DIFERENÇA DE STACK
+- DIFERENÇA DE POSIÇÃO
+- GUIDELINE X SOLVER
+- prettier-plugin-tailwindcss@^0.8.1
+- 02.1 — SHORT STACK
+- BOARD SECO
 - 14 - PROBE TURN GUIDELINE.md
+- PRINCÍPIOS FUNDAMENTAIS
 - Flop
 - Situação 3 — Hero BB
 - vite.config.ts
-- Parte 7 — Turn e river (o que não muda)
 - Atualizações de 04/11/2026
 - Pendências da Teoria no site
 - SPLIT B70
@@ -229,15 +239,15 @@
 - Efeitos dentro de uma mesma árvore
 
 ## God Nodes (most connected - your core abstractions)
-1. `writeJSON()` - 61 edges
-2. `Button()` - 53 edges
+1. `writeJSON()` - 65 edges
+2. `Button()` - 55 edges
 3. `Theory Index` - 52 edges
-4. `react` - 50 edges
-5. `lerSessoes()` - 41 edges
-6. `Pratica3bet()` - 37 edges
-7. `PraticaRiver()` - 36 edges
-8. `PageHeader()` - 35 edges
-9. `shuffle()` - 35 edges
+4. `react` - 51 edges
+5. `lerSessoes()` - 45 edges
+6. `shuffle()` - 38 edges
+7. `PageHeader()` - 37 edges
+8. `Pratica3bet()` - 37 edges
+9. `PraticaRiver()` - 36 edges
 10. `PraticaBarrel()` - 35 edges
 
 ## Surprising Connections (you probably didn't know these)
@@ -245,10 +255,10 @@
   docs/Site-Poker-KB.md → app/src/lib/poker.ts
 - `Padrão dos temas da Prática` --references--> `RngStrip()`  [INFERRED]
   docs/Site-Poker-KB.md → app/src/components/poker/cards.tsx
-- `5. Convenções` --references--> `destacar()`  [INFERRED]
-  docs/Pratica-Novo-Tema.md → app/src/components/poker/destacar.tsx
 - `5. Convenções` --references--> `RelatarErro()`  [INFERRED]
   docs/Pratica-Novo-Tema.md → app/src/components/poker/relatar-erro.tsx
+- `Padrão dos temas da Prática` --references--> `estadoDe()`  [INFERRED]
+  docs/Site-Poker-KB.md → app/src/components/poker/resposta.tsx
 - `Padrão dos temas da Prática` --references--> `nivelDe()`  [INFERRED]
   docs/Site-Poker-KB.md → app/src/data/prat08.ts
 
@@ -268,31 +278,31 @@
 - **Fatores que ampliam o range do BTN em PKO** — theory_tools_pko_pko_conhecimento_help_value, theory_tools_pko_pko_conhecimento_cobertura, theory_tools_pko_pko_conhecimento_risk_premium, theory_tools_pko_pko_conhecimento_dead_money_bounty, theory_tools_pko_regras_vivas_pko_btn_largura_no [INFERRED 0.85]
 - **Sizing de river por textura: blank vs board que esquisitou (B70 vs Overbet)** — theory_11_value_bet_masterclass_05_regras_consolidadas_regra_3_board_completa_draw_size_menor, theory_11_value_bet_masterclass_05_regras_consolidadas_regra_4_board_blank_size_alto, theory_11_value_bet_masterclass_05_regras_consolidadas_regra_5_carta_alta_nao_e_blank, theory_11_value_bet_masterclass_05_regras_consolidadas_regra_6_dois_sizes_river, theory_11_value_bet_masterclass_05_regras_consolidadas_regra_7_river_blank_vs_muda_nuts [INFERRED 0.85]
 
-## Communities (219 total, 34 thin omitted)
+## Communities (229 total, 36 thin omitted)
 
 ### Community 0 - "Decisões – Probe Turn"
 Cohesion: 0.22
 Nodes (26): Perguntas dos alunos — adaptação ao field (buy-ins US$ 250 vs 70/100), O board mais errado: 875 com turn 9, VideoAulas — Probe Turn, Resumo da aula em cinco linhas (B70, B100, B40, B40, B70 + bluff), Anotações do instrutor (Bloco de Notas), Solver — Probe Turn (anotações do instrutor), Quadro por turn (anotações), Sigla 2P com dois sentidos (dois pares / duas pontas) (+18 more)
 
 ### Community 1 - "leaks.tsx"
-Cohesion: 0.19
-Nodes (23): ComparacaoHud(), Comparacao(), ComparacaoLeaks(), LeaksLista(), adicionar(), mesesDe(), useLeaks(), Vista() (+15 more)
+Cohesion: 0.15
+Nodes (29): Celula(), ComparacaoHud(), ExploradorHud(), definir(), numero(), Pilula(), Comparacao(), ComparacaoLeaks() (+21 more)
 
 ### Community 2 - "Solver — ICM e Risk Premium (25% vs 16% field left)"
 Cohesion: 0.23
 Nodes (11): Solver — ICM e Risk Premium (25% vs 16% field left), Spot 6 — BB (21bb) contra o open do CO (64bb), Spot 4 — BTN (125bb) contra o open do HJ, Spot 3 — BTN (26bb) contra o open do LJ, Spot 9 — Blind war: SB (36,5bb) coberto pelo BB, Spot 8 — Blind war: SB (45,5bb) cobrindo o BB, Spot 10 — Blind war: SB (10,5bb) contra o BB, Spot 7 — CO (34bb) contra o open do HJ (+3 more)
 
 ### Community 3 - "blocos.tsx"
-Cohesion: 0.18
-Nodes (20): AcentoCtx, ACENTOS, BoardExemplo(), CartaoItem(), ItemLista, ItemTexto(), Lista(), ListaPassos() (+12 more)
+Cohesion: 0.17
+Nodes (22): AcentoCtx, ACENTOS, BoardExemplo(), CartaoItem(), ItemLista, ItemTexto(), Lista(), ListaPassos() (+14 more)
 
 ### Community 4 - "pratica-barrel.tsx"
 Cohesion: 0.13
-Nodes (24): AcaoBarrel, PosBarrel, POTE_PRE, SituacaoBarrel, situacoesBarrel, TURN_BARREL, TurnBarrel, TurnInfo (+16 more)
+Nodes (23): AcaoBarrel, PosBarrel, POTE_PRE, SituacaoBarrel, situacoesBarrel, TURN_BARREL, TurnBarrel, TurnInfo (+15 more)
 
 ### Community 5 - "writeJSON"
-Cohesion: 0.12
-Nodes (39): RadioGroup(), randomInt(), rng(), shuffle(), lerSessoes(), writeJSON(), tirar(), levar() (+31 more)
+Cohesion: 0.13
+Nodes (30): lerSessoes(), writeJSON(), levar(), levar(), contagem(), PraticaBB(), comecar(), encerrar() (+22 more)
 
 ### Community 6 - "with"
 Cohesion: 0.05
@@ -307,8 +317,8 @@ Cohesion: 0.08
 Nodes (23): Ajuste ao perfil do vilão, Aula A — Delayed C-Bet OOP, Aula B — Titanium: Delayed C-Bet Turn OOP, B40: flush completo, B40: sequência de quatro, B70, Bluff de B100, Contexto (+15 more)
 
 ### Community 9 - "15 - BET VS MISSED GUIDELINE.md"
-Cohesion: 0.11
-Nodes (31): Best of best method (multiway antigo), VideoAulas — Bet vs Missed C-Bet, Filtrar mãos de bet vs missed no Hand2Note, Revisão de mãos do flop (AJ no A-K-2, 8-8 em board low, A-J no J-J-9), Solver — Bet vs Missed C-Bet (guideline em imagem), Padrões: B25 em boards com thin value; sem 100% no conectado high, monotone e dobrado, Exercícios — Bet vs Missed C-Bet, 34 exercícios de conceito (Bet vs Missed) (+23 more)
+Cohesion: 0.08
+Nodes (39): Best of best method (multiway antigo), VideoAulas — Bet vs Missed C-Bet, Filtrar mãos de bet vs missed no Hand2Note, Revisão de mãos do flop (AJ no A-K-2, 8-8 em board low, A-J no J-J-9), Solver — Bet vs Missed C-Bet (guideline em imagem), Padrões: B25 em boards com thin value; sem 100% no conectado high, monotone e dobrado, Exercícios — Bet vs Missed C-Bet, 34 exercícios de conceito (Bet vs Missed) (+31 more)
 
 ### Community 10 - "Exercícios — XR Short Stack"
 Cohesion: 0.21
@@ -323,52 +333,52 @@ Cohesion: 0.08
 Nodes (35): Blank real vs carta alta que parece blank, VideoAulas Value Bet Masterclass (19 mãos reais dos alunos), Solver Value Bet Masterclass (pendente), Exercícios Value Bet Masterclass (pendente), Miss Value, Regras Consolidadas – Value Bet Masterclass, Pendência: aula específica sobre Check-Raise ofensivo, Pendência: exercícios formais do módulo 11 (+27 more)
 
 ### Community 13 - "Pendências – ICM e Risk Premium"
-Cohesion: 0.22
-Nodes (20): Curva do ICM comparada a um eletrocardiograma, VideoAulas — ICM e Risk Premium, Exercícios — ICM e Risk Premium (27 questões), Regras Consolidadas – ICM e Risk Premium, ChipEV do LJ e coluna do 8, 9 e 10 — a confirmar, Pendências – ICM e Risk Premium, 27 exercícios de conceito (ICM), Módulo 12 (Reta Final) (+12 more)
+Cohesion: 0.16
+Nodes (24): Curva do ICM comparada a um eletrocardiograma, VideoAulas — ICM e Risk Premium, Exercícios — ICM e Risk Premium (27 questões), Regras Consolidadas – ICM e Risk Premium, ChipEV do LJ e coluna do 8, 9 e 10 — a confirmar, Pendências – ICM e Risk Premium, 27 exercícios de conceito (ICM), Módulo 12 (Reta Final) (+16 more)
 
 ### Community 14 - "18-XC-Play-River/05-Regras-Consolidadas.md"
 Cohesion: 0.04
 Nodes (44): Regra 10 — Kicker do bluffcatcher, Regra 11 — Call pelo size do BTN, Regra 12 — High card no river é overbluffada, Regra 13 — High card: a ordem muda o size, Regra 14 — Sequência de quatro cartas, Regra 15 — Dobra, Regra 16 — Check-raise no river, Regra 17 — Linha contínua é outra coisa (+36 more)
 
 ### Community 15 - "painel.tsx"
-Cohesion: 0.12
-Nodes (27): CiclosAnteriores(), Comparar(), COR_ESTADO, corValor(), EncerrarCiclo(), maosCurto(), numeros(), PainelSemanal() (+19 more)
+Cohesion: 0.13
+Nodes (25): CiclosAnteriores(), Comparar(), COR_ESTADO, corValor(), EncerrarCiclo(), maosCurto(), numeros(), sinal() (+17 more)
 
 ### Community 16 - "19-Delayed-CBet-Turn/05-Regras-Consolidadas.md"
 Cohesion: 0.09
 Nodes (22): Regra 10 — B40 no flush completo aposta os melhores top pairs ou melhor, Regra 11 — B40 na sequência aposta dois pares ou melhor, Regra 12 — Board dobrado vai a pote, Regra 13 — Top set dá check contra size alto, Regra 14 — Ax fraco em board A-high conectado dá check, Regra 15 — Se o vilão não folda, não blefa, Regra 16 — Stack curto reduz o size alto, Regra 17 — Ajuste ao perfil (+14 more)
 
 ### Community 17 - "08 - 3BET POT GUIDELINE.md"
-Cohesion: 0.05
-Nodes (42): Versões 1.0–1.3 do Módulo 3BET POT, 01.1 — SHORT STACK, 01.2 — DEEP STACK, 01 — 3BET POT OOP, 02.1 — SHORT STACK, 02.2 — DEEP STACK, 02 — 3BET POT IP, 3BET POT — GUIDELINE (+34 more)
+Cohesion: 0.09
+Nodes (22): Versões 1.0–1.3 do Módulo 3BET POT, 01.1 — SHORT STACK, 01.2 — DEEP STACK, 01 — 3BET POT OOP, 02.2 — DEEP STACK, 02 — 3BET POT IP, 3BET POT — GUIDELINE, B25 (+14 more)
 
 ### Community 19 - "pratica-cbet40.tsx"
 Cohesion: 0.13
-Nodes (17): AcaoCbet40, BOARD_CBET40, BoardCbet40, PosCbet40, SituacaoCbet40, situacoesCbet40, ItemSessao, Sessao (+9 more)
+Nodes (14): AcaoCbet40, BOARD_CBET40, BoardCbet40, PosCbet40, SituacaoCbet40, situacoesCbet40, ler(), Pedido (+6 more)
 
 ### Community 20 - "02 - CBET IP 40BB GUIDELINE.md"
-Cohesion: 0.37
+Cohesion: 0.31
 Nodes (14): Flashcards — C-Bet IP 40bb, Ajustes para Short Stack (<15bb), Guideline – C-Bet IP 40bb, Objetivo, Videoaulas – C-Bet IP 40bb, Solver – C-Bet IP 40bb, Exercícios – C-Bet IP 40bb, Regras Consolidadas – C-Bet IP 40bb (+6 more)
 
-### Community 21 - "App.tsx"
-Cohesion: 0.10
-Nodes (21): App(), Layout(), LINKS, RngPlate(), Popover(), PopoverContent(), PopoverTrigger(), arquivos (+13 more)
+### Community 21 - "cards.tsx"
+Cohesion: 0.11
+Nodes (19): BG, NOME, RngBarra(), RngPlate(), SUIT, SuitKey, WIDTH, arquivos (+11 more)
 
-### Community 22 - "pratica.tsx"
-Cohesion: 0.07
-Nodes (40): MeusDados(), importar(), PrimeirosPassos(), agrupar(), Linha, Modulo(), treinarErros(), MODULOS (+32 more)
+### Community 22 - "treino.tsx"
+Cohesion: 0.14
+Nodes (18): agrupar(), Linha, Modulo(), treinarErros(), MODULOS, nomeDoTipo(), Ranking(), Total() (+10 more)
 
 ### Community 23 - "00-Home.md"
-Cohesion: 0.07
-Nodes (30): Flashcards, Ligações, Spot Solver: Hero BB vs BTN C-Bet, Flashcards — XR Deep Stack, 10. Proteção de Range, 11. SPR e Construção de Pote, 12. Conceito Central, 1. Construção do XR Deep Stack (+22 more)
+Cohesion: 0.08
+Nodes (26): Flashcards, Ligações, Spot Solver: Hero BB vs BTN C-Bet, Flashcards — XR Deep Stack, 10. Proteção de Range, 11. SPR e Construção de Pote, 12. Conceito Central, 1. Construção do XR Deep Stack (+18 more)
 
 ### Community 24 - "Theory Index"
-Cohesion: 0.04
-Nodes (44): Decision Engine, Documentation Order (ordem de migração), Structural Board Classification (MODULE_FUNDAMENTALS_BOARD_STRUCTURE), C-Bet Flop IP (MODULE_SRP_IP_CBET_FLOP), Second Barrel IP (MODULE_SRP_IP_SECOND_BARREL), Third Barrel IP (MODULE_SRP_IP_THIRD_BARREL), C-Bet Flop OOP (MODULE_SRP_OOP_CBET_FLOP), Second Barrel OOP (MODULE_SRP_OOP_SECOND_BARREL) (+36 more)
+Cohesion: 0.09
+Nodes (21): Decision Engine, Documentation Order (ordem de migração), Structural Board Classification (MODULE_FUNDAMENTALS_BOARD_STRUCTURE), C-Bet Flop IP (MODULE_SRP_IP_CBET_FLOP), Second Barrel IP (MODULE_SRP_IP_SECOND_BARREL), Third Barrel IP (MODULE_SRP_IP_THIRD_BARREL), C-Bet Flop OOP (MODULE_SRP_OOP_CBET_FLOP), Second Barrel OOP (MODULE_SRP_OOP_SECOND_BARREL) (+13 more)
 
-### Community 25 - "tipos.ts"
-Cohesion: 0.10
-Nodes (17): m16, m01, m02, m03, m04, m05, m06, m07 (+9 more)
+### Community 25 - "teoria-modulo.tsx"
+Cohesion: 0.06
+Nodes (34): m16, m01, m02, m03, m04, m05, m06, m07 (+26 more)
 
 ### Community 26 - "XR Deep boards conectados"
 Cohesion: 0.13
@@ -379,8 +389,8 @@ Cohesion: 0.28
 Nodes (8): Boards Secos (XR Deep), Showdown Value e Escolha entre XR e XC, Board A♠6♦4♣, Board K♣7♦2♠, Board K♠8♦3♣, Exercício A5s x 96s em K♣7♦2♠, Exercício Q5o em A♠6♦4♣, BDFD + BDSTR8
 
 ### Community 29 - "hud.tsx"
-Cohesion: 0.12
-Nodes (31): Celula(), ExploradorHud(), definir(), numero(), Pilula(), useHud(), Bloco, BLOCOS (+23 more)
+Cohesion: 0.14
+Nodes (26): useHud(), Bloco, BLOCOS, CHAVE_FIXADAS, CHAVE_TOL, COR_NIVEL, distanciaMeta(), ehObj() (+18 more)
 
 ### Community 30 - "01 - CBET IP SHORT GUIDELINE.md"
 Cohesion: 0.06
@@ -398,9 +408,9 @@ Nodes (19): B100: trinca, TP muito forte, board seco, B40: vilão dá raise, thi
 Cohesion: 0.10
 Nodes (21): Stack Geometry / Sizing Geométrico, Blockers (bloquear valor, desbloquear folds naturais), Videoaulas – Third Barrel (aula prática), Fold Equity, Ranking de bluff-catchers no River, Turn Seco x Turn Dinâmico (Vs Third Barrel), Critérios de defesa: MDF, Blockers, Qualidade do Bluff Catcher, Solver – Third Barrel (+13 more)
 
-### Community 34 - "pratica-bb.tsx"
-Cohesion: 0.13
-Nodes (15): destacar(), BoardBBTreino, BOARDS_BB, EstrategiaBB, GrupoBB, Resultado, SituacaoBB, situacoesBB (+7 more)
+### Community 34 - "prat17.ts"
+Cohesion: 0.18
+Nodes (17): BoardBBTreino, BOARDS_BB, bucketBB(), bucketImg1(), EstrategiaBB, gerar(), GrupoBB, Resultado (+9 more)
 
 ### Community 35 - "06 - XR SHORT GUIDELINE.md"
 Cohesion: 0.10
@@ -428,11 +438,11 @@ Nodes (7): BLEFE, BOARD COM SEQUÊNCIA, CHECK CALL, CHECK RAISE, Estratégia:, S
 
 ### Community 41 - "package.json"
 Cohesion: 0.15
-Nodes (12): prettier-plugin-tailwindcss@^0.8.1, @types/node@^24, @types/react@^19, @types/react-dom@^19, name, private, type, version (+4 more)
+Nodes (12): @types/node@^24, @types/react@^19, @types/react-dom@^19, typescript@~6.0.2, name, private, type, version (+4 more)
 
 ### Community 42 - "nuvem.ts"
-Cohesion: 0.09
-Nodes (55): Fase, Login(), enviar(), Portao(), entrouComSessao(), sairDaConta(), Arquivo, baixarBackup() (+47 more)
+Cohesion: 0.06
+Nodes (64): Layout(), LINKS, enviar(), Fase, Login(), enviar(), Portao(), entrouComSessao() (+56 more)
 
 ### Community 43 - "09 - BET CHECK BET GUIDELINE.md"
 Cohesion: 0.29
@@ -444,7 +454,7 @@ Nodes (14): Parte 3 — Adaptações na prática, Regra 19 — Conheça a refer�
 
 ### Community 45 - "painel.ts"
 Cohesion: 0.13
-Nodes (28): levar(), EscolherLeaks(), adicionar(), ciclosValidos(), doisDigitos(), ehObj(), Grupo, leakNoPainel() (+20 more)
+Nodes (28): levar(), adicionar(), ciclosValidos(), doisDigitos(), ehObj(), Grupo, leakNoPainel(), lerPainel() (+20 more)
 
 ### Community 46 - "17-BB-Raised-Pot-vs-SB-Limp/06-Pendencias.md"
 Cohesion: 0.06
@@ -454,20 +464,20 @@ Nodes (30): 10. Ponte com os módulos 12 e 13, 11. Critério entre Q-6-3 e T-7-4
 Cohesion: 0.15
 Nodes (13): Parte 1 — Teoria, Regra 10 — A estrutura de pagamento muda o RP, Regra 11 — O RP só é negativo com recompensa por eliminação, Regra 12 — Use a escala 5, 10 e 15, Regra 1 — Risk premium é o extra de equity que você precisa, Regra 2 — O RP vale em todas as streets, Regra 3 — O RP é de um jogador contra outro, Regra 4 — Três fatores definem o RP (+5 more)
 
-### Community 48 - "pratica-3bet.tsx"
-Cohesion: 0.07
-Nodes (46): Checkbox(), AcaoTb, aposta(), Arvore, ARVORE_DA, BOARDS_TB, BoardTb, COTA (+38 more)
+### Community 48 - "prat08.ts"
+Cohesion: 0.10
+Nodes (28): AcaoTb, aposta(), Arvore, ARVORE_DA, BOARDS_TB, BoardTb, COTA, cotaDe() (+20 more)
 
 ### Community 49 - "prat05.ts"
-Cohesion: 0.12
-Nodes (31): ap(), BROCA_BET(), classeMao(), decidir(), decidirRegras(), Decisao, descreverNaipes(), divisaoOverpair() (+23 more)
+Cohesion: 0.09
+Nodes (38): AcaoOop, ap(), BROCA_BET(), Cenario, classeMao(), decidir(), decidirRegras(), Decisao (+30 more)
 
 ### Community 50 - "Third Barrel por Bluff"
 Cohesion: 0.40
 Nodes (5): Objetivo, Objetivo, Parte Linear, Parte Polar, Third Barrel por Bluff
 
 ### Community 51 - "Poker Knowledge Base"
-Cohesion: 0.11
+Cohesion: 0.12
 Nodes (19): Economia de limite, graphify, Onde começar, Site, Decision Engine, Hand Analyzer, Leak Finder, Poker App (+11 more)
 
 ### Community 52 - "Regras Consolidadas — C-Bet OOP"
@@ -476,7 +486,7 @@ Nodes (23): Construir Pote ou Realizar Equity?, VideoAulas — C-Bet OOP, EP com
 
 ### Community 53 - "dependencies"
 Cohesion: 0.10
-Nodes (20): dependencies, class-variance-authority@^0.7.1, cn@^0.5.1, @fontsource-variable/geist@^5.3.0, @fontsource-variable/schibsted-grotesk@^5.3.0, @fontsource-variable/source-serif-4@^5.3.1, radix-ui@^1.8.1, react@^19.3.1 (+12 more)
+Nodes (20): dependencies, class-variance-authority@^0.7.1, @fontsource-variable/geist@^5.3.0, @fontsource-variable/schibsted-grotesk@^5.3.0, @fontsource-variable/source-serif-4@^5.3.1, lucide-react@^1.65.0, radix-ui@^1.8.1, react@^19.3.1 (+12 more)
 
 ### Community 54 - "Rule"
 Cohesion: 0.12
@@ -484,15 +494,15 @@ Nodes (15): Strategy Profiles (GTO / Simplified Human / Population Exploit), Boa
 
 ### Community 55 - "prat04.ts"
 Cohesion: 0.06
-Nodes (49): Pos, ataque(), BASE, defesa(), FLOP, FLOP_BAIXO, historia(), Linha (+41 more)
+Nodes (48): Pos, ataque(), BASE, defesa(), FLOP, FLOP_BAIXO, historia(), Linha (+40 more)
 
 ### Community 56 - "Módulo 13 — ICM e Risk Premium"
 Cohesion: 0.27
 Nodes (11): Blind war no ICM, Cinco perguntas antes de agir (ICM), Curva do ICM, Módulo 13 — ICM e Risk Premium, Escala de RP de 5, 10 e 15%, Diferença ICM vs ChipEV, Quem cobre quem, Risk Premium (RP) (+3 more)
 
-### Community 57 - "Notas de PKO e como entram no modelo"
-Cohesion: 0.06
-Nodes (58): All-in não entra na grade, Campo cl: 10 classes de mão (Pa, Pm, Pb, As, Ks, QJs, Sc, Ao, Bo, Oo), Campo grid: 169 células r-c em passos de 5%, Campo rp: Risk Premium hero vs opener, Coleta antiga claude_pko_btn (descartada), Dicionário dos dados das árvores (pko-arvores-btn.json), 4BET Trainer — aba Solver (HRC Library), Nó (árvore + opener; chave única id + op) (+50 more)
+### Community 57 - "Regras vivas: BTN contra 1 open em PKO"
+Cohesion: 0.16
+Nodes (21): Ordem de entrada das mãos (terços ~24%, ~29%, ~41%), Stack relativo à média do torneio, Como gravar daqui para frente, config_trainer: Facing RFI, RNG OFF, Close Decisions, Dicionário do registro de mãos do PKO, pko-maos-jogadas.csv (170 mãos, 42 colunas), Sessão 3 (100 mãos, v3), Sessões 1 e 2 (70 mãos, v1 e v2) (+13 more)
 
 ### Community 58 - "render"
 Cohesion: 0.24
@@ -507,8 +517,8 @@ Cohesion: 0.16
 Nodes (11): Alvo do Bluff (qual parte do range adversário fazer foldar), Blockers dependem do alvo do bluff, Exercício 01 — A♣9♠ em T-7-3-3-Q (High Card, CHECK), Exercício 02 — K♠3♠ com Ás no river (Dinâmico Ax, CHECK), Exercício 04 — K♦9♦ em Q-2-5-6-T (Blank, BET B70 BLUFF), Exercício 06 — T♣6♣ em 5♦Q♣A♠7♦K♠ (High Card, BET B100 BLUFF), Exercícios Bet Check Bet, B100 (Bet Check Bet) (+3 more)
 
 ### Community 61 - "MAPA-PRE-POS.md"
-Cohesion: 0.07
-Nodes (24): CLAUDE.md — Poker Knowledge Base (theory), Estudo PKO (BTN contra um open) em andamento, Padrão de um módulo (10 arquivos), Chat PRÉ-FLOP, Chat PÓS-FLOP, Ligações, MAIN CHAT TEORIA, Mapa da teoria — Pré-flop e Pós-flop (+16 more)
+Cohesion: 0.11
+Nodes (15): CLAUDE.md — Poker Knowledge Base (theory), Estudo PKO (BTN contra um open) em andamento, Padrão de um módulo (10 arquivos), Chat PRÉ-FLOP, Chat PÓS-FLOP, Ligações, MAIN CHAT TEORIA, Mapa da teoria — Pré-flop e Pós-flop (+7 more)
 
 ### Community 62 - "Atualizações de 02/11/2026"
 Cohesion: 0.18
@@ -518,21 +528,21 @@ Nodes (11): Atualizações de 02/11/2026, Item 11 — Q-6-3 e T-7-4 (nota), Item
 Cohesion: 0.20
 Nodes (10): Flop, Ligações, Range Linear, Range Polar, Resumo Operacional, River, Third Barrel, Turn Blank (+2 more)
 
-### Community 64 - "pratica-river.tsx"
-Cohesion: 0.14
-Nodes (23): ler(), Pedido, TEMA_DO_MODULO, temaPendente(), useRefazerPendente(), Pratica(), Tema, certaDe() (+15 more)
+### Community 64 - "shuffle"
+Cohesion: 0.12
+Nodes (37): RadioGroupItem(), ehBet(), randomInt(), rng(), shuffle(), sortearMaos(), useRefazerPendente(), PraticaCbet40() (+29 more)
 
 ### Community 65 - "ranges.ts"
-Cohesion: 0.17
-Nodes (15): abre(), BB_CONTRA_BTN, BB_RAISE_CONTRA_LIMP, bbPaga(), BTN_CONTRA_OPEN, classesQueOBTNPaga(), lerTabela(), PosRange (+7 more)
+Cohesion: 0.16
+Nodes (17): abre(), BB_CONTRA_BTN, BB_RAISE_CONTRA_LIMP, bbPaga(), BTN_CONTRA_OPEN, btnPaga(), classesQueOBTNPaga(), lerTabela() (+9 more)
 
 ### Community 66 - "3. Board High Card Conectado"
 Cohesion: 0.11
 Nodes (19): 1. Board A High, 2. Board Broadway, 3. Board High Card Conectado, 4. Board Low, Classificação dos Boards, Exemplo, Exemplo, Exemplo (+11 more)
 
-### Community 67 - "RelatarErro"
-Cohesion: 0.24
-Nodes (10): lucide-react@^1.65.0, RelatarErro(), enviar(), CHAVE_PUBLICA, Destino, enviarRelato(), lerRelatos(), Relato (+2 more)
+### Community 67 - "pratica-delayed.tsx"
+Cohesion: 0.13
+Nodes (23): estadoDe(), ABERTURA, AcaoDelayed, BOARDS_DELAYED, PosDelayed, POTE_TURN, SituacaoDelayed, situacoesDelayed (+15 more)
 
 ### Community 68 - "11. REGRAS CONSOLIDADAS"
 Cohesion: 0.22
@@ -603,8 +613,8 @@ Cohesion: 0.29
 Nodes (7): BLEFE, BOARD COM SEQUÊNCIA, CHECK CALL, CHECK RAISE, Estratégia:, SPLIT ALL-IN, VALOR
 
 ### Community 85 - "prat15.ts"
-Cohesion: 0.15
-Nodes (24): BOARDS, bucketDe(), bucketDobrado(), forcaDoTopPair(), gerar(), janelas(), NOME_TIPO, Resultado (+16 more)
+Cohesion: 0.26
+Nodes (13): BOARDS, bucketDe(), bucketDobrado(), forcaDoTopPair(), gerar(), janelas(), NOME_TIPO, Resultado (+5 more)
 
 ### Community 86 - "5. BLANK"
 Cohesion: 0.40
@@ -622,9 +632,9 @@ Nodes (3): Guideline em imagem do instrutor (segunda versão), Referências — 
 Cohesion: 0.06
 Nodes (32): 10. Monotone, 1. A high seco, 2. A high conectado, 3. BBX, 4. K-Q high, 5. J-T high, 6. High com sequência, 7. Low com sequência (+24 more)
 
-### Community 90 - "pratica-oop.tsx"
-Cohesion: 0.13
-Nodes (13): AcaoOop, Cenario, NOME_ESTRATEGIA, SituacaoOop, situacoesOop, TexturaOop, TEXTURAS, ACOES (+5 more)
+### Community 90 - "analise.tsx"
+Cohesion: 0.16
+Nodes (19): useLeaks(), MeusDados(), importar(), PrimeirosPassos(), PainelSemanal(), TreinoAnalise(), ehObj(), lerLeaks() (+11 more)
 
 ### Community 91 - "Parte 1 — 3bet contra open"
 Cohesion: 0.25
@@ -643,8 +653,8 @@ Cohesion: 0.12
 Nodes (31): VideoAulas — PKO (fontes, sem aula em vídeo), GTO Wizard ChipEV 40bb (baseline Vanilla), Árvores dos erros do Trainer (#23, #102, #7459, #3697, #8587), Comparação Vanilla vs PKO (BTN contra CO, #5844 e #7067), Solver — PKO, Exercícios — PKO (39 exercícios), Exercícios com mãos reais do Trainer (20 a 39), Regras Consolidadas – PKO (+23 more)
 
 ### Community 95 - "pratica-probe.tsx"
-Cohesion: 0.13
-Nodes (22): Collapsible(), CollapsibleContent(), CollapsibleTrigger(), RadioGroupItem(), TurnId, AcaoProbe, ROTULO_TURN, SituacaoProbe (+14 more)
+Cohesion: 0.08
+Nodes (57): PageHeader(), RelatarErro(), EstadoResposta, ListaErros(), Motivo, nomeAcao(), Button(), buttonVariants (+49 more)
 
 ### Community 96 - "Range de Check Short Stack"
 Cohesion: 0.33
@@ -666,9 +676,9 @@ Nodes (21): compilerOptions, allowArbitraryExtensions, allowImportingTsExtension
 Cohesion: 0.29
 Nodes (7): scripts, build, dev, format, lint, preview, typecheck
 
-### Community 101 - "mesa.tsx"
-Cohesion: 0.14
-Nodes (20): Assento(), BarraAcoes(), Ficha(), Ficha3D(), FICHAS, FichasAposta(), fichasDe(), lugarDe() (+12 more)
+### Community 101 - "pratica.tsx"
+Cohesion: 0.09
+Nodes (31): Assento(), BarraAcoes(), Ficha(), Ficha3D(), FICHAS, FichasAposta(), fichasDe(), lugarDe() (+23 more)
 
 ### Community 102 - "Parte 2 — As frequências (range classes)"
 Cohesion: 0.40
@@ -714,9 +724,9 @@ Nodes (4): Parte 3 — Os sizes, Regra 7 — Use só B25 e B50, Regra 8 — O si
 Cohesion: 0.12
 Nodes (16): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+8 more)
 
-### Community 113 - "Parte 5 — Como dividir o bucket na mesa"
-Cohesion: 0.50
-Nodes (4): Parte 5 — Como dividir o bucket na mesa, Regra 13 — Use o naipe ou um randomizador, sempre com a mão inteira, Regra 14 — Com flush draw no board, os pares com o naipe apostam, Regra 15 — Ajuste no jogo short stack
+### Community 113 - "Playbook: coleta de árvores do 4BET Trainer por automação"
+Cohesion: 0.13
+Nodes (19): All-in não entra na grade, Campo cl: 10 classes de mão (Pa, Pm, Pb, As, Ks, QJs, Sc, Ao, Bo, Oo), Campo grid: 169 células r-c em passos de 5%, Dicionário dos dados das árvores (pko-arvores-btn.json), 4BET Trainer — aba Solver (HRC Library), Nó (árvore + opener; chave única id + op), Nós excluídos #8954 e #7144 (sem RP), dados/pko-arvores-btn.json (208 nós, 52 árvores) (+11 more)
 
 ### Community 114 - "2. CONCEITO CENTRAL"
 Cohesion: 0.67
@@ -734,9 +744,9 @@ Nodes (7): Exercício 03 — J♣T♣ em 9♦5♦T♣K♠4♦ (Dinâmico Flush, 
 Cohesion: 0.67
 Nodes (3): Parte 6 — Squeeze, Regra 23 — O squeeze é a borda do range de call, com blockers, Regra 24 — Flat inesperado é oportunidade
 
-### Community 118 - "rotuloMes"
-Cohesion: 0.17
-Nodes (16): LeaksDoMes(), LeitorDePrints(), ler(), lerChave(), CAMPO, rotuloMes(), CHAVE_HUD, ValorStat (+8 more)
+### Community 118 - "leitor.tsx"
+Cohesion: 0.21
+Nodes (13): LeitorDePrints(), ler(), lerChave(), CAMPO, CHAVE_HUD, ValorStat, aplicarLeitura(), base64() (+5 more)
 
 ### Community 119 - "12 - RETA FINAL GUIDELINE.md"
 Cohesion: 0.10
@@ -806,17 +816,17 @@ Nodes (4): O que apareceu no vídeo (não é dado de solver capturado), Quando h
 Cohesion: 0.40
 Nodes (4): Conferir com o módulo 05, Dúvidas para o coach, Falta, Pendências — Delayed C-Bet Turn OOP
 
-### Community 155 - "Fontes Oficiais (Guideline, Videoaulas, Solver, Exercícios, Correções do instrutor)"
-Cohesion: 0.22
+### Community 155 - "Critério de Prioridade das Fontes (Instrutor > Solver > Aula > Guideline > Exercícios)"
+Cohesion: 0.29
 Nodes (5): Referências – C-Bet IP + Second Barrel, Guideline C-Bet IP 2025 (EP-HJ / CO-BU por textura; Monotone e Dobrado B25), Videoaula Second Barrel IP, Aula prática: Third Barrel e Vs Third Barrel – Prática, Referências – Third Barrel
 
 ### Community 156 - "17-BB-Raised-Pot-vs-SB-Limp/08-Referencias.md"
 Cohesion: 0.40
 Nodes (4): Fontes, Ordem de prioridade, Referência cruzada, Referências — BB Raised Pot vs SB
 
-### Community 157 - "m18.ts"
-Cohesion: 0.18
-Nodes (8): Grupo, m08, m09, SizeRiver, Faixa, m18, AcaoT, MaoEx
+### Community 157 - "Notas de PKO e como entram no modelo"
+Cohesion: 0.20
+Nodes (18): Campo rp: Risk Premium hero vs opener, Coleta antiga claude_pko_btn (descartada), localStorage claude_pko_v2, Cobertura (cobrir o opener e SB/BB), Dead money do bounty, Distância da bolha (restantes ÷ pagas), Fase do torneio (Early, Mid, Bolha, Late), Tamanho do field (N0) (+10 more)
 
 ### Community 158 - "Site do Poker KB"
 Cohesion: 0.29
@@ -826,17 +836,17 @@ Nodes (6): Como o trainer decide, Como rodar, Estrutura, Preview no app do Claud
 Cohesion: 0.33
 Nodes (5): Contexto, Exercício 1, Exercícios — [Nome do Módulo], Módulo NN — [Nome do Módulo], Objetivo dos Exercícios
 
-### Community 161 - "pratica-cbet.tsx"
-Cohesion: 0.12
-Nodes (32): BotaoResposta(), CartaoResultado(), estadoDe(), nomeNaFrase(), ResultadoFinal(), Label(), AcaoCbet, BOARD_CBET (+24 more)
+### Community 161 - "PraticaCbet"
+Cohesion: 0.24
+Nodes (15): destacar(), BotaoResposta(), CartaoResultado(), nomeNaFrase(), ResultadoFinal(), ehBet(), PraticaCbet(), comecar() (+7 more)
 
 ### Community 162 - "allowBuilds"
 Cohesion: 0.40
 Nodes (4): allowBuilds, esbuild, msw, packages
 
-### Community 163 - "teoria-modulo.tsx"
-Cohesion: 0.18
-Nodes (45): PageHeader(), Cards(), PlayingCard(), Etiqueta(), Exemplo(), Exemplos(), Faixa(), Intro() (+37 more)
+### Community 163 - "teoria-14.tsx"
+Cohesion: 0.22
+Nodes (37): App(), Cards(), PlayingCard(), RngStrip(), Etiqueta(), Exemplo(), Exemplos(), Faixa() (+29 more)
 
 ### Community 164 - "tsconfig.json"
 Cohesion: 0.40
@@ -875,16 +885,16 @@ Cohesion: 0.22
 Nodes (8): 1. Antes de escolher a mão (10 segundos), 2. Mãos feitas, 3. Draws e mãos sem par, 4. As cinco linhas, em lista, 6. Onde ainda falta regra, Como Jogar — C-Bet OOP, Módulo 05 — C-Bet OOP 40bb (só o flop), Top pair e second pair (aqui os naipes decidem)
 
 ### Community 174 - "CardCode"
-Cohesion: 0.13
-Nodes (18): Acao, Mao, mod14, SizeProbe, turnById, TurnProbe, CardCode, BoardBB (+10 more)
+Cohesion: 0.09
+Nodes (24): Acao, Mao, mod14, SizeProbe, turnById, TurnId, TurnProbe, CardCode (+16 more)
 
 ### Community 175 - "Estratégia Split para Boards Low"
 Cohesion: 0.33
 Nodes (6): Board Carregado, Board Seco, Estratégia Split para Boards Low, Range de Bet Bluff, Range de Bet por Valor, Range de Check
 
 ### Community 176 - "situacoes-mesa.tsx"
-Cohesion: 0.28
-Nodes (11): corAcaoMesa(), estadoDaMao(), lugar(), LUGARES, MesaTeoria(), ORDEM, TELA, Linha() (+3 more)
+Cohesion: 0.13
+Nodes (20): ITEM, corAcaoMesa(), estadoDaMao(), lugar(), LUGARES, MesaTeoria(), ORDEM, TELA (+12 more)
 
 ### Community 177 - "_TEMPLATE/README.md"
 Cohesion: 0.22
@@ -918,13 +928,13 @@ Nodes (5): Autoria e board dos áudios, Item 29 — T-8-4, Item 33 — Boards em
 Cohesion: 0.12
 Nodes (15): 10 — Transcrição automática, 11 — Prática no site, 12 — Quarta carta da sequência no turn: B40 only, 13 — T-Q em K-Q-7-5-A (third pair com ás no river), 14 — Q-x em Q-5-2-K-8 e Q-5-2-8-K (second pair), 1 — Bluff do B100 no flush, 2 — B25 ou B40 no flush, 3 — Valor do B40 com high card no river (+7 more)
 
-### Community 187 - "m12.ts"
+### Community 187 - "Pratica3bet"
 Cohesion: 0.20
-Nodes (4): abas, m12, m13, AbaT
+Nodes (14): RadioGroup(), acoesDe(), bb(), contagem(), ehAposta(), estrategiaDe(), Pratica3bet(), comecar() (+6 more)
 
-### Community 189 - "m10.ts"
-Cohesion: 0.20
-Nodes (8): CARREGADO, FLOP_PAGO, m10, PRE, SECO, AssentoT, HistoriaT, MesaT
+### Community 189 - "Retomada do MAIN CHAT TEORIA"
+Cohesion: 0.22
+Nodes (9): 1. Papel deste chat, 2. Estado dos módulos (leitura completa de 28/10/2026), 3. Decisões tomadas neste chat, 4. PRs, 5. Próximos passos (em ordem), 6. Como economizar contexto, 7. Mensagem inicial para uma sessão nova do MAIN CHAT TEORIA, Ligações (+1 more)
 
 ### Community 190 - "18-XC-Play-River/02-VideoAulas.md"
 Cohesion: 0.25
@@ -934,17 +944,17 @@ Nodes (7): As seis mãos, Bluffcatcher: desbloquear o que blefa, Linha contínua
 Cohesion: 0.40
 Nodes (5): Parte 1 — O ponto de partida: o range de check atrás do BTN, Regra 1 — Monte a estratégia em cima do range de check atrás do BTN, Regra 2 — O BTN mais forte acrescenta mãos de topo, Regra 3 — A construção se repete nos boards de maior frequência de check, Regra 4 — Board atípico: assuma o range de check atrás antes de apostar
 
-### Community 192 - "react"
-Cohesion: 0.18
-Nodes (10): badgeVariants, TabsList(), tabsListVariants, ToggleGroupContext, Toggle(), toggleVariants, class-variance-authority, cn (+2 more)
+### Community 192 - "utils.ts"
+Cohesion: 0.13
+Nodes (7): cn@^0.5.1, badgeVariants, ToggleGroupContext, Toggle(), toggleVariants, class-variance-authority, cn
 
 ### Community 193 - "18-XC-Play-River/09-Decisoes.md"
 Cohesion: 0.29
 Nodes (6): Decisão 1 — Módulo novo, separado do Bet Check Bet (11/11/2026), Decisão 2 — Organização por tipo de runout (11/11/2026), Decisão 3 — Fala e TXT (11/11/2026), Decisão 4 — Boards e naipes pelo vídeo (11/11/2026), Decisão 5 — Check-call dentro do mesmo módulo (11/11/2026), Decisões — XC e Play River
 
-### Community 194 - "mod15.ts"
-Cohesion: 0.29
-Nodes (6): Bucket, RefBoard, Situacao, Size, Suit, Tipo
+### Community 194 - "retomada-pko.md"
+Cohesion: 0.25
+Nodes (7): Ligações, Notas técnicas (Chrome conectado), O que existe, Pendências, Preferências do usuário, Resultados principais, Retomada do estudo de PKO (resumo para uma conversa nova)
 
 ### Community 195 - "Parte 2 — O que alarga ou aperta o range"
 Cohesion: 0.25
@@ -953,6 +963,42 @@ Nodes (8): Parte 2 — O que alarga ou aperta o range, Regra 10 — SB e BB curt
 ### Community 196 - "18-XC-Play-River/08-Referencias.md"
 Cohesion: 0.50
 Nodes (3): Fontes, Ordem de prioridade, Referências — XC e Play River
+
+### Community 200 - "TURN — 3BET POT"
+Cohesion: 0.40
+Nodes (5): BLANK, CONECTA, FLUSH, HIGH CARD, TURN — 3BET POT
+
+### Community 202 - "01-Guideline.md"
+Cohesion: 0.40
+Nodes (4): Contexto, Guideline — [Nome do Módulo], Textura 1 — [nome da textura ou posição], Textura 2 — [nome]
+
+### Community 203 - "_TEMPLATE/03-Solver.md"
+Cohesion: 0.40
+Nodes (4): Board 1 — [board com naipes], Contexto, Módulo NN — [Nome do Módulo], Solver — [Nome do Módulo]
+
+### Community 204 - "_TEMPLATE/07-Changelog.md"
+Cohesion: 0.40
+Nodes (4): Changelog — [Nome do Módulo], Conteúdos adicionados, Criação do módulo, Versão 0.1
+
+### Community 205 - "_TEMPLATE/08-Referencias.md"
+Cohesion: 0.40
+Nodes (4): 1. [Fonte], Fontes utilizadas, Ordem de prioridade, Referências — [Nome do Módulo]
+
+### Community 206 - "3. XR por Valor"
+Cohesion: 0.50
+Nodes (4): 3. XR por Valor, Contra BU, Contra EP, Textura do Board
+
+### Community 207 - "DIFERENÇA DE STACK"
+Cohesion: 0.67
+Nodes (3): DEEP STACK, DIFERENÇA DE STACK, SHORT STACK
+
+### Community 208 - "DIFERENÇA DE POSIÇÃO"
+Cohesion: 0.67
+Nodes (3): DIFERENÇA DE POSIÇÃO, IP, OOP
+
+### Community 209 - "GUIDELINE X SOLVER"
+Cohesion: 0.67
+Nodes (3): GUIDELINE, GUIDELINE X SOLVER, SOLVER
 
 ### Community 213 - "14 - PROBE TURN GUIDELINE.md"
 Cohesion: 0.12
@@ -969,10 +1015,6 @@ Nodes (5): Flop, Quando NÃO existe Probe Turn (checou todo mundo no flop), Situ
 ### Community 221 - "vite.config.ts"
 Cohesion: 0.25
 Nodes (6): @tailwindcss/vite@^4, vite@^8, @vitejs/plugin-react@^6, @tailwindcss/vite, vite, @vitejs/plugin-react
-
-### Community 226 - "Parte 7 — Turn e river (o que não muda)"
-Cohesion: 0.40
-Nodes (5): Parte 7 — Turn e river (o que não muda), Regra 19 — A frequência é do flop, e o turn segue o que você já faz, Regra 20 — No turn o range é mais polarizado, e o size sobe, Regra 21 — Quando você aposta o flop de forma polarizada, aposte o turn que completa o draw, Regra 22 — O river tem dois sizes
 
 ### Community 241 - "Atualizações de 04/11/2026"
 Cohesion: 0.50
@@ -991,16 +1033,16 @@ Cohesion: 0.17
 Nodes (11): Administração (uso do site), Aprovação de contas, Como rodar, Contas dos jogadores (Supabase), Fluxo mensal, O que tem em cada área, Onde os dados ficam, Pendências (+3 more)
 
 ### Community 281 - "13 - ICM GUIDELINE.md"
-Cohesion: 0.17
-Nodes (11): Antes de agir, responda, Como ler este guideline, Contexto, Cruzamento com o KB, Em 30 segundos, Erros mais comuns, Guideline — ICM e Risk Premium, Ligações (+3 more)
+Cohesion: 0.14
+Nodes (12): Flashcards — ICM e Risk Premium, Antes de agir, responda, Como ler este guideline, Contexto, Cruzamento com o KB, Em 30 segundos, Erros mais comuns, Guideline — ICM e Risk Premium (+4 more)
 
 ### Community 291 - "_TEMPLATE/02-VideoAulas.md"
 Cohesion: 0.29
 Nodes (6): Aula 1 — [título], Contexto, Módulo NN — [Nome do Módulo], Objetivo da Aula, [Tema], VideoAulas — [Nome do Módulo]
 
 ### Community 298 - "Como criar a prática de um módulo novo"
-Cohesion: 0.25
-Nodes (7): 1. Ler a teoria do módulo, 2. Achar e ler a transcrição da aula, 4. Arquivos, 6. Conferir antes de entregar, 7. Armadilhas, 8. O que levar no relatório final, Como criar a prática de um módulo novo
+Cohesion: 0.29
+Nodes (6): 1. Ler a teoria do módulo, 2. Achar e ler a transcrição da aula, 6. Conferir antes de entregar, 7. Armadilhas, 8. O que levar no relatório final, Como criar a prática de um módulo novo
 
 ### Community 303 - "playwright"
 Cohesion: 0.40
@@ -1018,22 +1060,22 @@ Nodes (7): Parte 2 — Os três tipos de stack, Regra 13 — Big stack é o pred
 
 ## Knowledge Gaps
 - **124 isolated node(s):** `cmd`, `@playwright/mcp`, `Perguntas dos alunos — adaptação ao field (buy-ins US$ 250 vs 70/100)`, `O board mais errado: 875 com turn 9`, `Decisão 4 — O 875 é a base` (+119 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1589 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **34 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1595 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **36 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Theory Index` connect `Theory Index` to `Decisões – Probe Turn`, `15 - BET VS MISSED GUIDELINE.md`, `Exercícios — XR Short Stack`, `Multiway Pot (EP abre, BTN paga, BB paga — 40bb)`, `Value Bet (regras)`, `18-XC-Play-River/05-Regras-Consolidadas.md`, `08 - 3BET POT GUIDELINE.md`, `02 - CBET IP 40BB GUIDELINE.md`, `00-Home.md`, `C-Bet IP Short Stack (Módulo 01)`, `_TEMPLATE/04-Exercicios.md`, `_TEMPLATE/02-VideoAulas.md`, `Third Barrel — Módulo 04 (README)`, `09 - BET CHECK BET GUIDELINE.md`, `_TEMPLATE/README.md`, `_TEMPLATE/05-Regras-Consolidadas.md`, `Poker Knowledge Base`, `Regras Consolidadas — C-Bet OOP`, `Módulo 13 — ICM e Risk Premium`, `Notas de PKO e como entram no modelo`, `MAPA-PRE-POS.md`, `Reta Final — Módulo 12`, `16 - PKO GUIDELINE.md`, `03 - SECOND BARREL IP GUIDELINE.md`?**
+- **Why does `Theory Index` connect `Theory Index` to `Decisões – Probe Turn`, `15 - BET VS MISSED GUIDELINE.md`, `Exercícios — XR Short Stack`, `Multiway Pot (EP abre, BTN paga, BB paga — 40bb)`, `Value Bet (regras)`, `18-XC-Play-River/05-Regras-Consolidadas.md`, `08 - 3BET POT GUIDELINE.md`, `02 - CBET IP 40BB GUIDELINE.md`, `00-Home.md`, `Notas de PKO e como entram no modelo`, `C-Bet IP Short Stack (Módulo 01)`, `_TEMPLATE/04-Exercicios.md`, `_TEMPLATE/02-VideoAulas.md`, `Third Barrel — Módulo 04 (README)`, `09 - BET CHECK BET GUIDELINE.md`, `_TEMPLATE/README.md`, `_TEMPLATE/05-Regras-Consolidadas.md`, `Poker Knowledge Base`, `Regras Consolidadas — C-Bet OOP`, `Módulo 13 — ICM e Risk Premium`, `Regras vivas: BTN contra 1 open em PKO`, `MAPA-PRE-POS.md`, `retomada-pko.md`, `01-Guideline.md`, `_TEMPLATE/03-Solver.md`, `_TEMPLATE/07-Changelog.md`, `_TEMPLATE/08-Referencias.md`, `Reta Final — Módulo 12`, `16 - PKO GUIDELINE.md`, `Playbook: coleta de árvores do 4BET Trainer por automação`, `03 - SECOND BARREL IP GUIDELINE.md`?**
   _High betweenness centrality (0.043) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `lerSessoes()` (e.g. with `ehSessao()` and `Analise()`) actually correct?**
   _`lerSessoes()` has 2 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `cmd`, `@playwright/mcp`, `Perguntas dos alunos — adaptação ao field (buy-ins US$ 250 vs 70/100)` to the rest of the system?**
   _124 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `pratica-barrel.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.12923076923076923 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `react` to `leaks.tsx`, `blocos.tsx`, `pratica-barrel.tsx`, `painel.tsx`, `pratica-cbet40.tsx`, `App.tsx`, `pratica.tsx`, `hud.tsx`, `pratica-cbet.tsx`, `pratica-bb.tsx`, `teoria-modulo.tsx`, `package.json`, `nuvem.ts`, `situacoes-mesa.tsx`, `pratica-3bet.tsx`, `dependencies`, `pratica-river.tsx`, `RelatarErro`, `prints.tsx`, `pratica-oop.tsx`, `pratica-probe.tsx`, `mesa.tsx`, `icm-ranges.tsx`, `rotuloMes`?**
-  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+- **Should `leaks.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.14772727272727273 - nodes in this community are weakly interconnected._
+- **Why does `react` connect `pratica-probe.tsx` to `leaks.tsx`, `blocos.tsx`, `pratica-barrel.tsx`, `painel.tsx`, `pratica-cbet40.tsx`, `cards.tsx`, `treino.tsx`, `teoria-modulo.tsx`, `hud.tsx`, `teoria-14.tsx`, `package.json`, `nuvem.ts`, `situacoes-mesa.tsx`, `dependencies`, `utils.ts`, `pratica-delayed.tsx`, `tabs.tsx`, `prints.tsx`, `analise.tsx`, `pratica.tsx`, `icm-ranges.tsx`, `leitor.tsx`?**
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
