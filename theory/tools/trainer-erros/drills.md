@@ -18,15 +18,19 @@ E1, E2, E3, E4 e E5. A ordem olha o EV perdido e também a quantidade de blunder
 
 E1, E2 e E3 aparecem forte nos dois critérios. O E4 tem muitas mãos erradas, mas quase todas baratas (sem o J4o, −1,42bb): é drill de calibrar range, não de perder EV. O E5 é o mais fraco dos cinco. Os drills de late (L1 e L2) ficam fora da rotina por enquanto.
 
+## Renovação de 08/12/2026
+Base: 647 blunders de early/mid das sessões diárias (5.337 mãos), sem as dos drills e sem o J4o outlier. Ranking por frequência e EV, frequência com mais peso. E1 a E4 permanecem (E2 sem o SB na lista de heróis, que já está no E1). O E5 antigo (Facing 3bet, 48 blunders na definição do drill) virou reserva E7; entra no lugar o Facing RFI de 15 a 30bb, faixa que nenhum drill cobria (E3 vai até 15bb, E2 começa em 30bb). As sessões antigas `drill_E5-*` continuam no CSV como Facing 3bet; as novas usam `drill_E5-09` em diante (primeira rodada do novo E5 em `drill_E5-09`).
+
 ## Definição dos drills
 
 | ID | Fase | Cenário | Hero | Vilão | Stack do hero | Por quê (blunders, EV) |
 |---|---|---|---|---|---|---|
 | E1 | Early + Mid | Facing RFI (NAI + AI) | SB | LJ, HJ, CO, BTN | 0 a 450 | SB contra open (32, −5,31bb) |
-| E2 | Early + Mid | Facing RFI (NAI) | BB, SB, BTN, CO | todos | 30 a 450 | defesa deep: fold e call demais (63, −5,72bb) |
+| E2 | Early + Mid | Facing RFI (NAI) | BB, BTN, CO (SB sai, já está no E1) | todos | 30 a 450 | defesa deep: fold e call demais (63, −5,72bb) |
 | E3 | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 0 a 15 | defesa com stack curto (27, −4,83bb) |
 | E4 | Early + Mid | RFI | MP, LJ, HJ, CO, BTN | todos | 30 a 450 | abrir e foldar errado (42, −5,52bb) |
-| E5 | Early + Mid | Facing 3bet (NAI + AI) | todos | todos | 15 a 100 | call e fold depois do 3bet (18, −2,80bb) |
+| E5 | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 15 a 30 | defesa 15-30bb, faixa sem drill (71 blunders, −8,3bb nas diárias até 08/12/2026) |
+| E7 (reserva, antigo E5) | Early + Mid | Facing 3bet (NAI + AI) | todos | todos | 15 a 100 | call e fold depois do 3bet (59 blunders, −8,6bb nas diárias); saiu dos 5 principais em 08/12/2026 |
 | E6 | Early + Mid | RFI | UTG a BTN e SB | todos | 0 a 15 | shove demais ao abrir (19, −1,93bb) |
 | L1 | Late | Facing RFI (NAI + AI), Risk Premium Quiz | SB, BB | todos | 0 a 15 | blinds curtos no late (20, −1,80bb) |
 | L2 | Late | RFI, Risk Premium Quiz | HJ, CO, BTN, SB | todos | 0 a 15 | shove demais no late (15, −0,61bb) |
