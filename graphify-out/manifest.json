@@ -1434,9 +1434,9 @@
     "semantic_hash": ""
   },
   "app/src/lib/poker.ts": {
-    "mtime": 1796623901.8304348,
-    "seen": 1796624443.7926443,
-    "ast_hash": "e951ab48828f3637b6746712420c1fbf",
+    "mtime": 1796708420.35262,
+    "seen": 1796708477.4570413,
+    "ast_hash": "b1e13207413139654194c8078d86d84d",
     "semantic_hash": ""
   },
   "app/src/lib/storage.ts": {
@@ -2154,15 +2154,15 @@
     "semantic_hash": ""
   },
   "theory/19-Delayed-CBet-Turn/06-Pendencias.md": {
-    "mtime": 1796623901.979529,
-    "seen": 1796624443.7926443,
-    "ast_hash": "8d914a6b0a1f2eee7da90daebdb0d952",
+    "mtime": 1796708288.6871266,
+    "seen": 1796708477.5050583,
+    "ast_hash": "208f1219099e0d080d3f9a8cd79bc24d",
     "semantic_hash": ""
   },
   "theory/19-Delayed-CBet-Turn/07-Changelog.md": {
-    "mtime": 1796623901.979529,
-    "seen": 1796624443.7926443,
-    "ast_hash": "01f3402fe54f1f5d026188df1d028807",
+    "mtime": 1796708288.6886292,
+    "seen": 1796708477.5050583,
+    "ast_hash": "e93b0f8403862b79c8c5dd84cdb42628",
     "semantic_hash": ""
   },
   "theory/19-Delayed-CBet-Turn/08-Referencias.md": {
@@ -2196,15 +2196,27 @@
     "semantic_hash": ""
   },
   "app/src/data/prat19.ts": {
-    "mtime": 1796624080.3272831,
-    "seen": 1796624443.7926443,
-    "ast_hash": "c22890ee9b8d11734f806d0caec49848",
+    "mtime": 1796708420.2847793,
+    "seen": 1796708477.4520402,
+    "ast_hash": "7234b1763c928632c5b4b07dae776981",
     "semantic_hash": ""
   },
   "app/src/pages/pratica-delayed.tsx": {
-    "mtime": 1796624088.7010562,
-    "seen": 1796624443.7926443,
-    "ast_hash": "e5363dad23243c3c3187be3bbe31cfac",
+    "mtime": 1796708420.337428,
+    "seen": 1796708477.460042,
+    "ast_hash": "7c6ac456e4210396f8aff73e18e105a7",
+    "semantic_hash": ""
+  },
+  "theory/19-Delayed-CBet-Turn/11-Exercicios-das-Aulas.md": {
+    "mtime": 1796708288.6886292,
+    "seen": 1796708477.5050583,
+    "ast_hash": "ebc55890018bb485aaa7d4d83bcbddd2",
+    "semantic_hash": ""
+  },
+  "theory/19-Delayed-CBet-Turn/12-Metodo-de-Decisao.md": {
+    "mtime": 1796708288.6901329,
+    "seen": 1796708477.5050583,
+    "ast_hash": "1f94c8504dc4ecfb7eff641a272a82b8",
     "semantic_hash": ""
   },
   "app/pnpm-lock.yaml": {

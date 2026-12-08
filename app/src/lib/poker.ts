@@ -22,17 +22,30 @@ export function shuffle<T>(arr: T[]): T[] {
   return a
 }
 
-// Sorteia as mãos do treino. Com `n` maior que o pool, completa com novas rodadas do pool
-// embaralhado (sem repetir a mesma mão em seguida). `n` 0 é o pool inteiro, uma vez.
-export function sortearMaos<T>(pool: T[], n: number): T[] {
+// Sorteia as mãos do treino, sem repetir nenhuma: se `n` for maior que o pool, devolve o pool
+// inteiro uma vez. `n` 0 também é o pool inteiro. Com `grupo`, mãos do mesmo grupo (por exemplo,
+// o mesmo board) são espalhadas na fila, para não virem em seguida.
+export function sortearMaos<T>(
+  pool: T[],
+  n: number,
+  grupo?: (x: T) => string
+): T[] {
   let fila = shuffle(pool)
-  if (!n) return fila
-  while (fila.length < n && pool.length > 1) {
-    const rodada = shuffle(pool)
-    if (rodada[0] === fila[fila.length - 1]) rodada.push(rodada.shift() as T)
-    fila = [...fila, ...rodada]
+  if (grupo) fila = espalhar(fila, grupo)
+  return n && n < fila.length ? fila.slice(0, n) : fila
+}
+
+// Mantém a ordem sorteada, mas pula mãos cujo grupo apareceu nas últimas posições.
+function espalhar<T>(fila: T[], grupo: (x: T) => string): T[] {
+  const janela = Math.min(3, new Set(fila.map(grupo)).size - 1)
+  const resto = [...fila]
+  const saida: T[] = []
+  while (resto.length > 0) {
+    const recentes = saida.slice(-janela).map(grupo)
+    const k = resto.findIndex((x) => !recentes.includes(grupo(x)))
+    saida.push(resto.splice(k < 0 ? 0 : k, 1)[0])
   }
-  return fila.slice(0, n)
+  return saida
 }
 
 export interface ItemSessao {
