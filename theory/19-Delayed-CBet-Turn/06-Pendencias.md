@@ -12,7 +12,7 @@ tags:
 
 # Dúvidas para o coach
 
-1. **O que é "flush completo" para o B40.** A aula A usa monotone no flop com turn off-suit como B40 (exemplo: monotone com turn 10 e turn K). A aula B diz que o B40 vale "só com quatro" e responde "não" a um aluno que perguntou do B40 com turn sem naipe. Confirmar se vale: (a) três cartas do naipe no board em qualquer momento, (b) só a terceira carta do naipe no turn, (c) quatro cartas do naipe.
+1. **O que é "flush completo" para o B40.** A aula A usa monotone no flop com turn off-suit como B40 (exemplo: monotone com turn 10 e turn K). A aula B diz que o B40 vale "só com quatro" e responde "não" a um aluno que perguntou do B40 com turn sem naipe. Confirmar se vale: (a) três cartas do naipe no board em qualquer momento, (b) só a terceira carta do naipe no turn, (c) quatro cartas do naipe. **Resolvido (08/12/2026, dono): três cartas do naipe no board, em qualquer momento (flop monotone ou terceira carta no turn).** A resposta "só com quatro" da aula B fica como divergência da aula.
 2. **Flush draw no flop e terceira carta do naipe no turn.** Um trecho da aula B diz que essa situação "não entra" nessa estratégia. Confirmar em qual size entra (B70 ou B100).
 3. **Board dobrado com flush completo.** Na aula B o instrutor diz que um board dobrado com flush completo vai a pote ("se fosse um 9 de paus, vai ser pote"), o que parece contradizer B40. Confirmar.
 4. **Pote ou overbet.** O guideline é pote; o instrutor joga overbet em parte dos spots (9bb em Q-7-4-3). Qual a regra para escolher, e como entra o SPR?
@@ -24,6 +24,10 @@ tags:
 10. **Dobra do second pair.** "Metade dos melhores valetes": quais são (AJ, KJ, QJ)? O que o hero faz com os piores?
 11. **Defesa depois do check.** A aula B diz que a dama do naipe do board é ruim para pagar contra aposta alta do vilão. A fala está confusa; confirmar.
 12. **River grande.** A aula A diz pote ou overbet com 10-10, 9-9 e 8-8 depois de check no turn. Falta a regra por tipo de board e por SPR.
+13. **Mãos das aulas.** As mãos da aula A foram conferidas com os prints do replayer. Faltam: A-06 (K♠J♠ em J-4-5-2, sem correção clara; B100 é inferência do guideline), a cor do 5 do turn em A-04 e a carta do river em A-07. Da aula B, B-01, B-03, B-04 e B-05 ainda precisam do print do replayer.
+14. **Blocker do Kx em Q-7-4-3.** A aula diz que o Kx "desbloqueia" o check atrás do vilão (Kx). Mas quem tem K na mão bloqueia Kx. A fala pode ser "bloqueia" (erro da transcrição). Também: a fala truncada sobre K-J em A-05 (Q dobrada). Corrigir a Regra 5, o `02-VideoAulas.md` e a guideline quando o coach responder.
+15. **Board pareado com três do naipe (BP-07).** O dono definiu que três cartas do naipe já são flush completo (item 1), o que levaria ao B40. Mas, em board dobrado com a terceira copa no turn, o instrutor disse pote ("é close"). Definir qual vale quando o board é pareado e tem três do naipe. BP-07 está marcada como check, que não depende disso.
+16. **Ligação print-aula.** As mãos BP-16 e BP-17 (7-7) e BP-15 (7♠6♠) foram associadas ao trecho da aula por contexto; confirmar com o replayer a linha jogada.
 
 ---
 
