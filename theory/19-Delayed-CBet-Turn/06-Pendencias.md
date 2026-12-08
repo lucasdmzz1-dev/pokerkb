@@ -24,6 +24,8 @@ tags:
 10. **Dobra do second pair.** "Metade dos melhores valetes": quais são (AJ, KJ, QJ)? O que o hero faz com os piores?
 11. **Defesa depois do check.** A aula B diz que a dama do naipe do board é ruim para pagar contra aposta alta do vilão. A fala está confusa; confirmar.
 12. **River grande.** A aula A diz pote ou overbet com 10-10, 9-9 e 8-8 depois de check no turn. Falta a regra por tipo de board e por SPR.
+13. **Mãos das aulas.** As mãos da aula A foram conferidas com os prints do replayer. Faltam: A-06 (K♠J♠ em J-4-5-2, sem correção clara; B100 é inferência do guideline), a cor do 5 do turn em A-04 e a carta do river em A-07. Da aula B, B-01, B-03, B-04 e B-05 ainda precisam do print do replayer.
+14. **Blocker do Kx em Q-7-4-3.** A aula diz que o Kx "desbloqueia" o check atrás do vilão (Kx). Mas quem tem K na mão bloqueia Kx. A fala pode ser "bloqueia" (erro da transcrição). Também: a fala truncada sobre K-J em A-05 (Q dobrada). Corrigir a Regra 5, o `02-VideoAulas.md` e a guideline quando o coach responder.
 
 ---
 
