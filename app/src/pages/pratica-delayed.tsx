@@ -5,7 +5,7 @@ import {
   CartaoResultado,
   estadoDe,
 } from "@/components/poker/resposta"
-import { ResultadoFinal, nomeNaFrase } from "@/components/poker/resultado-final"
+import { ResultadoFinal } from "@/components/poker/resultado-final"
 import { RelatarErro } from "@/components/poker/relatar-erro"
 import { destacar } from "@/components/poker/destacar"
 import { PageHeader } from "@/components/page-header"
@@ -15,7 +15,7 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
 import { Mesa } from "@/components/poker/mesa"
 import {
   ABERTURA,
-  BOARDS_DELAYED,
+  TIPOS_DELAYED,
   POTE_TURN,
   STACK_TURN,
   situacoesDelayed,
@@ -93,7 +93,9 @@ export default function PraticaDelayed({
   const respondido = useRef(false)
 
   const atual = fila[i]
-  const turn = atual ? BOARDS_DELAYED[atual.tipo] : undefined
+  const turn = atual
+    ? { ...TIPOS_DELAYED[atual.tipo], board: atual.board }
+    : undefined
 
   const responder = useCallback(
     (a: AcaoDelayed) => {
@@ -108,7 +110,7 @@ export default function PraticaDelayed({
           rng: 0,
           resp: a,
           esperado: atual.certa,
-          ok: a === atual.certa,
+          ok: a === atual.certa || a === atual.aceita,
           board: turn.board,
           hero: atual.hero,
           classe: atual.classe,
@@ -138,7 +140,7 @@ export default function PraticaDelayed({
   function iniciar(e: React.FormEvent) {
     e.preventDefault()
     const n = Number(qty)
-    const pool = sortearMaos(situacoesDelayed, n)
+    const pool = sortearMaos(situacoesDelayed, n, (x) => x.board.join(""))
     comecar(pool)
   }
 
@@ -277,7 +279,7 @@ export default function PraticaDelayed({
   }
 
   if (!atual || !turn) return null
-  const ok = resp === atual.certa
+  const ok = resp === atual.certa || resp === atual.aceita
   const ultimo = i === fila.length - 1
   const pote = POTE_TURN
   const stack = STACK_TURN
@@ -357,18 +359,24 @@ export default function PraticaDelayed({
               {ok ? "A ação certa era " : "O certo era "}
               <strong className="text-foreground">
                 {NOME_ACAO[atual.certa]}
-              </strong>{" "}
-              no{" "}
-              <strong className="text-foreground">
-                {nomeNaFrase(turn.nome)}
               </strong>
               .
             </p>
+            {atual.aceita && (
+              <p className="max-w-[64ch] text-muted-foreground">
+                Também vale{" "}
+                <strong className="text-foreground">
+                  {NOME_ACAO[atual.aceita]}
+                </strong>
+                .
+              </p>
+            )}
             <p className="max-w-[64ch] text-lg text-muted-foreground">
               <strong className="text-foreground">{atual.classe}</strong>:{" "}
               {destacar(atual.porque)}
             </p>
             <p className="max-w-[64ch] text-muted-foreground">
+              <strong className="text-foreground">{turn.nome}</strong>:{" "}
               {destacar(turn.estrategia)}
             </p>
             <div className="mt-4 flex flex-wrap items-start justify-between gap-3">
