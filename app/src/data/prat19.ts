@@ -231,16 +231,6 @@ export const situacoesDelayed: SituacaoDelayed[] = [
     "CO"
   ),
   ...s(
-    "b06",
-    "seco",
-    "Kc 3h Ts 9h",
-    "Qc Qh",
-    "Check",
-    "Par médio",
-    "dama-dama é segundo par abaixo do k: fica no check.",
-    "HJ"
-  ),
-  ...s(
     "b08",
     "dobrado",
     "6s As 8d Ah",
@@ -282,7 +272,7 @@ export const situacoesDelayed: SituacaoDelayed[] = [
   ),
   ...s(
     "b12",
-    "equity",
+    "flush",
     "9h 7s Th Qh",
     "Ac Tc",
     "Check",
@@ -332,7 +322,7 @@ export const situacoesDelayed: SituacaoDelayed[] = [
   ),
   ...s(
     "b21",
-    "dobrado",
+    "seco",
     "3s 9d 3c 4d",
     "Qd Th",
     "Check",
