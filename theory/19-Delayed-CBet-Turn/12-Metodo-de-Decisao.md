@@ -24,9 +24,9 @@ Faça nesta ordem. O primeiro "sim" decide.
 
 | # | Pergunta | Se sim |
 |---|---|---|
-| 1 | Há três cartas do mesmo naipe no board (monotone, ou a terceira no turn)? | **B40** (flush) |
+| 1 | Há três cartas do mesmo naipe no board (monotone, ou a terceira no turn)? Definição do dono, 08/12/2026. | **B40** (flush) |
 | 2 | Há quatro cartas de sequência, de modo que **uma carta** fecha a sequência? Só conectado não vale. | **B40** (sequência) |
-| 3 | O turn faz par com uma carta do flop? | **Pote** (board dobrado). Ver Passo 5. |
+| 3 | O turn faz par com uma carta do flop? | **Pote** (board dobrado). Ver Passo 5. Se também há três do naipe, ver pendência 15. |
 | 4 | O range de bluff tem **muita equity**? (várias duas pontas, flush draw, brocas combinadas) | **B70** |
 | 5 | Senão (board seco, só brocas) | **B100** (pote ou mais) |
 

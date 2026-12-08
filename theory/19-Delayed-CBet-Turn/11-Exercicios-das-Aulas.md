@@ -130,36 +130,45 @@ Status de todos: **prontos** (naipes a escolher).
 
 Formato igual: enquete "1 = concordo, 2 = discordo e o que mudaria" em mãos reais dos alunos, depois o guideline e a correção mão por mão.
 
-## Mãos da enquete
+## Mãos dos prints (BP-01 a BP-22)
 
-### B-01 — A6, river A
+Cartas lidas dos prints do replayer (azul = ♦, vermelho = ♥, verde = ♣, cinza = ♠). Em todas o hero age primeiro no turn, depois de flop check-check, com pote ~6,5bb. A **resposta** vem do guideline (conferido com o texto do dono) e da explicação da aula; a coluna **conf.** diz o quanto a ligação print-aula é segura. Os stacks reais variam (21 a 171bb); na Prática usar 40bb.
 
-- Flop check-check; turn não dito; river A. Linha: aposta 3/4 no river, vilão folda.
-- Resposta da aula: **sem correção específica**. Status: **incompleta**.
+### Valor
 
-### B-02 — A6 off (Ax slow em board A-high conectado)
+- **BP-01 — A♦A♥ (CO 63,9bb)** em 5♠ 7♣ 4♥ 3♦. Sequência de quatro (o 6 fecha). **B40**. Overpair é valor; no flop AA, KK e QQ dão check (check-raise), e no turn o B40 aposta overpairs, dois pares e sequências, porque o vilão tem poucos 6x. Conf.: alta.
+- **BP-10 — K♦7♦ (MP 29,5bb)** em 2♦ 5♣ K♥ 7♣ (K-7-5-2). Board seco, só brocas (A4, A3, 9-8): **B100**. K♦7♦ tem dois pares: valor, e a aula diz que essa mão aposta pote em qualquer river. Conf.: alta.
+- **BP-11 — A♥J♣ (UTG+1 93,5bb)** em 5♥ K♥ 5♠ A♠. Dois flush draws (♥ e ♠) e brocas (Q-J, Q-T): muita equity, **B70**. Todos os Ax apostam por valor (a aula diz que A2 é até melhor que AQ, porque AQ bloqueia as damas que pagam). Conf.: média-alta.
+- **BP-15 — 7♠6♠ (UTG 171bb)** em 6♥ J♠ 7♥ 9♦. Muitas duas pontas (8-T, 5-8): **B70**. Dois pares (7 e 6): valor. Conf.: média-baixa (a aula só comenta o river dessa mão).
+- **BP-19 — A♣K♠ (UTG+2 80,5bb)** em Q♦ 4♣ J♣ A♥. A-Q-J com poucas duas pontas, só brocas: **B100**. A-K é o melhor top pair (kicker K). A aula não comenta; resposta pelo guideline. Conf.: média.
+- **BP-22 — K♥8♦ (CO 72,8bb)** em 9♠ 7♣ T♦ J♦. Sequência de quatro (o 8 fecha). O hero tem o 8: **sequência feita (7-8-9-T-J)**. Pelo guideline é valor no B40 (dois pares ou melhor). No print o aluno deu check e o vilão apostou 4,4bb. Conf.: média.
 
-- Board: A-high conectado com dois flush draws (a fala cita 9, 8, 7, 6). Linha: aposta 55% no turn, vilão folda.
-- Resposta da aula: board com muita equity direta, size **B70**; apostam AQ, AJ, AT e A8 (os Ax mais altos); **A6 vira check** (Ax slow guarda para check-call). Não apostar todos os Ax em board A-high conectado.
-- Bluffs bons: 8-7, K8 e Kx com flush draw (K6 de copas, K8 de paus); K2, K4 de outro naipe viram check-fold.
-- Status: **pronta** (naipes e turn a escolher).
+### Bluff
 
-### B-03 — A2 suited
+- **BP-04 — Q♠8♦ (MP 98,6bb)** em 5♣ 4♣ 3♣ 7♣. Quatro paus e sequência de quatro (o 6 fecha): **B40**. O vilão paga com Broadways suited de outro naipe que não têm nada; o B40 faz foldar essas mãos. O 8 dá uma broca (equity mínima). Conf.: média-alta.
+- **BP-08 — K♠J♣ (CO 41,3bb)** em 6♠ A♠ 8♦ A♥. O turn dobrou o Ás: **pote**. K♠J tem showdown, mas a aula blefa com ele **quando tem espada** (K♠ bloqueia o flush draw do vilão e dá o naipe do river); sem espada tende a check. Conf.: média-alta.
+- **BP-13 — K♠6♦ (CO 149bb)** em 2♠ 4♣ J♣ 7♠. Dois flush draws mas desconectado, só brocas: **B100 (pote ou overbet)**. Bluff polar: o K♠ bloqueia o K-J (um dos melhores top pairs) e tem o naipe do board. Sem K♠ ou K♣, a mão vira check. Conf.: alta.
+- **BP-14 — K♠9♠ (MP 25,5bb)** em T♠ 2♣ A♥ 3♠. A-high baixo, só brocas: **B100**. K♠9♠ tem flush draw (4 espadas), equity direta forte. A aula diz que o hero "jogou perfeito" apostando pote. Conf.: alta.
 
-- Board: três cartas de outro naipe. Linha: aposta meio pote no turn, river 8, aposta meio pote, vilão paga.
-- Resposta da aula: **check** no turn e no river (A-low não constrói pote; paga o bet do vilão). Status: **incompleta** (board exato não ditos).
+### Check
 
-### B-04 — Q8
+- **BP-02 — A♠6♦ (CO 40,7bb)** em A♣ 7♥ 9♥ J♣. A-high conectado com dois flush draws (♥ e ♣): **B70**. O A6 é Ax fraco: **check**, para check-call. Em A-high conectado não se aposta todo Ax; apostam AQ, AT e os mais altos. Bluffs do board: 8-7 e K-6 com flush draw (K♥6♥, K♣6♣). Conf.: alta.
+- **BP-03 — A♥2♥ (EP 61bb)** em Q♠ 6♠ A♦ 4♠. Três espadas no board. **Check**: A2 é Ax fraco, sem espada, e a aula diz que não precisa construir pote com esse tipo de mão. Conf.: alta (o check não depende da definição de flush).
+- **BP-05 — A♠8♠ (EP 35,6bb)** em Q♥ 7♣ T♠ 8♣. Muita equity (A-9, K-9, A-J, K-J, T-9 com duas pontas): **B70**. A8 é par de 8 fraco, sem draw: **check**. Conf.: média.
+- **BP-06 — Q♣Q♥ (MP 36,2bb)** em K♣ 3♥ T♠ 9♥. QQ está abaixo do K: segundo par, **check**. Conf.: média.
+- **BP-07 — A♣Q♥ (EP 41,7bb)** em 8♥ 3♠ 3♥ 9♥. Board pareado (3-3) com três copas no turn. A aula joga **check** com A-Q (bloqueia Q-J e K-Q do vilão e fica para check-call); os bluffs ideais são K♥T♥ e J♥T♥, e "dama de copas é ruim para pagar o river". Tamanho da aposta nessa dobra: pote, segundo a aula. Conf.: média; ver pendência 15 (pote da aula contra B40 do guideline).
+- **BP-09 — Q♥T♥ (UTG 49bb)** em 5♦ A♣ 8♦ 4♦. A-high com três ouros. Q-T não tem ouro nem draw nem valor: **check** (candidata a bluff de river). Conf.: média (o check não depende da definição de flush).
+- **BP-12 — A♣T♣ (CO 94,9bb)** em 9♥ 7♠ T♥ Q♥. Três copas e muito conectado. A♣T♣ é segundo par: **check**. Conf.: média (check em qualquer definição de flush).
+- **BP-18 — K♣Q♠ (UTG+2 21,9bb)** em 5♣ 8♣ 3♦ 7♠. Muita equity (T-9, J-9, A-6 com duas pontas): **B70**. K-Q só tem overcards, sem draw: **check**. Conf.: média.
+- **BP-20 — A♣Q♦ (MP 53bb)** em 2♣ 5♥ T♦ 6♦. Seco, só a duas pontas 8-7: **B100**. A-Q é Ax (o alvo do bluff) sem par: **check**, candidato a bluff de river. Conf.: média.
+- **BP-21 — Q♦T♥ (CO 25,1bb)** em 3♠ 9♦ 3♣ 4♦. Board pareado: **pote** se apostar. Q-T bloqueia Q-J, K-Q e Q-T (os melhores top pairs do vilão). A aula diz que é close: a teoria aposta no turn e dá check-call no river, e na prática o instrutor dá **check** no turn e check-call no river. Certa: check; aceita: pote. Conf.: média.
 
-- Board: seguida com um naipe repetido; o BTN (call) tem muitos Broadways suited de outro naipe. Linha: check no turn, vilão aposta.
-- Resposta da aula: **close**. Teoria: aposta no turn e check-call no river. Na prática do instrutor: delayed c-bet range no flop e **check-call no turn**.
-- Status: **incompleta**.
+### Defesa depois do check (hero checa, vilão aposta)
 
-### B-05 — Overpair (AA/KK/QQ) em board com sequência no turn
+- **BP-16 — 7♠7♣ (EP 25,8bb)** em 9♥ J♦ A♣ K♣. Board de Broadways; o vilão apostou 5bb. A aula: contra esse vilão capado com muito Ax, Qx e flush draw, **check-fold**. Conf.: baixa (confirmar a linha no print).
+- **BP-17 — 7♣7♥ (MP 73,4bb)** em A♦ Q♣ 6♦ 5♥. 7-7 abaixo do A e da Q: **check-fold** contra aposta de ~55%. Conf.: baixa (confirmar a linha no print).
 
-- Board: quatro cartas de sequência no turn (a fala cita 10-9-8 e 3). Flop check-check.
-- Resposta da aula: no flop, as melhores overpairs dão **check** (para check-raise). No turn, com seguida de quatro cartas, **B40**, apostando overpairs, dois pares e tudo. A pior mão que o instrutor aposta é o A6.
-- Regras 9, 11. Status: **incompleta**.
+---
 
 ## Perguntas rápidas de size (B70 ou B100?)
 
@@ -185,8 +194,11 @@ Status: **prontos** (sem hero; só o board).
 
 | Quantidade | Mãos |
 |---|---|
-| Prontas para montar (cartas e resposta claras) | A-01 a A-05, A-07 a A-10 e B-02 |
-| Prontas, sem hero (só "qual o size") | A-11 a A-17, B-06 a B-09 e B-11 a B-15 |
-| Incompletas | A-06 (sem correção), B-01, B-03, B-04 e B-05 (sem print) |
+| Aula A, prontas (cartas e resposta claras) | A-01 a A-05, A-07 a A-10 |
+| Aula B, conf. alta ou média-alta | BP-01 a BP-04, BP-08, BP-10, BP-11, BP-13, BP-14 |
+| Aula B, conf. média (check pelo guideline, aula confirma por contexto) | BP-05 a BP-07, BP-09, BP-12, BP-15, BP-18 a BP-22 |
+| Aula B, conf. baixa (confirmar a linha nos prints) | BP-16, BP-17 |
+| Perguntas de size, sem hero | A-11 a A-17 e as da aula B |
+| A-06 | sem correção da aula |
 
-Mãos da aula B sem print: mandar o replayer para fechar. Onde a aula não diz os naipes (perguntas de size), escolher naipes que combinem com o tipo do board e conferir carta a carta (`theory/CLAUDE.md`, "Exercícios e exemplos").
+Onde a aula não diz os naipes (perguntas de size), escolher naipes que combinem com o tipo do board e conferir carta a carta (`theory/CLAUDE.md`, "Exercícios e exemplos").

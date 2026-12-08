@@ -6,6 +6,11 @@ tags:
 
 # Changelog — Delayed C-Bet Turn OOP
 
+## Versão 1.3 (08/12/2026)
+
+- `11-Exercicios-das-Aulas.md`: 22 mãos da aula B (BP-01 a BP-22) com cartas dos prints, resposta pelo guideline e explicação da aula.
+- Pendências 15 e 16.
+
 ## Versão 1.2 (08/12/2026)
 
 - `12-Metodo-de-Decisao.md`: o raciocínio das aulas em passos (classificar o board, grupo de valor, blefes, checks, board dobrado), prova com as 10 mãos da aula A e 11 exercícios novos gerados pelo método.
