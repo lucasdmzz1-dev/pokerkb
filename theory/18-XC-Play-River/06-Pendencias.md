@@ -144,3 +144,29 @@ Vinte mãos do trainer, 17 novas na prática (`w01` a `w20`). O que elas mostram
 - **Second pair** em high card no river: B40, o menor size da situação (`w01`).
 
 **Status:** registrada. Sem divergência com o trainer; o que for contraditório com o guideline antigo fica nas pendências 1, 2 e 12.
+
+---
+
+# 16 — Second pair na dobra: B25 ou check
+
+O trainer manda **check** para o segundo par em 3♥ 2♣ 4♣ Q♥ 2♦ com 4♠A♠ (texto: "Dobra simples no board: ... Segundo par e pares abaixo ficam em Check"). Mas a mão T♦Q♦ em K♠ T♣ 8♣ 5♠ K♦ (`u43`) foi B25, pela "correção final do professor" (second pair sempre no menor size). Pode ser a posição do par (aqui o 4 fica entre o 3 e o 2 do board) ou duas versões do trainer.
+
+**Falta saber (coach):** quando o second pair na dobra é B25 e quando é check. A mão 4♠A♠ não foi cadastrada por causa da divergência.
+**Status:** aberta.
+
+---
+
+# 17 — Trinca: B100 ou 50% B100 e 50% check
+
+Na maioria das mãos o trainer manda B100 com trinca ou melhor, mas em três mãos do lote de 11/12/2026 o trainer diz "reserva de mão forte: 50% B100 e 50% check": a trinca 8♥K♦ em 3-8-8-Q-5 (`z17`), a trinca 2♥K♣ em 2-8-9-7-2 (`z19`) e a quadra 4♣4♥ em 4-J-6-T-4, que virou nuts no river (`z18`). As duas trincas com split têm **K de kicker**. Nas outras trincas (`t10`, `t13`, `u35`, `u38`) o kicker é menor e não há split.
+
+**Falta saber (coach):** o critério das "mãos selecionadas" da reserva de check-raise. Hipótese minha, não confirmada: trinca com kicker alto (K) mistura com check.
+**Status:** aberta. As três mãos entram na prática com o split.
+
+---
+
+# 18 — Third pair com K de kicker e flush possível
+
+O `t39` diz que os melhores third pairs têm kicker J ou maior e apostam B25. Mas 6♦K♥ em 6-7-4-T-2 (três paus no board) é **check**, "fora da faixa de valor desta interação" (`z05`). A regra do kicker J parece valer só em board sem flush possível, e o second pair, por outro lado, continua em B25 com flush possível (`z06`).
+
+**Status:** aberta. A prática tem as duas mãos como o trainer deu.
