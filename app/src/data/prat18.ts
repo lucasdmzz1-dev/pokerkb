@@ -1690,6 +1690,172 @@ const coach18: SituacaoRiver[] = [
     "Top pair",
     "top pair usa size alto: B100."
   ),
+  // Mãos do trainer do time (BB XC-XX-B, treino contínuo), segundo lote de 11/12/2026.
+  coach(
+    "z01-top-pair",
+    "Blank",
+    ["Kd", "2h", "5c", "6c", "Qs"],
+    ["4h", "Ks"],
+    "B100",
+    "Top pair",
+    "top pair usa size alto: B100."
+  ),
+  coach(
+    "z02-segundo-par",
+    "Blank",
+    ["Ad", "9h", "Kc", "6s", "3s"],
+    ["Kd", "7c"],
+    "B25",
+    "Second pair",
+    SECOND_PAIR
+  ),
+  coach(
+    "z03-top-pair",
+    "Blank",
+    ["5s", "Qh", "4c", "Ts", "3c"],
+    ["Qc", "Kd"],
+    "B100",
+    "Top pair",
+    "top pair usa size alto: B100."
+  ),
+  coach(
+    "z04-par-baixo-dobra",
+    "Dobra",
+    ["6s", "8c", "4h", "9h", "9d"],
+    ["3s", "4s"],
+    "CHECK",
+    "Par baixo na dobra",
+    PAR_ABAIXO
+  ),
+  coach(
+    "z05-terceiro-par-flush",
+    "Flush",
+    ["6h", "7d", "4c", "Tc", "2c"],
+    ["6d", "Kh"],
+    "CHECK",
+    "Terceiro par com flush possível",
+    "third pair fica fora da faixa de valor desta interação, mesmo com K de kicker."
+  ),
+  coach(
+    "z06-segundo-par-flush",
+    "Flush",
+    ["Jc", "Tc", "8c", "Kh", "6h"],
+    ["Js", "Qc"],
+    "B25",
+    "Second pair com flush possível",
+    SECOND_PAIR
+  ),
+  coach(
+    "z07-segundo-par",
+    "Blank",
+    ["Ad", "6d", "Jh", "3s", "5s"],
+    ["8c", "Jc"],
+    "B25",
+    "Second pair",
+    SECOND_PAIR
+  ),
+  coach(
+    "z08-full-duas-dobras",
+    "Dobra",
+    ["5c", "6d", "5s", "2s", "6c"],
+    ["7d", "5d"],
+    "B100",
+    "Full house com duas dobras no board",
+    "duas dobras no board: B100 é o único size de aposta. Trincas ou melhor pertencem ao valor de size alto."
+  ),
+  coach(
+    "z09-underpair-flush",
+    "Flush",
+    ["2c", "7d", "4s", "Ad", "Qd"],
+    ["3d", "3c"],
+    "CHECK",
+    "Par baixo, abaixo da faixa de valor",
+    PAR_ABAIXO
+  ),
+  coach(
+    "z10-a-high-dobra",
+    "Dobra",
+    ["2c", "2d", "5c", "Th", "3d"],
+    ["Ac", "9d"],
+    "CHECK",
+    "A high em board dobrado",
+    "A high, K high com A no board e Q high com A e K no board só blefam na exceção: flush e sequência juntos, ou quatro cartas para a sequência. Fora disso, check."
+  ),
+  coach(
+    "z11-top-pair",
+    "Blank",
+    ["Kc", "4d", "2s", "Jh", "Td"],
+    ["3h", "Kd"],
+    "B100",
+    "Top pair",
+    "top pair usa size alto: B100."
+  ),
+  coach(
+    "z13-par-baixo-flush",
+    "Flush",
+    ["9c", "Qc", "3h", "7s", "4c"],
+    ["6c", "3d"],
+    "CHECK",
+    "Par baixo, abaixo da faixa de valor",
+    PAR_ABAIXO
+  ),
+  coach(
+    "z14-segundo-par-sequencia-flush",
+    "Flush",
+    ["Jd", "7c", "3d", "4d", "6h"],
+    ["9d", "7h"],
+    "CHECK",
+    "Segundo par com quatro cartas para a sequência e flush possível",
+    "quatro cartas para a sequência no river com flush possível: fora dos grupos de aposta deste spot."
+  ),
+  coach(
+    "z15-full-house",
+    "Dobra",
+    ["Th", "Tc", "5s", "3c", "2s"],
+    ["2d", "2c"],
+    "B100",
+    "Full house",
+    "trinca ou melhor usa B100, com a reserva de check-raise das mãos selecionadas."
+  ),
+  coach(
+    "z16-segundo-par",
+    "Blank",
+    ["As", "5s", "3d", "Kh", "8h"],
+    ["Kd", "9d"],
+    "B25",
+    "Second pair",
+    SECOND_PAIR
+  ),
+  coach(
+    "z17-trinca-reserva",
+    "Dobra",
+    ["3h", "8d", "8s", "Qs", "5d"],
+    ["8h", "Kd"],
+    "B100",
+    "Trinca com reserva de check-raise",
+    "trincas ou melhor pertencem ao valor de size alto. Reserva de mão forte: 50% B100 e 50% check, para buscar o check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "z18-quadra-river",
+    "Dobra",
+    ["4s", "Jh", "6s", "Ts", "4d"],
+    ["4c", "4h"],
+    "B100",
+    "Quadra que virou nuts no river",
+    "virou nuts no river: 50% B100 e 50% check, para buscar o check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "z19-trinca-reserva",
+    "Dobra",
+    ["2c", "8d", "9c", "7d", "2d"],
+    ["2h", "Kc"],
+    "B100",
+    "Trinca com reserva de check-raise",
+    "trincas ou melhor pertencem ao valor de size alto. Reserva de mão forte: 50% B100 e 50% check, para buscar o check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
