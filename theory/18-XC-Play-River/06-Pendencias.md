@@ -200,3 +200,24 @@ A mesma categoria de mão muda de ação conforme o board em que ela está. Dado
 Bluffs: 9 high ou menor B25 e J, Q ou K high B100 na dobra e no blank (`k02`, `k06`, `k15`, `k17`). Com A no board, A high e K high ficam em check (`k07`) salvo carta do naipe do flush (`k11`).
 
 **Status:** registrada. O ponto que mais muda a ação é **quatro cartas para a sequência com flush possível**: quase tudo vira check e só sobra o bluff B40 de mãos sem par e a sequência feita.
+
+---
+
+# 21 — Quarto lote do treino contínuo (11/12/2026)
+
+43 mãos novas entraram na prática (`m01` a `m43`). Elas confirmam a matriz da pendência 20: top pair na dobra B25 (`m30`), top pair com flush possível B100, second pair B25 em qualquer board, dois pares formados no river B25, dois pares reais B100, par baixo e A high check. Duas mãos eram repetidas (`u40` e `t09`) e não foram recadastradas.
+
+**Sequências que já eram nuts antes do river (fora da prática, sem critério claro de size):**
+- `4♦5♠6♣9♣K♠` com 7♦8♠, RNG 10: B70.
+- `4♣3♥7♠Q♦J♠` com 6♣5♦, RNG 27: B100.
+- `5♣2♦3♠7♥J♣` com 4♥6♥, RNG 42: B70.
+
+O trainer diz sempre "75% Bet / 25% Check", mas o size mudou entre B70 e B100 sem regra visível no texto. Não entraram, porque não dá para saber a faixa do RNG de cada size.
+
+**Sequência nuts com quatro cartas na sequência e flush possível:** `9♠5♥6♥8♠3♥` com 7♠T♦, RNG 57: 50% B70 e 50% check, e o RNG 57 deu check (`m38`). Já a sequência que não é nuts e fechou no turn (`6♦8♠5♠7♥J♠` com 9♦2♦) vai em B40 (`m26`), o que confirma a pendência 12.
+
+**Pontos novos:**
+- Flush abaixo do nut sem quatro cartas na sequência: B100 (`m20`, 4♠ em 7♣T♠5♠8♠Q♠).
+- Trinca no board com A de kicker, com a mão do herói sem ligação: B100 (`m24`).
+- Par baixo na sequência (`2♦3♦` em 7♣6♦2♣4♦8♣): 50% B70 e 50% check, RNG 1 deu B70 (`m25`).
+- K high sem par com A no board e `8♥K♥` em A-T-9-J: check (`m29`), mesmo com a sequência bustada.
