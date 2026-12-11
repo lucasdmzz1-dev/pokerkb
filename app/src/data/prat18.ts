@@ -553,13 +553,6 @@ const variacoes18: SituacaoRiver[] = [
     true,
     [
       [
-        "v9-3",
-        ["Qd", "8c"],
-        "B25",
-        "Dois pares",
-        "com quatro cartas de low cards para a sequência, os dois pares apostam B25.",
-      ],
-      [
         "v9-4",
         ["9c", "2d"],
         "B100",
@@ -585,27 +578,6 @@ const variacoes18: SituacaoRiver[] = [
         ["4d", "Jc"],
         "B100",
         "Sequência feita",
-        "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
-      ],
-      [
-        "v9-8",
-        ["Qh", "7h"],
-        "B25",
-        "Dois pares",
-        "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
-      ],
-      [
-        "v9-9",
-        ["8c", "5c"],
-        "B25",
-        "Dois pares",
-        "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
-      ],
-      [
-        "v9-10",
-        ["7d", "5d"],
-        "B25",
-        "Dois pares",
         "o BTN tem poucas sequências quando ela vem de low cards: a sequência vai no B100 e os dois pares no B25.",
       ],
     ]
@@ -634,20 +606,6 @@ const variacoes18: SituacaoRiver[] = [
         "quando a sequência vem de Broadway o BTN tem muito K-x: só o K aposta por valor, em B100.",
       ],
       [
-        "v10-3",
-        ["8c", "4d"],
-        "CHECKCALL",
-        "Sequência no 8",
-        "a sequência para baixo vai de check-call: o 8 não aposta por valor nesse board.",
-      ],
-      [
-        "v10-4",
-        ["8h", "6s"],
-        "CHECKCALL",
-        "Sequência no 8",
-        "a sequência para baixo vai de check-call: o 8 não aposta por valor nesse board.",
-      ],
-      [
         "v10-5",
         ["Kd", "6s"],
         "B100",
@@ -660,27 +618,6 @@ const variacoes18: SituacaoRiver[] = [
         "B100",
         "Sequência no K",
         "quando a sequência vem de Broadway o BTN tem muito K-x: só o K aposta por valor, em B100.",
-      ],
-      [
-        "v10-7",
-        ["9h", "Tc"],
-        "CHECKCALL",
-        "Dois pares",
-        "os dois pares ganham mais no check-call, porque desbloqueiam o que o BTN blefa. Só o K aposta por valor.",
-      ],
-      [
-        "v10-8",
-        ["Qh", "Jd"],
-        "CHECKCALL",
-        "Dois pares",
-        "os dois pares ganham mais no check-call, porque desbloqueiam o que o BTN blefa. Só o K aposta por valor.",
-      ],
-      [
-        "v10-9",
-        ["Qc", "Td"],
-        "CHECKCALL",
-        "Dois pares",
-        "os dois pares ganham mais no check-call, porque desbloqueiam o que o BTN blefa. Só o K aposta por valor.",
       ],
     ]
   ),
@@ -1982,34 +1919,6 @@ export const situacoes18: SituacaoRiver[] = [
     )
   ),
   // Exercícios 9 e 10: o size muda com a ordem da high card e com a sequência.
-  primeira(
-    {
-      id: "x10-baixa",
-      tipo: "Sequência de low cards",
-      board: ["Qc", "8d", "7s", "5h", "6c"],
-      hero: ["Qd", "8h"],
-      certa: "B25",
-      classe: "Dois pares com sequência de low cards",
-      porque:
-        "o BTN tem poucas sequências quando ela vem de low cards: os dois pares apostam B25.",
-      ilustrativo: true,
-    },
-    1 / 3
-  ),
-  primeira(
-    {
-      id: "x10-broadway",
-      tipo: "Sequência de Broadway",
-      board: ["Qd", "9c", "2s", "Th", "Jc"],
-      hero: ["Qs", "9h"],
-      certa: "CHECKCALL",
-      classe: "Dois pares com sequência de Broadway",
-      porque:
-        "o BTN tem muito K-x em todas as posições. Os dois pares ganham mais no check-call, porque desbloqueiam o que ele blefa.",
-      ilustrativo: true,
-    },
-    1 / 3
-  ),
   ...variacoes18,
   ...coach18,
 ]
