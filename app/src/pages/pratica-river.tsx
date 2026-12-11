@@ -40,7 +40,10 @@ type Fase = "setup" | "jogo" | "fim"
 // A ação certa da mão. Nos spots de split o RNG decide entre as duas ações.
 function certaDe(q: SituacaoRiver, roll: number): AcaoRiver {
   if (!q.rng) return q.certa
-  return roll <= q.rng.ate ? q.rng.acao : q.rng.senao
+  if (roll <= q.rng.ate) return q.rng.acao
+  if (q.rng.ate2 !== undefined && q.rng.acao2 && roll <= q.rng.ate2)
+    return q.rng.acao2
+  return q.rng.senao
 }
 
 interface Config {
@@ -487,7 +490,17 @@ function PraticaRiver({
                 <strong className="text-foreground">
                   {META[atual.rng.acao].nome}
                 </strong>
-                , de {atual.rng.ate + 1} a 100 vale{" "}
+                {atual.rng.ate2 !== undefined && atual.rng.acao2 ? (
+                  <>
+                    , de {atual.rng.ate + 1} a {atual.rng.ate2} vale{" "}
+                    <strong className="text-foreground">
+                      {META[atual.rng.acao2].nome}
+                    </strong>
+                    , de {atual.rng.ate2 + 1} a 100 vale{" "}
+                  </>
+                ) : (
+                  <>, de {atual.rng.ate + 1} a 100 vale </>
+                )}
                 <strong className="text-foreground">
                   {META[atual.rng.senao].nome}
                 </strong>

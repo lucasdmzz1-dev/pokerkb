@@ -130,3 +130,17 @@ O estudo guiado manda check, justificado por "third pair abaixo de kicker J fora
 O TXT do guideline (mostrado na aula) põe o Q-x em B100 no Q-5-2-K-8 (high card no turn) e em B70 no Q-5-2-8-K (high card no river), com o range do BTN concentrado em 66, 77, 99, TT e JJ. O estudo e o trainer do time mandam o second pair no menor size da situação, B25, com qualquer kicker (a mão 39 do treino de 29/11/2026 repete a regra).
 
 **Status:** resolvida pelo trainer (30/11/2026): "second pairs sempre usam o menor size da situação". No high card no turn o menor é B25, e no high card no river é B40, qualquer kicker. O TXT (Q-x em B100 e B70) fica como exemplo anterior à correção. As seis mãos do Q-x voltaram à prática com B25 (turn) e B40 (river).
+
+---
+
+# 15 — Padrões do treino contínuo do trainer (11/12/2026)
+
+Vinte mãos do trainer, 17 novas na prática (`w01` a `w20`). O que elas mostram, em ordem de uso:
+
+- **Sequência feita só no river** (sizes B40 e B70): com a sequência, 50% B70, 25% B40 e 25% check (`w12`). A prática passou a aceitar split em três faixas.
+- **Pocket pair abaixo do último par**, com quatro cartas para a sequência e flush possível: 50% B70 e 50% check (`w13`), igual ao T-9-8-T-Q (`u1`).
+- **K high ou A high sem carta do naipe do flush**: check, não B25 (`w04`, `w17`). O B25 sem blocker vale para J high e abaixo (`w02`).
+- **Quatro cartas para a sequência**: segundo par e demais pares simples ficam em check, e dois pares entram no valor quando são top two (`w08`, `w18`). Falta uma mão de dois pares nesse board para cadastrar.
+- **Second pair** em high card no river: B40, o menor size da situação (`w01`).
+
+**Status:** registrada. Sem divergência com o trainer; o que for contraditório com o guideline antigo fica nas pendências 1, 2 e 12.
