@@ -152,7 +152,7 @@ Vinte mãos do trainer, 17 novas na prática (`w01` a `w20`). O que elas mostram
 O trainer manda **check** para o segundo par em 3♥ 2♣ 4♣ Q♥ 2♦ com 4♠A♠ (texto: "Dobra simples no board: ... Segundo par e pares abaixo ficam em Check"). Mas a mão T♦Q♦ em K♠ T♣ 8♣ 5♠ K♦ (`u43`) foi B25, pela "correção final do professor" (second pair sempre no menor size). Pode ser a posição do par (aqui o 4 fica entre o 3 e o 2 do board) ou duas versões do trainer.
 
 **Falta saber (coach):** quando o second pair na dobra é B25 e quando é check. A mão 4♠A♠ não foi cadastrada por causa da divergência.
-**Status:** aberta.
+**Status:** resolvida na pendência 22: check na dobra simples; `u43` saiu da prática.
 
 ---
 
@@ -221,3 +221,29 @@ O trainer diz sempre "75% Bet / 25% Check", mas o size mudou entre B70 e B100 se
 - Trinca no board com A de kicker, com a mão do herói sem ligação: B100 (`m24`).
 - Par baixo na sequência (`2♦3♦` em 7♣6♦2♣4♦8♣): 50% B70 e 50% check, RNG 1 deu B70 (`m25`).
 - K high sem par com A no board e `8♥K♥` em A-T-9-J: check (`m29`), mesmo com a sequência bustada.
+
+---
+
+# 22 — Quinto lote do treino contínuo (11/12/2026)
+
+46 mãos novas entraram na prática (`n01` a `n46`). Cinco já estavam na base e o trainer deu a mesma resposta (`m22`, `m25`, `m26`, `u40`, `t07`). Uma mão não entrou: nuts de sequência virado no river em 5♣K♦T♥A♣Q♠ com J♦5♥ (50% bet e 50% check, RNG 71 deu check), porque o painel não diz o size.
+
+**Pendência 16 (second pair na dobra) resolvida como check.** Quatro mãos com o texto "Dobra simples no board: segundo par e pares abaixo ficam em Check": 7♠5♦ em A-7-6-4-6, 6♠9♦ em 2-6-5-A-2, A♥8♠ em 8-5-9-9-4 e 6♦T♥ em 9-T-9-7-A. A mão `u43` (T♦Q♦ em K-T-8-5-K, B25) contradiz as quatro e **saiu da prática**.
+
+**Lacunas que ganharam mão:**
+- **Flush nuts feito no turn:** K♥6♥ em A♥9♦7♥5♥2♠, 75% bet e 25% check, RNG 75 deu B100 (`n21`). O size do bet é B100.
+- **Sequência feita no flop, não nuts:** 3♠7♠ em 4♦5♠6♣A♦T♣, B100 sem RNG (`n41`). Só uma mão; a sequência nuts antes do river continua sem critério de size (pendência 21).
+- **Top pair em board de um par só:** Q♦J♦ em 4♥Q♥5♦9♦9♥, B25 ("dobra simples: top pair ou overpair usa B25"), igual ao top pair na dobra da matriz.
+- **Dois pares reais:** o size segue a carta do river. Q♦2♣ em 5-4-2-Q-K é B70 (K no river) e T♦6♣ em 8-6-5-T-J é B100. Dois pares formados no river com A: B40 (2♦A♥ em 2-K-7-5-A).
+- **Dois pares sem ser top two com quatro cartas na sequência:** 7♣5♣ em 5-2-7-8-4, check.
+- **Trinca na dobra:** 3♠9♠ em 5-9-9-Q-4, B100 fixo.
+- **Top pair com quatro cartas na sequência:** check, também sem flush possível (K♠2♥ em K-5-8-4-6, K♥J♣ em A-2-K-5-4, A♦7♠ em A-J-2-5-3).
+
+**Sequência que fecha no river sem flush possível:**
+- Para baixo (T♣ no B6, 7♠2♠ em 6-8-9-T-Q): 75% B40 e 25% check.
+- Para cima ou mão superior (3♣Q♥ em 4-2-5-9-A): 50% B100 e 50% B40. O texto do painel chama de "para cima" uma roda; conferir com o coach.
+- Com flush possível, sequência feita por valor: B40.
+
+**Par baixo e underpair com quatro cartas na sequência abertas e sem flush possível:** 50% B100 e 50% check (2♦2♣ em J-3-9-8-Q, 5♠J♠ em Q-5-8-6-7). O RNG 97 e o 10 deram check e B100.
+
+**Status:** registrada. A pendência 16 fecha; as 17, 18 e 19 seguem abertas.
