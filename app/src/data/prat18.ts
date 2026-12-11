@@ -1793,6 +1793,152 @@ const coach18: SituacaoRiver[] = [
     "trincas ou melhor pertencem ao valor de size alto. Reserva de mão forte: 50% B100 e 50% check, para buscar o check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
     { ate: 50, acao: "B100", senao: "CHECK" }
   ),
+  // Mãos do trainer do time (BB XC-XX-B, treino contínuo), terceiro lote de 11/12/2026.
+  coach(
+    "k02-nine-high-dobra",
+    "Dobra",
+    ["6c", "Kc", "Ts", "Jd", "Ks"],
+    ["4c", "9c"],
+    "B25",
+    "9 high sem par na dobra",
+    "9 high ou menor sem par blefa B25."
+  ),
+  coach(
+    "k03-top-pair-dobra-flush",
+    "Flush",
+    ["3h", "Qd", "2h", "7h", "3c"],
+    ["5c", "Qc"],
+    "B25",
+    "Top pair na dobra com flush possível",
+    "dobra simples no board: top pair ou overpair usa B25."
+  ),
+  coach(
+    "k04-par-baixo",
+    "Flush",
+    ["4d", "8d", "6d", "2c", "Tc"],
+    ["Kc", "4h"],
+    "CHECK",
+    "Par baixo com K de kicker",
+    PAR_ABAIXO
+  ),
+  coach(
+    "k05-segundo-par-flush",
+    "Flush",
+    ["9h", "3d", "2d", "5d", "Js"],
+    ["6d", "9c"],
+    "B25",
+    "Second pair com flush possível",
+    SECOND_PAIR
+  ),
+  coach(
+    "k06-q-high-dobra",
+    "Dobra",
+    ["Tc", "9h", "Td", "5s", "2h"],
+    ["Qc", "6c"],
+    "B100",
+    "Q high sem par na dobra",
+    "J high ou Q high sem par blefa no size alto: B100."
+  ),
+  coach(
+    "k07-k-high-a-board",
+    "Blank",
+    ["6c", "9h", "Jd", "Ad", "8s"],
+    ["Ks", "Qh"],
+    "CHECK",
+    "K high com A no board",
+    "A high, K high com A no board e Q high com A e K no board só blefam na exceção: flush e sequência juntos, ou quatro cartas para a sequência. Fora disso, check."
+  ),
+  coach(
+    "k08-flush-nuts-river",
+    "Flush",
+    ["Qs", "7s", "Js", "9d", "4s"],
+    ["As", "7c"],
+    "B100",
+    "Flush do A que virou nuts no river",
+    "trincas ou melhor pertencem ao valor de size alto. Virou nuts no river: 50% B100 e 50% check, para buscar o check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "k09-dois-pares-river",
+    "Flush",
+    ["Js", "As", "2s", "Kc", "8c"],
+    ["Ad", "8d"],
+    "B25",
+    "Dois pares formados no river com flush possível",
+    "dois pares formados no river apostam B25 para proteger o range do size baixo."
+  ),
+  coach(
+    "k10-top-pair-sequencia-flush",
+    "Flush",
+    ["2s", "Kd", "9s", "Ts", "Jd"],
+    ["Kh", "6h"],
+    "CHECK",
+    "Top pair com quatro cartas para a sequência e flush possível",
+    "quatro cartas para a sequência no river com flush possível: fora dos grupos de aposta deste spot."
+  ),
+  coach(
+    "k11-bluff-naipe",
+    "Flush",
+    ["5c", "4s", "2d", "Kc", "Jc"],
+    ["3s", "Tc"],
+    "B100",
+    "Sem par com carta do naipe do flush",
+    "river de flush: blefe elegível com carta do naipe do flush usa B100."
+  ),
+  coach(
+    "k12-trinca-sequencia-flush",
+    "Flush",
+    ["8d", "7s", "7d", "9d", "6c"],
+    ["7h", "Ks"],
+    "CHECK",
+    "Trinca com quatro cartas para a sequência e flush possível",
+    "quatro cartas para a sequência no river com flush possível: fora dos grupos de aposta deste spot."
+  ),
+  coach(
+    "k13-a-high-quatro-naipe",
+    "Dobra",
+    ["6h", "5h", "5c", "Qh", "Jh"],
+    ["Tc", "Ac"],
+    "CHECK",
+    "A high em board dobrado com quatro do naipe",
+    "board dobrado com quatro cartas do mesmo naipe: dois pares e demais mãos fora do range de aposta ficam em check."
+  ),
+  coach(
+    "k14-top-pair",
+    "Blank",
+    ["8h", "Js", "3c", "7d", "2h"],
+    ["4s", "Jc"],
+    "B100",
+    "Top pair",
+    "top pair usa size alto: B100."
+  ),
+  coach(
+    "k15-eight-high-dobra",
+    "Dobra",
+    ["6h", "7s", "2d", "Kc", "Kh"],
+    ["8s", "5c"],
+    "B25",
+    "8 high sem par na dobra",
+    "9 high ou menor sem par blefa B25."
+  ),
+  coach(
+    "k17-k-high-dobra",
+    "Dobra",
+    ["Ts", "2c", "Td", "7h", "8s"],
+    ["9s", "Ks"],
+    "B100",
+    "K high sem par na dobra",
+    "J high ou Q high sem par blefa no size alto: B100."
+  ),
+  coach(
+    "k19-segundo-par",
+    "Blank",
+    ["Qd", "5s", "4c", "Ah", "8c"],
+    ["Qh", "2c"],
+    "B25",
+    "Second pair",
+    SECOND_PAIR
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [

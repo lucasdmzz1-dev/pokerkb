@@ -181,3 +181,22 @@ Três versões sobre o mesmo caso:
 - **TXT e aula (Q-8-7-5-6 e Q-9-2-T-J):** B25 e B100 com a sequência no B100 e os dois pares em B25 (low cards), ou os dois pares em check-call (Broadway).
 
 **Status:** aberta. Por divergência, saíram da prática as mãos de dois pares e o 8-x nesses dois boards (`x10-baixa`, `x10-broadway`, `v9-3`, `v9-8`, `v9-9`, `v9-10`, `v10-3`, `v10-4`, `v10-7`, `v10-8`, `v10-9`). Ficaram a sequência feita em B100 e o K em B100, que o coach e o TXT confirmam. A `w12` fica, porque é o trainer.
+
+---
+
+# 20 — Matriz: o que a carta do river faz com o board (lote de 11/12/2026)
+
+A mesma categoria de mão muda de ação conforme o board em que ela está. Dados do trainer, mão por mão (`k02` a `k19`, `z*`, `t25`, `u40`):
+
+| Mão | Board normal (blank) | Dobra | Flush possível | Quatro cartas na sequência **e** flush possível |
+|---|---|---|---|---|
+| Top pair | B100 | **B25** (`k03`, mesmo com flush possível) | B100 (`t45`, `w14`) | **check** (`k10`, `t25`) |
+| Second pair | B25 | check (pendência 16) | B25 (`k05`, `z06`) | **check** (`z14`) |
+| Third pair | B25 com kicker J ou maior (`t39`) | B25 (`t39`) | **check** (`z05`) | **check** (`w08`) |
+| Trinca | B100 | B100 (50% check com K de kicker) | B100 | **check** (`k12`, `u40`) |
+| Dois pares | B100 | check abaixo da dobra | B25 se formado no river (`k09`) | check |
+| Par baixo, underpair | check | check | check (`k04`) | check |
+
+Bluffs: 9 high ou menor B25 e J, Q ou K high B100 na dobra e no blank (`k02`, `k06`, `k15`, `k17`). Com A no board, A high e K high ficam em check (`k07`) salvo carta do naipe do flush (`k11`).
+
+**Status:** registrada. O ponto que mais muda a ação é **quatro cartas para a sequência com flush possível**: quase tudo vira check e só sobra o bluff B40 de mãos sem par e a sequência feita.
