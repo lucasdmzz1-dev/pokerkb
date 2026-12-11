@@ -36,7 +36,14 @@ export interface SituacaoRiver {
   aceita?: AcaoRiver[]
   // Spot de split: o RNG decide a ação (de 1 até `ate` vale `acao`, depois vale `senao`).
   // `certa` fica como a ação de referência, a primeira do split.
-  rng?: { ate: number; acao: AcaoRiver; senao: AcaoRiver }
+  // Com `ate2` e `acao2` o split tem três faixas: 1 a `ate` vale `acao`, até `ate2` vale `acao2`, o resto `senao`.
+  rng?: {
+    ate: number
+    acao: AcaoRiver
+    senao: AcaoRiver
+    ate2?: number
+    acao2?: AcaoRiver
+  }
   classe: string
   porque: string
   // Board montado a partir da regra, e não de uma mão da aula.

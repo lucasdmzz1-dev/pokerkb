@@ -716,6 +716,8 @@ const DOBRA_SIMPLES =
   "dobra simples no board: a força relativa da mão define o size. Os pares abaixo do segundo par ficam em check."
 const PAR_ABAIXO =
   "par abaixo da faixa de valor preserva showdown: não é air e não vira blefe automaticamente."
+const RIVER_B40 =
+  "correção final do professor: second pairs sempre usam o menor size da situação (B40), qualquer kicker e mesmo com draws bustados."
 const SECOND_PAIR =
   "correção final do professor: second pairs sempre usam o menor size da situação (B25), qualquer kicker e mesmo com draws bustados."
 
@@ -1531,6 +1533,162 @@ const coach18: SituacaoRiver[] = [
     "Sequência feita, com a sequência possível desde o turn",
     "a sequência ficou possível no turn e o B40 é o único size no river, mesmo com high card no river. Sequência: 75% B40 e 25% check. Com RNG de 1 a 75, B40. De 76 a 100, check.",
     { ate: 75, acao: "B40", senao: "CHECK" }
+  ),
+  // Mãos do trainer do time (BB XC-XX-B, treino contínuo), enviadas em 11/12/2026.
+  coach(
+    "w01-segundo-par-hc-river",
+    "High card no river",
+    ["8c", "9s", "2c", "6h", "Ks"],
+    ["Qd", "9h"],
+    "B40",
+    "Second pair com high card no river",
+    RIVER_B40
+  ),
+  coach(
+    "w02-air-sem-blocker",
+    "Flush",
+    ["7s", "Th", "4d", "7d", "Jd"],
+    ["8h", "5c"],
+    "B25",
+    "Air sem blocker do flush",
+    "river de flush: sem blocker para apostar alto, os outros blefes elegíveis usam o size baixo, B25. Não exigir blocker para o blefe baixo."
+  ),
+  coach(
+    "w03-par-baixo",
+    "Flush",
+    ["9h", "Jd", "Td", "Qd", "As"],
+    ["6d", "Tc"],
+    "CHECK",
+    "Par baixo, abaixo da faixa de valor",
+    PAR_ABAIXO
+  ),
+  coach(
+    "w04-k-high-sem-naipe",
+    "Flush",
+    ["Th", "4c", "Ah", "7h", "6s"],
+    ["Kd", "Jd"],
+    "CHECK",
+    "K high sem carta do naipe do flush",
+    "K high ou A high precisa também de uma carta do naipe do flush para blefar no size alto. Sem ela, check."
+  ),
+  coach(
+    "w05-segundo-par",
+    "Blank",
+    ["5s", "Qh", "8c", "4c", "9s"],
+    ["As", "9c"],
+    "B25",
+    "Second pair",
+    SECOND_PAIR
+  ),
+  coach(
+    "w06-j-high-dobra",
+    "Dobra",
+    ["6h", "2c", "3h", "As", "2s"],
+    ["Js", "5h"],
+    "B100",
+    "J high na dobra",
+    "T high ou maior blefa B100, excluindo A high."
+  ),
+  coach(
+    "w08-terceiro-par",
+    "Flush",
+    ["4s", "5s", "2h", "6s", "7h"],
+    ["5h", "Ad"],
+    "CHECK",
+    "Terceiro par com quatro cartas para a sequência",
+    "quatro cartas para a sequência no river com flush possível: fora dos grupos de aposta deste spot."
+  ),
+  coach(
+    "w11-a-high",
+    "Flush",
+    ["5c", "7h", "2c", "9c", "8s"],
+    ["Ad", "Tc"],
+    "B40",
+    "A high com quatro cartas para a sequência",
+    "quatro cartas para a sequência no river com flush possível: air sem par próprio, inclusive A high, blefa B40."
+  ),
+  coach(
+    "w12-sequencia-river",
+    "Sequência",
+    ["8h", "9d", "Ts", "7d", "Jc"],
+    ["Qh", "5h"],
+    "B70",
+    "Sequência feita só no river",
+    "a sequência ficou possível no river, então os sizes são B40 e B70. Com a sequência: 50% B70, 25% B40 e 25% check. Com RNG de 1 a 50, B70. De 51 a 75, B40. De 76 a 100, check.",
+    { ate: 50, acao: "B70", senao: "CHECK", ate2: 75, acao2: "B40" }
+  ),
+  coach(
+    "w13-pocket-baixo",
+    "Flush",
+    ["6h", "Tc", "8c", "9d", "Jc"],
+    ["2c", "2h"],
+    "B70",
+    "Pocket pair abaixo do último par",
+    "quatro cartas para a sequência no river com flush possível: o último par ou pocket abaixo dele blefa B70 em 50%. Com RNG de 1 a 50, B70. De 51 a 100, check.",
+    { ate: 50, acao: "B70", senao: "CHECK" }
+  ),
+  coach(
+    "w14-top-pair-flush",
+    "Flush",
+    ["Jd", "3s", "9d", "8d", "2c"],
+    ["4h", "Js"],
+    "B100",
+    "Top pair",
+    "top pair usa o size alto, B100, nesse board."
+  ),
+  coach(
+    "w15-j-high",
+    "Blank",
+    ["Kd", "7c", "Qs", "8c", "2s"],
+    ["9h", "Jh"],
+    "B100",
+    "J high sem par",
+    "J high ou Q high sem par blefa no size alto: B100."
+  ),
+  coach(
+    "w16-bluff-naipe",
+    "Flush",
+    ["Qd", "4d", "Js", "Kc", "7d"],
+    ["8s", "Td"],
+    "B100",
+    "Sem par com carta do naipe do flush",
+    "river de flush: blefe elegível com carta do naipe do flush usa B100."
+  ),
+  coach(
+    "w17-k-high-a-board",
+    "Flush",
+    ["5c", "4h", "Ac", "6d", "9c"],
+    ["Th", "Kh"],
+    "CHECK",
+    "K high com A no board",
+    "A high, K high com A no board e Q high com A e K no board só blefam na exceção: flush e sequência juntos, ou quatro cartas para a sequência. Fora disso, check."
+  ),
+  coach(
+    "w18-terceiro-par-sequencia",
+    "Sequência",
+    ["3s", "7h", "9d", "Js", "Tc"],
+    ["5d", "9s"],
+    "CHECK",
+    "Terceiro par com quatro cartas para a sequência",
+    "quatro cartas para a sequência no river: segundo par e demais pares simples ficam em check. Dois pares entram no valor quando são top two."
+  ),
+  coach(
+    "w19-trinca",
+    "Dobra",
+    ["Jh", "7s", "Tc", "7c", "5s"],
+    ["6c", "7d"],
+    "B100",
+    "Trinca",
+    "trinca ou melhor usa B100, com a reserva de check-raise das mãos selecionadas."
+  ),
+  coach(
+    "w20-top-pair",
+    "Blank",
+    ["2s", "4h", "Kc", "3h", "Jd"],
+    ["Kd", "Qs"],
+    "B100",
+    "Top pair",
+    "top pair usa size alto: B100."
   ),
 ]
 
