@@ -170,3 +170,14 @@ Na maioria das mãos o trainer manda B100 com trinca ou melhor, mas em três mã
 O `t39` diz que os melhores third pairs têm kicker J ou maior e apostam B25. Mas 6♦K♥ em 6-7-4-T-2 (três paus no board) é **check**, "fora da faixa de valor desta interação" (`z05`). A regra do kicker J parece valer só em board sem flush possível, e o second pair, por outro lado, continua em B25 com flush possível (`z06`).
 
 **Status:** aberta. A prática tem as duas mãos como o trainer deu.
+
+---
+
+# 19 — Sequência que fecha no river: B40 e B100, B40 e B70 ou B25 e B100
+
+Três versões sobre o mesmo caso:
+- **Coach (Discord, 11/12/2026):** em board que completa a sequência no river, os sizes são **B40 e B100**, e a pior mão de valor são dois pares ("que cobram de dois pares"). Com a sequência já no turn, é **B40 only**, e dá para apostar valor até top pair.
+- **Trainer (`w12`, Q♥5♥ em 8-9-T-7-J):** sizes **B40 e B70**, com 50% B70, 25% B40 e 25% check.
+- **TXT e aula (Q-8-7-5-6 e Q-9-2-T-J):** B25 e B100 com a sequência no B100 e os dois pares em B25 (low cards), ou os dois pares em check-call (Broadway).
+
+**Status:** aberta. Por divergência, saíram da prática as mãos de dois pares e o 8-x nesses dois boards (`x10-baixa`, `x10-broadway`, `v9-3`, `v9-8`, `v9-9`, `v9-10`, `v10-3`, `v10-4`, `v10-7`, `v10-8`, `v10-9`). Ficaram a sequência feita em B100 e o K em B100, que o coach e o TXT confirmam. A `w12` fica, porque é o trainer.
