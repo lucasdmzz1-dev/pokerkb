@@ -1521,6 +1521,17 @@ const coach18: SituacaoRiver[] = [
     "Sequência baixa com quatro cartas e flush possível",
     "quatro cartas para a sequência no river com flush possível: a mão feita aposta por valor em B40. O 7-x vai mais para o B40, e o Q (sequência no topo) vai mais para o size alto."
   ),
+  // Mão do trainer do time (BB XC-XX-B), enviada em 11/12/2026.
+  coach(
+    "r03-sequencia-turn-b40",
+    "Sequência",
+    ["3s", "6d", "4s", "5h", "Qc"],
+    ["7d", "Jc"],
+    "B40",
+    "Sequência feita, com a sequência possível desde o turn",
+    "a sequência ficou possível no turn e o B40 é o único size no river, mesmo com high card no river. Sequência: 75% B40 e 25% check. Com RNG de 1 a 75, B40. De 76 a 100, check.",
+    { ate: 75, acao: "B40", senao: "CHECK" }
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
