@@ -261,3 +261,11 @@ O trainer diz sempre "75% Bet / 25% Check", mas o size mudou entre B70 e B100 se
 - Flush abaixo do nut em board dobrado com quatro do naipe: B25 em 100%.
 
 **Para o coach:** quais trincas entram na reserva de check-raise (50/50) e quais ficam em B100 fixo.
+
+# 24 — Sétimo lote: sessão de situações difíceis (11/12/2026)
+
+19 mãos lidas; 15 entraram (`p01` a `p15`) e 4 já estavam na base com a mesma resposta (`n17`, `t04`, `r04`, `o10`).
+
+**Frequências novas do trainer:** sequência já nuts no turn B100 em 75/25 (`p02`, difere do B70 75/25 da `u46`); flush de K com quatro para a sequência B70 em 50/50; flush nuts e flush de K em B100 50/50; flush baixo em board dobrado com quatro do naipe B25 em 75% (quanto mais alto o flush, maior a frequência; a `o33`, Q-high, está em 100%); sequência da roda 50% B100 e 50% B40.
+
+**Aberta:** quais trincas e flushes entram na reserva de XR (50/50) e quais ficam em B100 fixo (liga com as pendências 17 e 23).
