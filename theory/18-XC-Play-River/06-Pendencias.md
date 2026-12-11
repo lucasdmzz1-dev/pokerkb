@@ -247,3 +247,17 @@ O trainer diz sempre "75% Bet / 25% Check", mas o size mudou entre B70 e B100 se
 **Par baixo e underpair com quatro cartas na sequência abertas e sem flush possível:** 50% B100 e 50% check (2♦2♣ em J-3-9-8-Q, 5♠J♠ em Q-5-8-6-7). O RNG 97 e o 10 deram check e B100.
 
 **Status:** registrada. A pendência 16 fecha; as 17, 18 e 19 seguem abertas.
+
+# 23 — Sexto lote do treino contínuo, aba Estudo (11/12/2026)
+
+52 mãos lidas dos prints da aba Estudo (painel "Estratégia da mão"). 38 entraram (`o01` a `o38`). 13 já estavam na base, todas com a mesma resposta do trainer (`w20`, `m37`, `m42`, `m34`, `k08`, `u34`, `n36`, `z13`, `t25`, `n39`, `t16`, `k10`, `n26`).
+
+**Ficou de fora (divergência):** `7♣6♦4♥8♥J♣` com 7♠K♥ (terceiro par, quatro cartas para a sequência já no turn). O painel manda B40 e diz que a frequência segue o grupo da mão, sem dar o número. A base tem `w08` e `w18` (terceiro par com quatro cartas para a sequência) em check. Falta confirmar com o coach se o kicker K (J+) muda a resposta.
+
+**O que as mãos novas mostram (conferido no painel):**
+- Carta alta no river (overcard) desce o size um degrau: top pair B100 vira B70 (Q no river), top pair na dobra B25 vira B40 (A no river), trinca B100 vira B70 (9 no river), air B25 vira B40 (K no river).
+- Sequência feita no turn e não nuts, 6-high: 75% B40 e 25% check, igual a `r03`.
+- Trinca na dobra simples aparece em 50% bet e 50% check (`o32`, `o39`, `o40`) e em B100 fixo (`o34`). Nos dois casos o painel cita a reserva de XR "das mãos selecionadas", sem dizer quais. Não escrevi regra de kicker.
+- Flush abaixo do nut em board dobrado com quatro do naipe: B25 em 100%.
+
+**Para o coach:** quais trincas entram na reserva de check-raise (50/50) e quais ficam em B100 fixo.
