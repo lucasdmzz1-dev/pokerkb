@@ -1,6 +1,6 @@
 # Retomada do Play River (11/12/2026)
 
-**Estado:** `app/src/data/prat18.ts` com 367 mãos (lotes `o01` a `o38` e `p01` a `p16`, PRs 181, 182 e 183, já na main). Pendências em `06-Pendencias.md` (até a 25): 17, 18, 19, 23, 24 e 25 trazem os pontos sem resposta do coach.
+**Estado:** `app/src/data/prat18.ts` com 368 mãos (lotes `o01` a `o38` e `p01` a `p17`, PRs 181 a 183 e este, já na main). Pendências em `06-Pendencias.md` (até a 26): 17, 18, 19, 23, 24 e 25 trazem os pontos sem resposta do coach.
 
 **Regras de trabalho:** só registrar com certeza; mão com pendência ou divergência sai, não se decide. As mãos do trainer estão certas. Merge na main ao fim; resposta curta; poker em inglês.
 

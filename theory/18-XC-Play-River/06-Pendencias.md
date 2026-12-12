@@ -273,3 +273,7 @@ O trainer diz sempre "75% Bet / 25% Check", mas o size mudou entre B70 e B100 se
 # 25 — 9♠T♣ em 6♣2♥7♣8♥6♥ (11/12/2026)
 
 Registrada como `p16-q18`: sequência nuts feita no turn em board dobrado, 50% B100 e 50% check (reserva de XR). Fecha a dúvida B70 vs B100 da sequência nuts nessa mão: o size é B100. A frequência (50/50) difere dos 75/25 da `p02` (board blank). Segue aberta, com as pendências 17, 23 e 24, a regra de quais mãos entram na reserva de XR.
+
+# 26 — 4♥5♠ em J♠5♦Q♣8♠T♦ (12/12/2026)
+
+Registrada como `p17-q19`: par baixo (5 do board) com quatro cartas abertas para a sequência e sem flush possível, 50% B100 e 50% check. O RNG 31 deu B100. Mesmo grupo da pendência 22 (`n33-b17`); sem divergência.
