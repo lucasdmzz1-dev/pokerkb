@@ -269,3 +269,7 @@ O trainer diz sempre "75% Bet / 25% Check", mas o size mudou entre B70 e B100 se
 **Frequências novas do trainer:** sequência já nuts no turn B100 em 75/25 (`p02`, difere do B70 75/25 da `u46`); flush de K com quatro para a sequência B70 em 50/50; flush nuts e flush de K em B100 50/50; flush baixo em board dobrado com quatro do naipe B25 em 75% (quanto mais alto o flush, maior a frequência; a `o33`, Q-high, está em 100%); sequência da roda 50% B100 e 50% B40.
 
 **Aberta:** quais trincas e flushes entram na reserva de XR (50/50) e quais ficam em B100 fixo (liga com as pendências 17 e 23).
+
+# 25 — 9♠T♣ em 6♣2♥7♣8♥6♥ (11/12/2026)
+
+Registrada como `p16-q18`: sequência nuts feita no turn em board dobrado, 50% B100 e 50% check (reserva de XR). Fecha a dúvida B70 vs B100 da sequência nuts nessa mão: o size é B100. A frequência (50/50) difere dos 75/25 da `p02` (board blank). Segue aberta, com as pendências 17, 23 e 24, a regra de quais mãos entram na reserva de XR.
