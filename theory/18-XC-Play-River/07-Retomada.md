@@ -1,0 +1,19 @@
+# Retomada do Play River (11/12/2026)
+
+**Estado:** `app/src/data/prat18.ts` com 366 mãos (lotes `o01` a `o38` e `p01` a `p15`, PRs 181 e 182, já na main). Pendências abertas em `06-Pendencias.md` (até a 24): 17, 18, 19, 23 e 24 trazem os pontos sem resposta do coach.
+
+**Regras de trabalho:** só registrar com certeza; mão com pendência ou divergência sai, não se decide. As mãos do trainer estão certas. Merge na main ao fim; resposta curta; poker em inglês.
+
+**Aguardando o ok para registrar:** 9♠10♣ em 6♣2♥7♣8♥6♥, sequência nuts no turn em board dobrado: B100 em 50% e check em 50% (reserva de XR; o painel mostrou RNG 50 = B100). Mostra que a sequência nuts no turn usa B100 (não B70), mas a `p02` (board seco, 75/25) e a `u46` (B70, 75/25) seguem como estão.
+
+## Rascunho do guideline visual (o dono não gostou do layout; não refazer sem pedir)
+
+Correções pedidas: não existe "K na mesa"; a regra é **high card no river** (carta superior às do board, o A vale). Algumas divisões ficaram ruins (painel Valor misturava top pair B100 com 2 pares formados no river B40; painel Blefe não separava o que depende do board).
+
+- **Ordem do size:** (1) 4 cartas para sequência fechadas no turn: B40 único; (2) dois pares no board: B25 / B100; (3) high card no river: B40 / B70; (4) resto: B25 / B100.
+- **Valor:** top pair, overpair, dois pares reais, trinca ou melhor em B100 (B70 com high card no river). Trinca na dobra: 50% B100 e 50% check (reserva de XR, critério em aberto). Dois pares formados no river com high card: B40.
+- **Second pair:** sempre o menor size, qualquer kicker: B25 (high card no turn), B40 (high card no river). Check na dobra simples ou com 4 para sequência.
+- **Third pair e par baixo:** check; B25 só com kicker J+ sem completar draw; underpair com 4 abertas sem flush: 50% B100 e 50% check.
+- **Flush:** nuts ou K em 50% B100 e 50% check (B70 com 4 para sequência); abaixo de K com 4 para sequência: B40; board dobrado com 4 do naipe: B25 em 75% a 100% (mais alto, maior a frequência).
+- **Sequência:** fechou no river B100 (B40 com flush possível); feita no turn e não nuts: 75% B40 e 25% check; nuts no turn: 75% bet e 25% check em board seco, 50/50 em board dobrado (B100); roda: 50% B100 e 50% B40.
+- **Blefe (sem par):** Q, J ou T-high em B100 (A-high fora); 9-high ou menor em B25 (B40 com high card no river); 4 para sequência com flush possível: quase tudo check, só sobra o B40 sem par.
