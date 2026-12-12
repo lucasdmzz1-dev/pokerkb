@@ -277,3 +277,13 @@ Registrada como `p16-q18`: sequência nuts feita no turn em board dobrado, 50% B
 # 26 — 4♥5♠ em J♠5♦Q♣8♠T♦ (12/12/2026)
 
 Registrada como `p17-q19`: par baixo (5 do board) com quatro cartas abertas para a sequência e sem flush possível, 50% B100 e 50% check. O RNG 31 deu B100. Mesmo grupo da pendência 22 (`n33-b17`); sem divergência.
+
+# 27 — Oitavo lote: prints do treino contínuo (12/12/2026)
+
+13 mãos lidas; 10 entraram (`p18` a `p27`) e 3 já estavam na base com a mesma resposta (`u31-flush-a`, `o26-p38`, `n37-c2`). Regra do dono: vale sempre a explicação do painel ao lado do exercício.
+
+**Pontos a conferir com o coach:**
+- **Full house que virou nuts no river** (A♥7♣ em A-5-3-7-A, `p20`): 50% B100 e 50% check. A base tem full house em B100 fixo (`n4`, `u47`, `n16`, `m37`). Liga às pendências 17, 23 e 24 (quais mãos entram na reserva de XR).
+- **Quarto par com quatro cartas e flush possível** (A♣4♣ em 7-4-9-6-3, `p25`): o painel dá B40 em 50%. O último par nesse caso está em B70 em 50% (`u1`, `w13`, `m25`). Grupo novo no painel, size diferente; o painel manda.
+- **Sequência que virou nuts no river** (5♠4♦ em 2-3-8-K-6, `p26`): 50% bet e 50% check. O painel não mostra o size; registrei B100 porque o texto fala em size alto e a carta do river não é high card. Liga à 9♠7♠ em 8♦6♥A♠Q♦5♥, ainda fora da base.
+- **Straight flush tratado como sequência** (T♠Q♠ em 8♠9♠A♥J♠6♠, `p27`): o painel classifica como sequência nuts no turn, 75% bet e 25% check.

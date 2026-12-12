@@ -1,8 +1,8 @@
 # Retomada do Play River (11/12/2026)
 
-**Estado:** `app/src/data/prat18.ts` com 368 mãos (lotes `o01` a `o38` e `p01` a `p17`, PRs 181 a 183 e este, já na main). Pendências em `06-Pendencias.md` (até a 26): 17, 18, 19, 23, 24 e 25 trazem os pontos sem resposta do coach.
+**Estado:** `app/src/data/prat18.ts` com 378 mãos (lotes `o01` a `o38` e `p01` a `p27`, PRs 181 a 183, 186 e este, já na main). Pendências em `06-Pendencias.md` (até a 27): 17, 18, 19, 23, 24 e 25 trazem os pontos sem resposta do coach.
 
-**Regras de trabalho:** só registrar com certeza; mão com pendência ou divergência sai, não se decide. As mãos do trainer estão certas. Merge na main ao fim; resposta curta; poker em inglês.
+**Regras de trabalho:** vale sempre a explicação do painel ao lado do exercício (o dono pediu em 12/12); só registrar com certeza e com o ok; mão com pendência ou divergência sai, não se decide. As mãos do trainer estão certas. Merge na main ao fim; resposta curta; poker em inglês.
 
 **Registrada (PR 183, pendência 25):** 9♠T♣ em 6♣2♥7♣8♥6♥ (`p16-q18`), sequência nuts no turn em board dobrado: 50% B100 e 50% check (reserva de XR). Mostra que a sequência nuts no turn usa B100 (não B70), mas a `p02` (board seco, 75/25) e a `u46` (B70, 75/25) seguem como estão.
 
