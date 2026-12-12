@@ -3254,6 +3254,103 @@ const coach18: SituacaoRiver[] = [
     "par baixo com quatro cartas para a sequência abertas no river e sem flush possível: o último par do board ou pocket abaixo dele blefa 50% B100 e dá check em 50%. Com RNG de 1 a 50, B100. De 51 a 100, check.",
     { ate: 50, acao: "B100", senao: "CHECK" }
   ),
+  coach(
+    "p18-q20",
+    "Blank",
+    ["8h", "5c", "3h", "2s", "6c"],
+    ["7s", "4s"],
+    "B100",
+    "Sequência para cima ou mão superior",
+    "sequência própria com quatro cartas para a sequência abertas no river e sem flush possível: sequência para cima ou mão superior usa 50% B100 e 50% B40. Com RNG de 1 a 50, B100. De 51 a 100, B40.",
+    { ate: 50, acao: "B100", senao: "B40" }
+  ),
+  coach(
+    "p19-q21",
+    "Blank",
+    ["Tc", "8c", "7h", "9d", "Qh"],
+    ["Js", "9s"],
+    "B40",
+    "Sequência feita, com a sequência possível desde o turn",
+    "sequência própria com quatro cartas para a sequência já no turn. No river desta interação, B40 é o único size de aposta: 75% B40 e 25% check. A frequência segue o grupo desta mão, sem aplicar a regra de sequência formada apenas no river. Com RNG de 1 a 75, B40. De 76 a 100, check.",
+    { ate: 75, acao: "B40", senao: "CHECK" }
+  ),
+  coach(
+    "p20-q22",
+    "Dobra",
+    ["Ad", "5h", "3s", "7d", "As"],
+    ["Ah", "7c"],
+    "B100",
+    "Full house que virou nuts no river",
+    "dobra simples no board: trinca ou melhor usa B100, com a reserva de XR das mãos selecionadas. Virou nuts no river: 50% bet e 50% check, para buscar check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "p21-q23",
+    "Flush",
+    ["8d", "As", "Qs", "Kc", "3s"],
+    ["Ad", "7h"],
+    "B100",
+    "Top pair com flush possível",
+    "top pair usa size alto: B100. O size é condicional à aposta e não há frequência universal definida para este grupo."
+  ),
+  coach(
+    "p22-q24",
+    "Flush",
+    ["2h", "3c", "8h", "3h", "6s"],
+    ["Th", "As"],
+    "B100",
+    "A high com carta do naipe do flush",
+    "A high, K high ou Q high elegível: flush e sequência completados juntos ou quatro cartas para a sequência, respeitando o blocker do flush quando presente. O size é condicional à aposta e não há frequência universal definida para este grupo: B100."
+  ),
+  coach(
+    "p23-q25",
+    "Flush",
+    ["6h", "8h", "Jd", "Th", "7s"],
+    ["3h", "Js"],
+    "CHECK",
+    "Top pair com quatro cartas para a sequência e flush possível",
+    "top pair com quatro cartas para a sequência no river e flush possível: fora dos grupos de aposta deste spot, 100% check."
+  ),
+  coach(
+    "p24-q26",
+    "Blank",
+    ["6d", "4s", "7h", "Js", "5d"],
+    ["4h", "Qh"],
+    "B100",
+    "Par baixo com quatro cartas para a sequência",
+    "par baixo com quatro cartas para a sequência abertas no river e sem flush possível: o último par do board ou pocket abaixo dele blefa 50% B100 e dá check em 50%. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "p25-q27",
+    "Flush",
+    ["7s", "4h", "9h", "6c", "3h"],
+    ["Ac", "4c"],
+    "B40",
+    "Quarto par com quatro cartas para a sequência e flush possível",
+    "par baixo com quatro cartas para a sequência no river e flush possível: o quarto par blefa B40 em 50%. Com RNG de 1 a 50, B40. De 51 a 100, check.",
+    { ate: 50, acao: "B40", senao: "CHECK" }
+  ),
+  coach(
+    "p26-q28",
+    "Blank",
+    ["2d", "3c", "8s", "Kc", "6s"],
+    ["5s", "4d"],
+    "B100",
+    "Sequência que virou nuts no river",
+    "sequência própria: trincas ou melhor e overpair pertencem ao valor de size alto. Virou nuts no river: 50% bet e 50% check, para buscar check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "p27-q29",
+    "Flush",
+    ["8s", "9s", "Ah", "Js", "6s"],
+    ["Ts", "Qs"],
+    "B100",
+    "Sequência já nuts no turn",
+    "sequência própria: trincas ou melhor e overpair pertencem ao valor de size alto. Já era nuts no turn: 75% bet e 25% check, para buscar check-raise se o vilão apostar. Com RNG de 1 a 75, B100. De 76 a 100, check.",
+    { ate: 75, acao: "B100", senao: "CHECK" }
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
