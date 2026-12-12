@@ -3244,6 +3244,16 @@ const coach18: SituacaoRiver[] = [
     "sequência nuts já feita no turn, board dobrado no river: trincas ou melhor pertencem ao valor de size alto. Reserva de mão forte: 50% B100 e 50% check, para buscar check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
     { ate: 50, acao: "B100", senao: "CHECK" }
   ),
+  coach(
+    "p17-q19",
+    "Blank",
+    ["Js", "5d", "Qc", "8s", "Td"],
+    ["4h", "5s"],
+    "B100",
+    "Par baixo com quatro cartas para a sequência",
+    "par baixo com quatro cartas para a sequência abertas no river e sem flush possível: o último par do board ou pocket abaixo dele blefa 50% B100 e dá check em 50%. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
