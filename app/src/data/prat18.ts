@@ -3234,6 +3234,16 @@ const coach18: SituacaoRiver[] = [
     "Second pair com quatro para a sequência e flush possível",
     "segundo par com quatro cartas para a sequência no river e flush possível: fora dos grupos de aposta deste spot, 100% check."
   ),
+  coach(
+    "p16-q18",
+    "Dobra",
+    ["6c", "2h", "7c", "8h", "6h"],
+    ["9s", "Tc"],
+    "B100",
+    "Sequência nuts no turn em board dobrado",
+    "sequência nuts já feita no turn, board dobrado no river: trincas ou melhor pertencem ao valor de size alto. Reserva de mão forte: 50% B100 e 50% check, para buscar check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
