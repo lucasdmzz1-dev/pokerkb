@@ -3498,6 +3498,16 @@ const coach18: SituacaoRiver[] = [
     "Trinca em board dobrado",
     "trincas ou melhor e overpair pertencem ao valor de size alto, que com high card no river é B70. O size é condicional à aposta e não há frequência universal definida para este grupo."
   ),
+  coach(
+    "p44-q46",
+    "Flush",
+    ["9d", "4s", "5s", "2c", "As"],
+    ["Ts", "4h"],
+    "B40",
+    "Quarto par com quatro cartas para a sequência e flush possível",
+    "par baixo com quatro cartas para a sequência no river e flush possível: o quarto par blefa B40 em 50%. Com RNG de 1 a 50, B40. De 51 a 100, check.",
+    { ate: 50, acao: "B40", senao: "CHECK" }
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [

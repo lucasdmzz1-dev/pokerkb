@@ -299,3 +299,5 @@ Registrada como `p17-q19`: par baixo (5 do board) com quatro cartas abertas para
 - Mão que não melhora a sequência do board: 100% check (`p31`).
 
 **Aberta:** a trinca em board dobrado de `p43` (7♠6♥ em 7-3-4-7-K) vem em B70 sem frequência no painel, enquanto outras trincas em dobra vão a 50% bet e 50% check (`p20`, `z17`). Liga às pendências 17, 23 e 24 (quais trincas entram na reserva de XR).
+
+**Complemento (`p44`):** T♠4♥ em 9♦4♠5♠2♣A♠, quarto par com high card no river (A): 50% B40 e 50% check, RNG 59 deu check. A high card no river não mudou o size do quarto par, igual à `p25`.
