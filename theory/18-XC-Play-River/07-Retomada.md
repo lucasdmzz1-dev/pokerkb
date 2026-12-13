@@ -22,3 +22,5 @@ Correções pedidas: não existe "K na mesa"; a regra é **high card no river** 
 
 **Guia por board:** `10-Guia-Por-Board.md` (12/12/2026): primeiro o board, depois os sizes possíveis. Substitui o guia dos splits.
 **Guia visual por board:** `11-Guia-Visual-Por-Board.html` (abrir no navegador): um cartão por tipo de board, com exemplo e sizes.
+
+Guia dos splits da base inteira: `12-Guia-Splits-Base.md` (texto) e `13-Guia-Visual-Splits-Base.html` (visual).
