@@ -301,3 +301,14 @@ Registrada como `p17-q19`: par baixo (5 do board) com quatro cartas abertas para
 **Aberta:** a trinca em board dobrado de `p43` (7♠6♥ em 7-3-4-7-K) vem em B70 sem frequência no painel, enquanto outras trincas em dobra vão a 50% bet e 50% check (`p20`, `z17`). Liga às pendências 17, 23 e 24 (quais trincas entram na reserva de XR).
 
 **Complemento (`p44`):** T♠4♥ em 9♦4♠5♠2♣A♠, quarto par com high card no river (A): 50% B40 e 50% check, RNG 59 deu check. A high card no river não mudou o size do quarto par, igual à `p25`.
+
+# 29 — Décimo lote: prints do treino contínuo (13/12/2026)
+
+18 mãos; 14 entraram (`p45` a `p58`) e 4 já estavam na base com a mesma resposta (`r03`, `p11`, `u17`, `o31-p43`).
+
+**Splits mostrados pelo painel:**
+- Quatro seguidas já no turn, sequência feita: 75% B40 e 25% check (`p45`).
+- Quatro abertas que fecham no river, sem flush, sequência para baixo: 75% B40 e 25% check (`p51`). Para cima ou mão superior: 50% B100 e 50% B40 (2♦5♥ em 3-9-4-A-5, já na base como `p11`).
+- Board dobrado com reserva de mão forte: 50% B100 e 50% check (`p46`, `p47`, `p52`).
+
+**Aberta:** `p55` (7♠4♦ em 5-3-8-6-5, sequência) e `p58` (3♣6♦ em 5-3-6-K-6, full house) são dobra simples com trinca ou melhor, mas o painel mostra só B100, sem a linha de reserva de check. Então a reserva de 50% check não depende só da categoria da mão. Liga às pendências 17, 23 e 24.
