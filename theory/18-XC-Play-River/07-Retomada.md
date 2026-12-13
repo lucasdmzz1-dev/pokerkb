@@ -21,3 +21,4 @@ Correções pedidas: não existe "K na mesa"; a regra é **high card no river** 
 - **Blefe (sem par):** Q, J ou T-high em B100 (A-high fora); 9-high ou menor em B25 (B40 com high card no river); 4 para sequência com flush possível: quase tudo check, só sobra o B40 sem par.
 
 **Guia dos splits:** `10-Guia-Splits.md` (12/12/2026) explica as frequências 50/50, 75/25 e as faixas B100/B40, com tabela de consulta. Não é o guideline visual que o dono rejeitou.
+**Guia visual dos splits:** `11-Guia-Visual-Splits.html` (abrir no navegador): barras de RNG com mãos reais do trainer e um controle de RNG que acende a faixa em todas as mãos.
