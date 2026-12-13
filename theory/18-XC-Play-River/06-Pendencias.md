@@ -287,3 +287,15 @@ Registrada como `p17-q19`: par baixo (5 do board) com quatro cartas abertas para
 - **Quarto par com quatro cartas e flush possível** (A♣4♣ em 7-4-9-6-3, `p25`): o painel dá B40 em 50%. O último par nesse caso está em B70 em 50% (`u1`, `w13`, `m25`). Grupo novo no painel, size diferente; o painel manda.
 - **Sequência que virou nuts no river** (5♠4♦ em 2-3-8-K-6, `p26`): 50% bet e 50% check. O painel não mostra o size; registrei B100 porque o texto fala em size alto e a carta do river não é high card. Liga à 9♠7♠ em 8♦6♥A♠Q♦5♥, ainda fora da base.
 - **Straight flush tratado como sequência** (T♠Q♠ em 8♠9♠A♥J♠6♠, `p27`): o painel classifica como sequência nuts no turn, 75% bet e 25% check.
+
+# 28 — Nono lote: prints do treino contínuo (13/12/2026)
+
+20 prints, 19 mãos; 15 entraram (`p29` a `p43`) e 5 já estavam na base com a mesma resposta (`o01-p01`, `u1`, `p24`, `n36-c1` e 8♥A♠ em 7-8-2-5-K, que veio repetida).
+
+**Regras que os prints mostram (conferidas no painel):**
+- Segundo par: B25; com high card no river, B40 (`p35`, `p38`).
+- Top pair com quatro cartas já no turn: B40 único (`p40`). Em board dobrado com high card no river: B40 (`p41`).
+- Sem par: T-high ou maior em B100 (A-high fora), 9-high ou menor em B25; com duas dobras no board, B100 único (`p34`).
+- Mão que não melhora a sequência do board: 100% check (`p31`).
+
+**Aberta:** a trinca em board dobrado de `p43` (7♠6♥ em 7-3-4-7-K) vem em B70 sem frequência no painel, enquanto outras trincas em dobra vão a 50% bet e 50% check (`p20`, `z17`). Liga às pendências 17, 23 e 24 (quais trincas entram na reserva de XR).
