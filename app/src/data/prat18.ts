@@ -3351,6 +3351,16 @@ const coach18: SituacaoRiver[] = [
     "sequência própria: trincas ou melhor e overpair pertencem ao valor de size alto. Já era nuts no turn: 75% bet e 25% check, para buscar check-raise se o vilão apostar. Com RNG de 1 a 75, B100. De 76 a 100, check.",
     { ate: 75, acao: "B100", senao: "CHECK" }
   ),
+  coach(
+    "p28-q30",
+    "High card no river",
+    ["5c", "2d", "3s", "7h", "Jc"],
+    ["4h", "6h"],
+    "B70",
+    "Sequência que já era nuts no turn",
+    "sequência própria: trincas ou melhor e overpair pertencem ao valor de size alto. Já era nuts no turn: 75% bet e 25% check, para buscar check-raise se o vilão apostar. Com high card no river o size alto é B70. Com RNG de 1 a 75, B70. De 76 a 100, check.",
+    { ate: 75, acao: "B70", senao: "CHECK" }
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
