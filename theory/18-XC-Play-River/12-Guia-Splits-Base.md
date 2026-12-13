@@ -53,6 +53,6 @@ Fora do split: top pair B25 (B40 com high card no river), segundo e terceiro par
 
 ## Dúvidas que a base ainda não resolve (peça ao coach)
 
-1. **Qual trinca/full house/sequência em board dobrado entra na reserva de 50% check e qual vai B100 fixo.** A categoria da mão não decide: 8 trincas e 6 full houses vão B100 fixo, enquanto 12 mãos da mesma categoria vão 50/50 (pendências 17, 23, 24, 29). O painel do exercício é a fonte.
+1. **Qual trinca/full house/sequência em board dobrado entra na reserva de 50% check e qual vai B100 fixo.** A categoria da mão não decide: várias trincas e full houses vão B100 fixo, enquanto outras da mesma categoria vão 50/50 (pendências 17, 23, 24, 29). O painel do exercício é a fonte.
 2. **Par baixo com quatro seguidas em board seco** vai 50% B100 / 50% check em 5 mãos, mas em check puro em 2 (`n42` 5♦5♣ em 9-8-7-3-4 e `o08` 3♦9♦ em 2-5-3-7-4). Parece ser par feito com a carta que já está no board, mas não está confirmado.
 3. **Quarto par B40 versus último par B70** com flush possível (pendência 27).
