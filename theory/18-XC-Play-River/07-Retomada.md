@@ -19,3 +19,5 @@ Correções pedidas: não existe "K na mesa"; a regra é **high card no river** 
 - **Flush:** nuts ou K em 50% B100 e 50% check (B70 com 4 para sequência); abaixo de K com 4 para sequência: B40; board dobrado com 4 do naipe: B25 em 75% a 100% (mais alto, maior a frequência).
 - **Sequência:** fechou no river B100 (B40 com flush possível); feita no turn e não nuts: 75% B40 e 25% check; nuts no turn: 75% bet e 25% check em board seco, 50/50 em board dobrado (B100); roda: 50% B100 e 50% B40.
 - **Blefe (sem par):** Q, J ou T-high em B100 (A-high fora); 9-high ou menor em B25 (B40 com high card no river); 4 para sequência com flush possível: quase tudo check, só sobra o B40 sem par.
+
+**Guia dos splits:** `10-Guia-Splits.md` (12/12/2026) explica as frequências 50/50, 75/25 e as faixas B100/B40, com tabela de consulta. Não é o guideline visual que o dono rejeitou.
