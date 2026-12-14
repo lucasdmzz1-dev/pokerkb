@@ -320,3 +320,15 @@ Registrada como `p17-q19`: par baixo (5 do board) com quatro cartas abertas para
 **Divergência:** K♥3♣ em 6♠2♣5♣Q♥4♦ (`p62`) vem 50% B100 e 50% B40 ("para cima ou mão superior"), enquanto K♠3♠ em 5♣2♠4♠8♥6♣ (`p51`) tem a mesma sequência baixa 2-6 e veio 75% B40 e 25% check ("para baixo"). Falta saber o que separa os dois (a carta alta do board, 8 contra Q, ou a ordem em que as cartas saíram). Painel manda: as duas ficam como o trainer mostrou.
 
 **Novo spot:** T♥J♠ em Q♦3♠9♣A♣8♣ (`p60`), sequência própria em board seco com flush possível, vem 50% B100 e 50% check. Mais uma mão forte na reserva de check-raise (pendências 17, 23, 24 e 29).
+
+# 31 — Guia simples completo: conferência com as 333 mãos do coach (14/12/2026)
+
+Guia novo em `16-Guia-Simples-Completo.html`, montado do guideline completo do coach, dos áudios do instrutor e das mãos da base. 331 das 333 mãos batem com as regras do guia; as outras duas e os pontos abaixo seguem para o coach.
+
+**Divergências da base:**
+- `u39` 6♠Q♠ em 3♦6♦5♦2♥8♣ (second pair, quatro seguidas com flush possível) é B25, mas nas outras mesas desse tipo o second pair é check. A correção do professor diz que second pair usa sempre o menor size.
+- `o08` 3♦9♦ em 2♥5♣3♥7♣4♠ (par baixo com quatro seguidas) é check, enquanto os outros pares baixos são 50% B100. Segue a regra do último par do board ou pocket abaixo dele.
+- Duas dobras: o guideline diz que B100 é o único size, mas `u22` (top pair em 2-2-6-6-J) é B25 e `t50` (air sem blocker, com flush possível) é B25.
+- Full house que o river completou: `z15`, `n16` e `p58` são B100 fixo, `p20` e `p70` são 50/50. O que separa os dois grupos não ficou claro; o instrutor só disse que a maior parte das mãos que mudam os nuts no river fica em 50/50 ("se eu não me engano").
+
+**Regras dos áudios aplicadas:** turn blank com check deixa o vilão capado (size alto com top pair); turn de interação com check não deixa; river que muda os nuts reserva 50% check para check-raise; blefe de size alto só com carta que bloqueia (naipe do flush ou sequência); carta alta nova no river sobe um degrau (B25 vira B40, B100 vira B70).
