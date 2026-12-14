@@ -332,3 +332,5 @@ Guia novo em `16-Guia-Simples-Completo.html`, montado do guideline completo do c
 - Full house que o river completou: `z15`, `n16` e `p58` são B100 fixo, `p20` e `p70` são 50/50. O que separa os dois grupos não ficou claro; o instrutor só disse que a maior parte das mãos que mudam os nuts no river fica em 50/50 ("se eu não me engano").
 
 **Regras dos áudios aplicadas:** turn blank com check deixa o vilão capado (size alto com top pair); turn de interação com check não deixa; river que muda os nuts reserva 50% check para check-raise; blefe de size alto só com carta que bloqueia (naipe do flush ou sequência); carta alta nova no river sobe um degrau (B25 vira B40, B100 vira B70).
+
+**Atualização (teste às cegas do guia, 14/12/2026):** Q♣7♥ em 2♦7♠3♠4♠8♣ (RNG 80, três do naipe, river 8 é high card nova, second pair) saiu B25 no trainer, e o guia tinha dado B40 por aplicar o degrau da high card nova. Na base, com flush possível o degrau não vale (second pair fica B25 e dois pares reais ficam B100 mesmo com high card nova no river). Guia corrigido: o degrau B25→B40 e B100→B70 só vale sem 3 do mesmo naipe na mesa.
