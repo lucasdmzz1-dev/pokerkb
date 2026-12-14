@@ -3639,6 +3639,109 @@ const coach18: SituacaoRiver[] = [
     "Full house em board dobrado, B100 fixo",
     "dobra simples no board: trinca ou melhor usa B100, com reserva de XR nas mãos selecionadas. O painel não mostrou reserva de check, só B100, sem frequência universal definida."
   ),
+  coach(
+    "p59-q61",
+    "Sequência",
+    ["7h", "3c", "Jc", "8d", "9h"],
+    ["Tc", "7c"],
+    "B40",
+    "Sequência para cima com quatro abertas no river",
+    "quatro cartas para a sequência abertas no river, sem flush possível. Sequência para cima ou mão superior: 50% B100 e 50% B40, sem check. Com RNG de 1 a 50, B100. De 51 a 100, B40.",
+    { ate: 50, acao: "B100", senao: "B40" }
+  ),
+  coach(
+    "p60-q62",
+    "Flush",
+    ["Qd", "3s", "9c", "Ac", "8c"],
+    ["Th", "Js"],
+    "B100",
+    "Sequência própria em board seco com flush possível",
+    "sequência própria: trinca ou melhor e overpair pertencem ao valor de size alto. Reserva de mão forte: 50% bet e 50% check para buscar check-raise. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "p61-q63",
+    "Flush",
+    ["Ks", "9c", "8d", "Qc", "8c"],
+    ["Ac", "4c"],
+    "B100",
+    "Flush de A em dobra simples",
+    "flush próprio em dobra simples: trinca ou melhor usa B100, com a reserva de XR das mãos selecionadas. Reserva de mão forte: 50% bet e 50% check. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "p62-q64",
+    "Sequência",
+    ["6s", "2c", "5c", "Qh", "4d"],
+    ["Kh", "3c"],
+    "B100",
+    "Sequência para cima ou mão superior (3 em 2-4-5-6)",
+    "quatro cartas para a sequência abertas no river, sem flush possível. Sequência para cima ou mão superior: 50% B100 e 50% B40. Com RNG de 1 a 50, B100. De 51 a 100, B40. Diverge de `p51`, que tem a mesma sequência baixa e veio 75% B40 e 25% check (pendência 30).",
+    { ate: 50, acao: "B100", senao: "B40" }
+  ),
+  coach(
+    "p63-q65",
+    "High card no river",
+    ["9s", "5h", "8s", "9c", "Qd"],
+    ["6c", "Qc"],
+    "B40",
+    "Top pair em board dobrado com high card no river",
+    "board dobrado: trincas ganham prioridade no valor alto. Top pair ou overpair usa o size baixo, que com high card no river (Q) é B40. Um segundo par da mão que não entra na melhor combinação não conta como dois pares reais."
+  ),
+  coach(
+    "p64-q66",
+    "Flush",
+    ["5h", "6s", "4s", "7s", "3s"],
+    ["3h", "Ts"],
+    "B40",
+    "Flush abaixo de A, K e Q",
+    "river com flush e sequência possíveis. Flush abaixo da faixa A/K/Q: valor no B40. Size condicional à aposta, sem frequência universal definida."
+  ),
+  coach(
+    "p65-q67",
+    "Blank",
+    ["Td", "8s", "9h", "7h", "2s"],
+    ["Tc", "Ac"],
+    "B40",
+    "Top pair com quatro cartas já no turn",
+    "quatro cartas para a sequência já estavam no turn. No river, B40 é o único size de aposta. A frequência segue o grupo da mão, sem aplicar a regra de sequência formada apenas no river."
+  ),
+  coach(
+    "p66-q68",
+    "Dobra",
+    ["7d", "6d", "2s", "6c", "7c"],
+    ["9c", "6s"],
+    "B100",
+    "Full house em duas dobras",
+    "duas dobras no board: B100 é o único size de aposta. Trincas ou melhor e overpair pertencem ao valor de size alto. Sem frequência universal definida."
+  ),
+  coach(
+    "p67-q69",
+    "Flush",
+    ["Ks", "Qs", "As", "9d", "Js"],
+    ["Kh", "6s"],
+    "CHECK",
+    "Segundo par com quatro para a sequência e flush possível",
+    "segundo par com quatro cartas para a sequência no river e flush possível, fora dos grupos de aposta deste spot: 100% check."
+  ),
+  coach(
+    "p68-q70",
+    "Flush",
+    ["Ts", "Jc", "6s", "7c", "8c"],
+    ["Td", "Qh"],
+    "CHECK",
+    "Segundo par com quatro para a sequência e flush possível",
+    "segundo par com quatro cartas para a sequência no river e flush possível, fora dos grupos de aposta deste spot: 100% check."
+  ),
+  coach(
+    "p69-q71",
+    "Flush",
+    ["Td", "6d", "Qd", "Th", "8d"],
+    ["3c", "3s"],
+    "CHECK",
+    "Par baixo em dobrado com quatro do naipe",
+    "par baixo (underpair) em board dobrado com quatro cartas do mesmo naipe. Dois pares e demais mãos fora do range de aposta ficam em check: 100% check."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [

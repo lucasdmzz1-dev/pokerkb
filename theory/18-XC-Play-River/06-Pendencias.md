@@ -312,3 +312,11 @@ Registrada como `p17-q19`: par baixo (5 do board) com quatro cartas abertas para
 - Board dobrado com reserva de mão forte: 50% B100 e 50% check (`p46`, `p47`, `p52`).
 
 **Aberta:** `p55` (7♠4♦ em 5-3-8-6-5, sequência) e `p58` (3♣6♦ em 5-3-6-K-6, full house) são dobra simples com trinca ou melhor, mas o painel mostra só B100, sem a linha de reserva de check. Então a reserva de 50% check não depende só da categoria da mão. Liga às pendências 17, 23 e 24.
+
+# 30 — Décimo primeiro lote: prints do treino contínuo (14/12/2026)
+
+19 prints; 11 entraram (`p59` a `p69`) e 8 já estavam na base com a mesma resposta (`n33`, `n24`, `u17`, `o36`, `p53`, `p04`, `n37`, `n19`). Naipes lidos pela cor (verde ♣, preto ♠).
+
+**Divergência:** K♥3♣ em 6♠2♣5♣Q♥4♦ (`p62`) vem 50% B100 e 50% B40 ("para cima ou mão superior"), enquanto K♠3♠ em 5♣2♠4♠8♥6♣ (`p51`) tem a mesma sequência baixa 2-6 e veio 75% B40 e 25% check ("para baixo"). Falta saber o que separa os dois (a carta alta do board, 8 contra Q, ou a ordem em que as cartas saíram). Painel manda: as duas ficam como o trainer mostrou.
+
+**Novo spot:** T♥J♠ em Q♦3♠9♣A♣8♣ (`p60`), sequência própria em board seco com flush possível, vem 50% B100 e 50% check. Mais uma mão forte na reserva de check-raise (pendências 17, 23, 24 e 29).
