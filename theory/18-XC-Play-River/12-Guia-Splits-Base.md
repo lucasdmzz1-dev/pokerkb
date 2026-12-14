@@ -51,8 +51,27 @@ Fora do split: top pair B25 (B40 com high card no river), segundo e terceiro par
 - **Trinca no board:** B100.
 - **Top pair, second pair, dois pares e sem par em board seco:** ação única.
 
-## Dúvidas que a base ainda não resolve (peça ao coach)
+## 6. Splits do guideline oficial que a base ainda não tem (sem mão registrada)
 
-1. **Qual trinca/full house/sequência em board dobrado entra na reserva de 50% check e qual vai B100 fixo.** A categoria da mão não decide: várias trincas e full houses vão B100 fixo, enquanto outras da mesma categoria vão 50/50 (pendências 17, 23, 24, 29). O painel do exercício é a fonte.
-2. **Par baixo com quatro seguidas em board seco** vai 50% B100 / 50% check em 5 mãos, mas em check puro em 2 (`n42` 5♦5♣ em 9-8-7-3-4 e `o08` 3♦9♦ em 2-5-3-7-4). Parece ser par feito com a carta que já está no board, mas não está confirmado.
-3. **Quarto par B40 versus último par B70** com flush possível (pendência 27).
+Lidos no "guideline completo" do coach (painéis de consulta).
+
+| Board | Mão | Split |
+|---|---|---|
+| Quatro seguidas já no turn, river não abre outra | Sequência própria; dois pares próprios (top two é 100% B40); third pair com kicker abaixo de J | 75% B40 / 25% check |
+| Quatro seguidas já no turn | A-high e K-high sem par | 50% B40 / 50% check |
+| River faz trinca no board, flush já possível | Top pair ou third pair que virou full house | 75% B40 / 25% check |
+| River faz trinca no board, flush já possível | Quadra e straight flush | 50% B40 / 50% check |
+| River faz trinca no board, flush já possível | K-high ou menor sem par | 50% B40 |
+| Dobrado com quatro do naipe | Flushes abaixo do nut | B25 em 100%, 75% ou 50%, conforme a altura |
+| Dobrado com quatro do naipe | Air: 9-high ou menos 100% B25; air mais alto elegível 75%; third pair 25% B25 / 75% check | |
+
+O nut flush e o straight flush com quatro do naipe em dobrado são B100.
+
+## Respondido pelo guideline oficial
+
+- **Par baixo com quatro seguidas (seção 2):** o 50% B100 / 50% check é só do **último par do board ou pocket pair abaixo dele**. Os outros pares ficam em check. Isso explica `n42` (5♦5♣ em 9-8-7-3-4) e `o08` (3♦ em 2-5-3-7-4), que estão acima do último par.
+- **Último par e quarto par com flush possível (seção 3):** último par ou pocket abaixo dele 50% B70; quarto par 50% B40; air sem par, inclusive A-high, B40.
+
+## Dúvida que continua aberta
+
+**Qual trinca, full house ou sequência em board dobrado entra na reserva de 50% check e qual vai B100 fixo.** O guideline diz que nuts que chegam no river reservam 50% check e nuts já feitos no turn reservam 25%, e que "demais mãos fortes com reserva nas situações aplicáveis" mantêm 50/50, mas não diz quais. Várias mãos não nuts da base também entram na reserva (`p52`, 9♠K♥ em 7-4-9-9-J). Pendências 17, 23, 24 e 29.
