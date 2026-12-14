@@ -25,4 +25,4 @@ Correções pedidas: não existe "K na mesa"; a regra é **high card no river** 
 
 Guia dos splits da base inteira: `12-Guia-Splits-Base.md` (texto) e `13-Guia-Visual-Splits-Base.html` (visual).
 
-Guia simples e didático (9 boards, regras e exemplos): `15-Guia-Simples.html`.
+Guia simples e didático (9 boards, primeira versão): `15-Guia-Simples.html`. Guia simples e completo (14 boards, áudios e guideline do coach, exemplos reais): `16-Guia-Simples-Completo.html`; conferência na pendência 31.
