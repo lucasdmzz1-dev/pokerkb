@@ -776,10 +776,9 @@ const extras: Base[] = [
     tipo: T_BLANK,
     board: BA,
     hero: ["Qh", "Jh"],
-    certa: "B70",
+    certa: "CHECK",
     classe: "Q-high",
-    porque:
-      "sem o ás no board, o Q-high ataca o A-high do BB e blefa; river blank usa B70.",
+    porque: "o Q-high não blefa num board de K-high, e fica em check.",
   },
   {
     id: "n06",
@@ -961,10 +960,9 @@ const extras: Base[] = [
     tipo: T_FLUSH,
     board: BD,
     hero: ["Qd", "Jc"],
-    certa: "B100",
+    certa: "CHECK",
     classe: "Q-high",
-    porque:
-      "no dinâmico flush, broadway com o naipe do board (Q♦) é bom blocker do flush, e o blefe vai de B100.",
+    porque: "o Q-high não blefa num board de K-high, e fica em check.",
   },
   {
     id: "n26",
@@ -1010,10 +1008,9 @@ const extras: Base[] = [
     tipo: T_DOBRA,
     board: BE,
     hero: ["Qd", "9d"],
-    certa: "B100",
+    certa: "CHECK",
     classe: "Q-high",
-    porque:
-      "sem o ás no board, o Q-high ataca o A-high do BB e blefa; na dobra do river o blefe vai de B100.",
+    porque: "o Q-high não blefa num board de K-high, e fica em check.",
   },
   {
     id: "n31",
@@ -1134,10 +1131,9 @@ const extras: Base[] = [
     tipo: T_HIGH,
     board: BG,
     hero: ["Qh", "Th"],
-    certa: "B100",
+    certa: "CHECK",
     classe: "Q-high",
-    porque:
-      "sem o ás no board, o Q-high ataca o A-high do BB e blefa; a carta alta nova no river leva o blefe a B100.",
+    porque: "o Q-high não blefa num board de K-high, e fica em check.",
   },
   {
     id: "n44",
