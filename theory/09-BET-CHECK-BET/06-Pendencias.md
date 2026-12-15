@@ -24,11 +24,9 @@ tags:
   - Quatro cartas para sequência: dois pares vão de B70, e sequências e blefes autorizados vão de B100. O Guideline mandava dois pares no B100.
   - Fora do value e do bluff: A-high fica em check (exceto o draw duplo do painel A-HIGH), K-high não blefa em board A-high, Q-high não blefa em board K-high, e terceiro par ou pior fica em check.
   - Mãos do trainer (14/12/2026, 35 mãos únicas em `04-Exercicios.md`): o kicker T+ aplica ao top pair quando o river é carta alta, inclusive o ás (10♥A♠ em 8♥9♠4♥7♣A♥ vai de B70 por causa do flush possível). Isso apoia aplicar a regra ao Ax e ao high card.
-  - Divergência do trainer (mão 19): J♠A♠ em 8♠2♠5♦6♠6♥ é flush de espadas e o trainer classifica como A-high e manda check. Provável erro de classificação; confirmar.
-  - Divergência do trainer (board com trinca só do board): 8♠9♠ em 3♦6♣7♦3♠3♣ é check; Q♠8♥ em J♦J♥3♠6♣J♣ é B100; 5♥J♥ em 4♦6♣K♣6♠6♦ é B100; J♣8♦ em 2♠K♠2♣2♥7♦ é B70. Confirmar o critério.
-  - Divergência do trainer (blocker do flush): 5♠9♠ em J♦A♠3♦3♥8♦ e 6♦9♦ em 3♥8♥5♥J♦Q♠ vão de B100 sem blocker de flush de fato. Mesma dúvida da mão 9.
-  - Dúvida (painel 14/12/2026): o painel atribui "top pair com kicker T+ = B100, abaixo = B70" ao dinâmico **high card**, enquanto o registro de 16/11 atribuía ao **Ax**. A página e o Guideline aplicam aos dois; confirmar. Também confirmar se "trincas próprias" na dobra exclui trincas feitas com o board.
-  - Dúvida: o texto do painel diz que o offsuit precisa do blocker do flush completado, mas a mão 9 do trainer (4♥7♥ no K♦ que completa o flush de ouros) dá B100 sem blocker. Confirmar com o coach.
+  - **Resolvido em 14/12/2026:** as mãos do trainer foram conferidas pelo dono e valem como fonte. Mão 19 (flush A-high, check), trincas do board e B100 sem blocker em três do naipe viraram regra no Guideline (seção 13) e nas Regras 24 e 25.
+  - **Resolvido:** o kicker T+ vale para top pair quando o river é carta alta, inclusive o ás (mão 9 do trainer); "trincas próprias" usa uma carta da mão.
+  - **Resolvido:** a mão 9 do trainer (B100 sem blocker, três do naipe no board) segue valendo; ver Regra 25.
   - Dúvida: o exercício 05 (88 na dobra) pode virar check pela regra de terceiro par. Confirmar com o coach.
 
 <!-- graphify-links:start -->

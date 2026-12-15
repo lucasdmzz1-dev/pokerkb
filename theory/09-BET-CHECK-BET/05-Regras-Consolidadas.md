@@ -101,6 +101,14 @@ Quatro cartas para sequência: um par isolado fica em check (também com flush p
 23.
 Trinca própria usa uma carta da mão com o par do board. Trinca só do board não conta como trinca própria.
 
+
+24.
+Trinca do board feita no river: blefe com broadway (Q ou J high) vai de B100, e low cards conectadas fazem check. Trinca do board feita no turn com river blank: blefe B70.
+
+
+25.
+Com três do naipe no board, o blefe sem par vai de B100 sem exigir blocker (inferência: o blocker só é exigido quando o flush já está completado no board, com quatro ou mais do naipe).
+
 <!-- graphify-links:start -->
 
 ---

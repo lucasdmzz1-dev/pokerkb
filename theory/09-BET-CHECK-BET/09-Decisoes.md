@@ -32,7 +32,7 @@ Broadways utilizam B100 em dinâmicas específicas.
 
 ## Decisão 05
 
-Os ajustes do professor de 03 e 04/11/2026 entram como seção 13 do Guideline e Regras 11 a 21, sem apagar as seções 5 a 10. Motivo: correção do instrutor vale mais que o Guideline (ordem de prioridade do repositório). Onde divergem, vale a seção 13. As dúvidas (blocker do flush na mão 9, 88 no exercício 05) continuam em `06-Pendencias.md` até o coach confirmar.
+Os ajustes do professor de 03 e 04/11/2026 entram como seção 13 do Guideline e Regras 11 a 25, sem apagar as seções 5 a 10. Motivo: correção do instrutor vale mais que o Guideline (ordem de prioridade do repositório). Onde divergem, vale a seção 13. As mãos do trainer conferidas pelo dono valem como fonte e prevalecem sobre qualquer regra escrita. Só a dúvida do 88 no exercício 05 continua em `06-Pendencias.md`.
 
 <!-- graphify-links:start -->
 

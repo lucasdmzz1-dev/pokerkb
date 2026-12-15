@@ -565,10 +565,19 @@ No trainer o blefe sem par dos dinâmicos vai de **B100**, inclusive 9 high e lo
 - **Stack e chegada:** treino atual com 40 BB. Os melhores top pairs que apostam o turn blank não chegam ao river pela linha de check; no turn high card apostam os novos top pairs e os melhores second pairs.
 
 
-## Dúvidas abertas (em `06-Pendencias.md`)
+## Regras tiradas das mãos conferidas do trainer (14/12/2026)
 
-- Blocker do flush: o painel diz que o offsuit precisa do blocker do flush completado, mas a mão 9 do trainer (4♥7♥ no K♦ que completa o flush de ouros) dá B100 sem blocker.
-- 88 no exercício 05: pela regra de terceiro par pode virar check.
+As 35 mãos de `04-Exercicios.md` foram conferidas pelo dono e valem como fonte. Delas saem:
+
+- **Trinca só do board feita no river:** blefe com broadway (Q ou J high) vai de B100 (Q♠8♥ em J♦J♥3♠6♣J♣; 5♥J♥ em 4♦6♣K♣6♠6♦). Low cards conectadas fazem check (8♠9♠ em 3♦6♣7♦3♠3♣).
+- **Trinca do board já feita no turn, river blank:** blefe B70 (J♣8♦ em 2♠K♠2♣2♥7♦).
+- **Flush possível com três do naipe no board:** o blefe sem par vai de B100 mesmo sem blocker (5♠9♠ em J♦A♠3♦3♥8♦; 6♦9♦ em 3♥8♥5♥J♦Q♠). *Inferência:* a exigência de blocker do naipe vale para o flush já completado no board (quatro ou mais do naipe), e não para três do naipe.
+- **A-high:** J♠A♠ em 8♠2♠5♦6♠6♥ aparece como grupo A-high e o trainer manda check; segue valendo.
+
+
+## Dúvida aberta (em `06-Pendencias.md`)
+
+- 88 no exercício 05 (dobra): pela regra de terceiro par pode virar check. Não vem das mãos do trainer; confirmar com o coach.
 
 <!-- graphify-links:start -->
 

@@ -180,7 +180,7 @@ const m09: ModuloTeoria = {
                 { nome: "Dois pares", cartas: ["7c", "4c"] },
               ],
               bluff:
-                "Blefe sem par: bons blockers do flush e broadways com o naipe do board. Dúvida aberta: o offsuit precisa do blocker do flush, mas o trainer deu B100 sem ele.",
+                "Blefe sem par: bons blockers do flush e broadways com o naipe do board. Com três do naipe no board o trainer manda B100 mesmo sem blocker; o blocker é exigido quando o flush já está completo no board.",
               bluffMaos: [{ nome: "Broadway com ♦", cartas: ["Jd", "Ts"] }],
             },
           ]
@@ -264,7 +264,7 @@ const m09: ModuloTeoria = {
               size: "B100",
               cor: "vermelho",
               valor:
-                "Trincas próprias ou melhor: uma carta na mão com o par do board. Trinca só do board não conta (dúvida aberta com o coach).",
+                "Trincas próprias ou melhor: uma carta na mão com o par do board. Trinca do board feita no river: blefe com broadway vai de B100 e low cards conectadas fazem check.",
               valorMaos: [{ nome: "Trinca", cartas: ["Th", "9h"] }],
               bluff: "Blefe sem par: broadways e low cards.",
               bluffMaos: [

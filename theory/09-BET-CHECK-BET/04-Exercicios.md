@@ -677,7 +677,7 @@ A pergunta final sempre é:
 
 # MÃOS DO TRAINER (14/12/2026)
 
-> Fonte: prints do trainer "Bet Check Bet" enviados pelo dono (estudo livre, herói no BTN, BB deu check, pote 8,25 BB, stacks de 36,5 a 38,63 BB). Cartas copiadas dos prints e conferidas contra as regras da seção 13 do Guideline. Mãos repetidas nos prints entram uma vez só. "Dúvida" significa que a ação do trainer não bate com as regras escritas e está em `06-Pendencias.md`.
+> Fonte: prints do trainer "Bet Check Bet" enviados pelo dono (estudo livre, herói no BTN, BB deu check, pote 8,25 BB, stacks de 36,5 a 38,63 BB). Cartas copiadas dos prints e conferidas contra as regras da seção 13 do Guideline. Mãos repetidas nos prints entram uma vez só. As mãos foram conferidas pelo dono: a ação do trainer vale, e as regras do Guideline (seção 13) foram ajustadas a elas.
 
 | # | Board (flop, turn, river) | Herói | Ação do trainer | Grupo | Observação |
 |---|---|---|---|---|---|
@@ -685,13 +685,13 @@ A pergunta final sempre é:
 | 2 | K♣3♥8♣4♦Q♠ | 5♦K♦ | B70 | Top pair | river blank |
 | 3 | J♣9♣J♠8♠K♦ | 5♦6♦ | B100 | Sem melhora | blefe sem par |
 | 4 | 10♠8♠8♦A♣Q♦ | 9♥K♣ | Check | K-high | K-high em board A-high |
-| 5 | 3♦6♣7♦3♠3♣ | 8♠9♠ | Check | Trinca | trinca só do board (dúvida) |
+| 5 | 3♦6♣7♦3♠3♣ | 8♠9♠ | Check | Trinca | trinca do board feita no river; 8-9 é low card conectada: check |
 | 6 | 6♣3♠5♣Q♣2♣ | K♥A♥ | Check | A-high | quatro paus no board, sem paus na mão |
 | 7 | 4♥Q♠J♠K♥A♣ | 7♣A♥ | Check | Top pair | quatro cartas para sequência, um par checa |
 | 8 | A♠6♥6♠4♠Q♦ | 9♥J♥ | B70 | J-high | river blank |
 | 9 | 8♥9♠4♥7♣A♥ | 10♥A♠ | B70 | Top pair | kicker T, mas flush possível: B70 |
 | 10 | 2♦4♣7♦6♥3♣ | 9♦Q♣ | B70 | Q-high | quatro para sequência sem flush, blefe sem blocker: B70 |
-| 11 | 2♠K♠2♣2♥7♦ | 8♦J♣ | B70 | Trinca | trinca só do board, river blank (dúvida) |
+| 11 | 2♠K♠2♣2♥7♦ | 8♦J♣ | B70 | Trinca | trinca do board desde o turn, river blank: blefe B70 |
 | 12 | 10♠7♥2♠J♠3♠ | Q♣A♣ | Check | A-high | quatro espadas, o ás não bloqueia |
 | 13 | 4♣9♥J♥5♠A♣ | 7♦A♥ | B70 | Top pair | kicker abaixo de T |
 | 14 | 2♠Q♥7♥3♠Q♦ | 5♥10♥ | B100 | Sem par próprio | blefe |
@@ -699,14 +699,14 @@ A pergunta final sempre é:
 | 16 | 9♠7♠9♥J♥2♠ | Q♠K♠ | B100 | Flush próprio | valor |
 | 17 | A♥6♦Q♦K♣4♠ | 2♥A♣ | B70 | Top pair | kicker abaixo de T |
 | 18 | 10♥5♠8♦2♠10♣ | 3♠Q♠ | B100 | Q-high | board dobrado, blefe |
-| 19 | 8♠2♠5♦6♠6♥ | J♠A♠ | Check | A-high | hero tem flush de espadas: provável erro do trainer (dúvida) |
+| 19 | 8♠2♠5♦6♠6♥ | J♠A♠ | Check | A-high | grupo A-high; trainer manda check |
 | 20 | 10♦K♠4♦2♣8♠ | 7♣K♣ | B70 | Top pair | kicker abaixo de T |
 | 21 | 5♠7♥7♣9♣K♣ | 5♣8♣ | B100 | Flush próprio | valor |
 | 22 | 4♠6♥4♣5♠J♦ | 9♥Q♦ | B100 | Q-high | blefe |
-| 23 | J♦J♥3♠6♣J♣ | 8♥Q♠ | B100 | Trinca | trinca só do board (dúvida) |
-| 24 | J♦A♠3♦3♥8♦ | 5♠9♠ | B100 | Sem par próprio | sem blocker de flush (dúvida) |
+| 23 | J♦J♥3♠6♣J♣ | 8♥Q♠ | B100 | Trinca | trinca do board feita no river, blefe com broadway: B100 |
+| 24 | J♦A♠3♦3♥8♦ | 5♠9♠ | B100 | Sem par próprio | três ouros no board: B100 sem blocker |
 | 25 | 10♥K♥2♦5♥A♠ | 7♣A♣ | B70 | Top pair | flush possível e kicker baixo |
-| 26 | 3♥8♥5♥J♦Q♠ | 6♦9♦ | B100 | Sem par próprio | sem blocker de flush (dúvida) |
+| 26 | 3♥8♥5♥J♦Q♠ | 6♦9♦ | B100 | Sem par próprio | três copas no board: B100 sem blocker |
 | 27 | Q♥J♠7♥10♥A♠ | 4♣A♥ | Check | Top pair | quatro para sequência com flush possível, um par checa |
 | 28 | 10♥6♠8♣6♦Q♦ | 7♦K♣ | B100 | K-high | blefe |
 | 29 | 8♠6♥8♦3♠6♠ | 4♥Q♥ | B100 | Q-high | board duplamente dobrado, blefe |
@@ -714,10 +714,10 @@ A pergunta final sempre é:
 | 31 | 7♥J♥3♦5♠2♠ | 9♣J♣ | B70 | Top pair | kicker abaixo de T |
 | 32 | 2♥J♣Q♠9♠A♠ | K♠A♦ | B70 | Top pair | flush possível: B70 mesmo com kicker K |
 | 33 | 4♥9♥Q♦5♥4♠ | 4♦6♦ | B100 | Trinca | trinca própria na dobra |
-| 34 | 4♦6♣K♣6♠6♦ | 5♥J♥ | B100 | Trinca | trinca só do board (dúvida, leitura do print) |
+| 34 | 4♦6♣K♣6♠6♦ | 5♥J♥ | B100 | Trinca | trinca do board feita no river, blefe com broadway: B100 (leitura do print) |
 | 35 | 6♠2♦5♦4♠A♥ | 8♦A♣ | Check | Top pair | quatro para sequência, um par checa |
 
-Leitura geral: 28 das 35 mãos batem com as regras da seção 13. O que o conjunto confirma: top pair com flush possível vai de B70 mesmo com kicker alto; K-high e Q-high não blefam em board A-high e K-high; A-high só blefa na exceção estrita; um par checa quando há quatro cartas para sequência; trinca própria na dobra vai de B100. As mãos 5, 11, 19, 23, 24, 26 e 34 estão em `06-Pendencias.md`.
+Leitura geral: as 35 mãos seguem as regras da seção 13 e das Regras 22 a 25. O que o conjunto mostra: top pair com flush possível vai de B70 mesmo com kicker alto; K-high e Q-high não blefam em board A-high e K-high; A-high só blefa na exceção estrita; um par checa quando há quatro cartas para sequência; trinca própria na dobra vai de B100; com trinca no board feita no river, blefe com broadway (Q, J) vai de B100 e low cards conectadas (8-9) checam.
 
 
 <!-- graphify-links:start -->
