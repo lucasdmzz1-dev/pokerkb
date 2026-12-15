@@ -22,6 +22,18 @@ Incluído:
 - Exemplos;
 - Regras consolidadas.
 
+
+Versão 1.1 (14/12/2026)
+
+Fonte: correções do professor de 03 e 04/11/2026 (trainer, mensagens do Yago, painel "Bet Check Bet"), registradas na prática do site em 16/11/2026.
+
+Adicionado:
+
+- Guideline, seção 13 (ajustes do professor: size por mudança do river, blefe B100 nos dinâmicos, Ax por kicker, dobra, quatro para sequência, mãos em check);
+- Regras Consolidadas 11 a 16;
+- Decisão 05;
+- Pendências: a divergência foi incorporada; ficam só as duas dúvidas para o coach.
+
 <!-- graphify-links:start -->
 
 ---

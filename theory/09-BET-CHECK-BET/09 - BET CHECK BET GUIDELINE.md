@@ -7,7 +7,7 @@ tags:
   - tipo/guideline
 ---
 
-# BET CHECK BET — GUIDELINE
+# BET CHECK BET — GUIDELINE
 
 **Flashcards:** [[theory/09-BET-CHECK-BET/09 - BET CHECK BET FLASHCARDS|09 - BET CHECK BET FLASHCARDS]]
 
@@ -501,6 +501,58 @@ A estratégia é baseada em:
 - Blockers;
 - Dinâmica do river;
 - Size correto.
+
+
+---
+
+# 13. AJUSTES DO PROFESSOR (03 e 04/11/2026)
+
+> Fonte: correções do professor no trainer, mensagens do Yago e print do painel "Bet Check Bet", registradas a partir da prática do site em 16/11/2026. Correção do instrutor vale mais que este Guideline (ordem de prioridade em `theory/CLAUDE.md`). As seções 5 a 10 ficam como estavam; onde houver divergência, **vale esta seção**. Decisão 05 em `09-Decisoes.md`.
+
+
+## O size depende do que o river mudou
+
+- **Blank:** B70.
+- **Carta alta nova, flush, sequência alta ou dobra:** B100. (Antes, os low cards dos dinâmicos usavam B70.)
+
+
+## Blefe sem par nos dinâmicos
+
+No trainer o blefe sem par dos dinâmicos vai de **B100**, inclusive 9 high e low cards. Antes o Guideline só autorizava B100 para broadways.
+
+
+## Dinâmico Ax
+
+- Top pair com kicker T ou maior: **B100**.
+- Top pair com kicker abaixo de T: **B70**.
+- Flush possível no board: top pair usa **B70** mesmo com kicker alto.
+- (Antes: B70 para qualquer top pair no Ax.)
+
+
+## Dinâmico Dobra
+
+- Trincas ou melhor: B100.
+- Board já duplamente dobrado (ex.: K-Q-K-Q-7): a carta isolada no river é blank, sem POT.
+
+
+## Quatro cartas para sequência
+
+- Dois pares: **B70**. (Antes: B100.)
+- Sequências e blefes autorizados: B100.
+
+
+## Fora do value e do bluff
+
+- A-high fica em check (exceto o draw duplo do painel A-HIGH).
+- K-high não blefa em board A-high.
+- Q-high não blefa em board K-high.
+- Terceiro par ou pior fica em check.
+
+
+## Dúvidas abertas (em `06-Pendencias.md`)
+
+- Blocker do flush: o painel diz que o offsuit precisa do blocker do flush completado, mas a mão 9 do trainer (4♥7♥ no K♦ que completa o flush de ouros) dá B100 sem blocker.
+- 88 no exercício 05: pela regra de terceiro par pode virar check.
 
 <!-- graphify-links:start -->
 

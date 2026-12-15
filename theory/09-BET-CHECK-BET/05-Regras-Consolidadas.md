@@ -49,6 +49,30 @@ Low cards tendem a usar B70.
 10.
 Valor é relativo ao range adversário.
 
+
+11.
+O size depende do que o river mudou: blank usa B70; carta alta nova, flush, sequência alta ou dobra usam B100 (Guideline, seção 13).
+
+
+12.
+Blefe sem par nos dinâmicos vai de B100, inclusive 9 high e low cards. Isso substitui as Regras 8 e 9 onde divergirem.
+
+
+13.
+Ax dinâmico: top pair com kicker T ou maior usa B100; kicker abaixo de T usa B70. Com flush possível no board, top pair usa B70 mesmo com kicker alto.
+
+
+14.
+Dobra: trincas ou melhor, B100. Board já duplamente dobrado: a carta isolada no river é blank, sem POT.
+
+
+15.
+Quatro cartas para sequência: dois pares vão de B70; sequências e blefes autorizados vão de B100.
+
+
+16.
+Ficam em check: A-high (exceto o draw duplo do painel A-HIGH), K-high em board A-high, Q-high em board K-high e terceiro par ou pior.
+
 <!-- graphify-links:start -->
 
 ---
