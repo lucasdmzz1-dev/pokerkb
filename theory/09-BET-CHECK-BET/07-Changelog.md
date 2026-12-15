@@ -30,7 +30,8 @@ Fonte: correções do professor de 03 e 04/11/2026 (trainer, mensagens do Yago, 
 Adicionado:
 
 - Guideline, seção 13 (ajustes do professor: size por mudança do river, blefe B100 nos dinâmicos, Ax por kicker, dobra, quatro para sequência, mãos em check);
-- Regras Consolidadas 11 a 16;
+- Regras Consolidadas 11 a 21;
+- Complementos do painel "Regras atuais · correções do professor 03-04/11/2026" (terceiro par, pares não blefam, A-high estrita, all-in proporcional, flush de quatro cartas, stack 40 BB);
 - Decisão 05;
 - Pendências: a divergência foi incorporada; ficam só as duas dúvidas para o coach.
 

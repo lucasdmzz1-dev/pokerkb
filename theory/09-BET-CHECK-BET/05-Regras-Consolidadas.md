@@ -73,6 +73,26 @@ Quatro cartas para sequência: dois pares vão de B70; sequências e blefes auto
 16.
 Ficam em check: A-high (exceto o draw duplo do painel A-HIGH), K-high em board A-high, Q-high em board K-high e terceiro par ou pior.
 
+
+17.
+Terceiro par não é valor, e pares não viram blefe (preserva o showdown).
+
+
+18.
+A-high só blefa na exceção estrita: carta alta do river cria sequência alta e completa flush ao mesmo tempo, com o ás bloqueando o naipe. Vai de B100 ou all-in proporcional.
+
+
+19.
+All-in proporcional: valor da aposta acima de 50% do stack vira all-in; exatamente 50% não.
+
+
+20.
+Flush de quatro cartas do mesmo naipe na linha descontínua: flush em 9 ou maior (em 7 se o 8 e o 9 do naipe estão juntos no board). Na linha contínua Bet Bet Bet, flush em K ou A.
+
+
+21.
+Offsuit com flush completado precisa do blocker do naipe para blefar.
+
 <!-- graphify-links:start -->
 
 ---

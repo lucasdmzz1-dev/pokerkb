@@ -23,6 +23,7 @@ tags:
   - Dobra: trincas ou melhor, B100. Board já duplamente dobrado (K-Q-K-Q-7): carta isolada no river é blank, sem POT.
   - Quatro cartas para sequência: dois pares vão de B70, e sequências e blefes autorizados vão de B100. O Guideline mandava dois pares no B100.
   - Fora do value e do bluff: A-high fica em check (exceto o draw duplo do painel A-HIGH), K-high não blefa em board A-high, Q-high não blefa em board K-high, e terceiro par ou pior fica em check.
+  - Dúvida (painel 14/12/2026): o painel atribui "top pair com kicker T+ = B100, abaixo = B70" ao dinâmico **high card**, enquanto o registro de 16/11 atribuía ao **Ax**. A página e o Guideline aplicam aos dois; confirmar. Também confirmar se "trincas próprias" na dobra exclui trincas feitas com o board.
   - Dúvida: o texto do painel diz que o offsuit precisa do blocker do flush completado, mas a mão 9 do trainer (4♥7♥ no K♦ que completa o flush de ouros) dá B100 sem blocker. Confirmar com o coach.
   - Dúvida: o exercício 05 (88 na dobra) pode virar check pela regra de terceiro par. Confirmar com o coach.
 

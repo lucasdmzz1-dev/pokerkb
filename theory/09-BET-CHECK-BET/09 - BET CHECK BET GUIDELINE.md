@@ -549,6 +549,21 @@ No trainer o blefe sem par dos dinâmicos vai de **B100**, inclusive 9 high e lo
 - Terceiro par ou pior fica em check.
 
 
+## Complementos do painel "Regras atuais · correções do professor" (03 e 04/11/2026)
+
+- **Blank:** terceiro par não pertence ao range de valor (isso substitui "melhor terceiro par" da seção 5). Second pair ou melhor compõe o valor conforme a regra do board. O segundo par do flop só vira valor quando vêm blanks depois; não aposta se a carta completa sequência ou flush sem melhorar a mão.
+- **Pares não viram blefe:** preserva o showdown. Mãos sem par blefam conforme o runout: B70 em blank, B100 nos dinâmicos autorizados.
+- **Offsuit com flush completado:** precisa do blocker do naipe do flush para blefar.
+- **A-high, exceção estrita:** B100 (ou all-in proporcional) só quando a carta alta do river cria sequência alta e completa flush ao mesmo tempo, e o próprio ás bloqueia o naipe do flush. Só sequência, só flush ou flush que já existia não autorizam.
+- **Quatro cartas para sequência:** não confundir com três. Um par não vira valor quando uma carta da mão já completa a sequência no board. Sem flush, os dois melhores dois pares ou melhor vão de B70. Com flush possível, só dois pares que cobram dois pares piores ou melhor.
+- **High card:** top pair com kicker T ou maior pode usar B100, e kicker menor usa B70. Se há flush possível (inclusive já no turn), top pair usa B70 mesmo com kicker alto.
+- **Dobra:** em board já duplamente dobrado, uma carta como o J pode ser blank, porque os full houses existentes não mudaram. Na dobra do river, blefes com cartas altas respeitam as restrições de A-high, K-high e Q-high. Trincas "próprias" ou melhor usam B100.
+- **POT:** B100 nas mudanças de carta alta, novo flush, sequência alta ou nova dobra. Conexão baixa isolada não autoriza POT.
+- **All-in proporcional:** quando o valor da aposta passa de 50% do stack, converte para all-in. Exatamente 50% não aciona.
+- **Quatro cartas do mesmo naipe:** na linha descontínua, flush em 9 ou maior. Se o 8 e o 9 do naipe estão juntos no board, o mínimo passa a flush em 7; se só um deles está, continua em 9. Na linha contínua Bet Bet Bet o mínimo não se estende, e lá é flush em K ou A.
+- **Stack e chegada:** treino atual com 40 BB. Os melhores top pairs que apostam o turn blank não chegam ao river pela linha de check; no turn high card apostam os novos top pairs e os melhores second pairs.
+
+
 ## Dúvidas abertas (em `06-Pendencias.md`)
 
 - Blocker do flush: o painel diz que o offsuit precisa do blocker do flush completado, mas a mão 9 do trainer (4♥7♥ no K♦ que completa o flush de ouros) dá B100 sem blocker.

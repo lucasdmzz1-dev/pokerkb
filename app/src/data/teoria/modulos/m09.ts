@@ -110,9 +110,11 @@ const m09: ModuloTeoria = {
             {
               size: "B70",
               cor: "verde",
-              valor: "O melhor terceiro par e second pair ou melhor.",
+              valor:
+                "Second pair ou melhor, conforme a regra do board. O segundo par do flop só vira valor quando vêm blanks depois. Terceiro par não pertence ao range de valor.",
               valorMaos: [{ nome: "Second pair", cartas: ["Jh", "Th"] }],
-              bluff: "Qx ou pior e mãos que atacam o Ax.",
+              bluff:
+                "Qx ou pior e mãos que atacam o Ax. Pares não viram blefe: preserve o showdown.",
               bluffMaos: [{ nome: "K9 de ouros (aula)", cartas: ["Kd", "9d"] }],
               extra: [
                 {
@@ -179,10 +181,7 @@ const m09: ModuloTeoria = {
               ],
               bluff:
                 "Blefe sem par: bons blockers do flush e broadways com o naipe do board. Dúvida aberta: o offsuit precisa do blocker do flush, mas o trainer deu B100 sem ele.",
-              bluffMaos: [
-                { nome: "Broadway com ♦", cartas: ["Qd", "Js"] },
-                { nome: "Qx", cartas: ["Qc", "Jc"] },
-              ],
+              bluffMaos: [{ nome: "Broadway com ♦", cartas: ["Jd", "Ts"] }],
             },
           ]
         ),
@@ -224,7 +223,7 @@ const m09: ModuloTeoria = {
               size: "B70",
               cor: "verde",
               valor:
-                "Top pair, second pair e dois pares. Com quatro cartas para sequência no board, dois pares vão de B70.",
+                "Top pair, second pair e dois pares. Com quatro cartas para sequência no board, os dois melhores dois pares ou melhor vão de B70, e um par não vira valor quando uma carta da mão já completa a sequência no board. Com flush possível, só dois pares que cobram dois pares piores ou melhor.",
               valorMaos: [
                 { nome: "Top pair", cartas: ["Ah", "9h"] },
                 { nome: "Second pair", cartas: ["Kc", "8c"] },
@@ -239,7 +238,7 @@ const m09: ModuloTeoria = {
               valorMaos: [{ nome: "Sequência", cartas: ["7h", "5h"] }],
               bluff: "Blefe sem par autorizado: blockers da sequência.",
               bluffMaos: [
-                { nome: "Blocker do 7", cartas: ["Ac", "7c"] },
+                { nome: "Blocker do 7", cartas: ["Kc", "7c"] },
                 { nome: "Qx", cartas: ["Qh", "Jh"] },
               ],
             },
@@ -269,7 +268,7 @@ const m09: ModuloTeoria = {
               valorMaos: [{ nome: "Trinca", cartas: ["Th", "9h"] }],
               bluff: "Blefe sem par: broadways e low cards.",
               bluffMaos: [
-                { nome: "Broadway", cartas: ["Qh", "Jh"] },
+                { nome: "Broadway", cartas: ["Jh", "Th"] },
                 { nome: "Low cards", cartas: ["6h", "5h"] },
               ],
             },
@@ -281,10 +280,23 @@ const m09: ModuloTeoria = {
       tipo: "lista",
       titulo: "Ficam em check",
       itens: [
-        "A-high: fica em check, exceto o draw duplo do painel A-HIGH.",
+        "A-high: fica em check. Única exceção: B100 (ou all-in proporcional) quando a carta alta do river cria sequência alta e completa flush ao mesmo tempo, e o próprio ás bloqueia o naipe do flush. Só sequência, só flush ou flush que já existia não autorizam.",
+        "Pares: não viram blefe, preserve o showdown.",
+        "Offsuit com flush completado: precisa do blocker do naipe do flush para blefar.",
         "K-high em board A-high: não blefa.",
         "Q-high em board K-high: não blefa.",
         "Terceiro par ou pior: fica em check.",
+      ],
+    },
+    {
+      tipo: "lista",
+      titulo: "Stack, all-in e flush de quatro cartas",
+      itens: [
+        "Stack: o treino atual é com 40 BB.",
+        "All-in proporcional: quando o valor da aposta passa de 50% do stack, converta para all-in. Exatamente 50% não aciona.",
+        "Quatro cartas do mesmo naipe: na linha descontínua, a aposta de flush é com flush em 9 ou maior. Se o 8 e o 9 do naipe estão juntos no board, o mínimo passa a flush em 7. Se só um deles está no board, continua em 9.",
+        "Linha contínua Bet Bet Bet: o mínimo não se estende, e lá é flush em K ou A.",
+        "POT: B100 nas mudanças de carta alta, novo flush, sequência alta ou nova dobra do river. Conexão baixa isolada não autoriza POT.",
       ],
     },
     {
