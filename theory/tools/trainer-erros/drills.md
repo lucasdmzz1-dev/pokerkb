@@ -21,16 +21,19 @@ E1, E2 e E3 aparecem forte nos dois critérios. O E4 tem muitas mãos erradas, m
 ## Renovação de 08/12/2026
 Base: 647 blunders de early/mid das sessões diárias (5.337 mãos), sem as dos drills e sem o J4o outlier. Ranking por frequência e EV, frequência com mais peso. E1 a E4 permanecem (E2 sem o SB na lista de heróis, que já está no E1). O E5 antigo (Facing 3bet, 48 blunders na definição do drill) virou reserva E7; entra no lugar o Facing RFI de 15 a 30bb, faixa que nenhum drill cobria (E3 vai até 15bb, E2 começa em 30bb). As sessões antigas `drill_E5-*` continuam no CSV como Facing 3bet; as novas usam `drill_E5-09` em diante (primeira rodada do novo E5 em `drill_E5-09`).
 
+## Renovação de 14/12/2026
+Base: 438 blunders das sessões diárias de early/mid de 09 a 14/12/2026 (sem os drills). Ranking da semana (blunders, EV perdido, EV sem a maior mão): E2 67, −7,27, −5,36; E5 39, −6,57, −4,57; E1 51, −6,28, −4,53; E7 44, −5,46, −3,96; E3 26, −3,44, −2,68; E4 80, −2,79, −2,17 (barato: mediana de −0,02 por mão). Os 5 principais agora: **E1, E2, E4, E5 e E7**. E1, E2, E4 e E5 permanecem; o E3 vai para reserva e o E7 volta no lugar dele, porque o E7 passa o E3 em frequência e em EV, e o E3 gira em 11 a 19 blunders há 7 rodadas, sem tendência. Ajustes de definição: HJ entra no hero do E2 (Facing RFI com 30bb+ no HJ: 14 blunders, −2,62bb, nenhum drill cobria) e CO entra no hero do E5 (Facing RFI do CO com 15 a 30bb: 7 blunders, −1,00bb). As sessões antigas `drill_E3-*` continuam no CSV (a última foi a rodada 15) e as antigas de Facing 3bet seguem gravadas como `drill_E5-01` a `drill_E5-08` com `treino` = `drill_E7`. O E7 novo grava como `drill_E7-16` na próxima rodada (número corrido da rodada, sem colidir com os `drill_E5-0X` antigos).
+
 ## Definição dos drills
 
 | ID | Fase | Cenário | Hero | Vilão | Stack do hero | Por quê (blunders, EV) |
 |---|---|---|---|---|---|---|
 | E1 | Early + Mid | Facing RFI (NAI + AI) | SB | LJ, HJ, CO, BTN | 0 a 450 | SB contra open (32, −5,31bb) |
-| E2 | Early + Mid | Facing RFI (NAI) | BB, BTN, CO (SB sai, já está no E1) | todos | 30 a 450 | defesa deep: fold e call demais (63, −5,72bb) |
-| E3 | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 0 a 15 | defesa com stack curto (27, −4,83bb) |
+| E2 | Early + Mid | Facing RFI (NAI) | BB, BTN, CO, HJ (HJ entrou em 14/12/2026; SB sai, já está no E1) | todos | 30 a 450 | defesa deep: fold e call demais (63, −5,72bb); HJ com 30bb+ tinha 14 blunders, −2,62bb sem drill |
+| E3 (reserva desde 14/12/2026) | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 0 a 15 | defesa com stack curto (27, −4,83bb); 26 blunders, −3,44bb nas diárias de 09 a 14/12; 7 rodadas sem tendência de queda |
 | E4 | Early + Mid | RFI | MP, LJ, HJ, CO, BTN | todos | 30 a 450 | abrir e foldar errado (42, −5,52bb) |
-| E5 | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 15 a 30 | defesa 15-30bb, faixa sem drill (71 blunders, −8,3bb nas diárias até 08/12/2026) |
-| E7 (reserva, antigo E5) | Early + Mid | Facing 3bet (NAI + AI) | todos | todos | 15 a 100 | call e fold depois do 3bet (59 blunders, −8,6bb nas diárias); saiu dos 5 principais em 08/12/2026 |
+| E5 | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN, CO (CO entrou em 14/12/2026) | todos | 15 a 30 | defesa 15-30bb, faixa sem drill (71 blunders, −8,3bb nas diárias até 08/12/2026) |
+| E7 (volta aos 5 principais em 14/12/2026, antigo E5) | Early + Mid | Facing 3bet (NAI + AI) | todos | todos | 15 a 100 | call e fold depois do 3bet (59 blunders, −8,6bb nas diárias até 08/12/2026); 44 blunders, −5,46bb nas diárias de 09 a 14/12 (20 do SB, 23 call demais); passou o E3 nos dois critérios |
 | E6 | Early + Mid | RFI | UTG a BTN e SB | todos | 0 a 15 | shove demais ao abrir (19, −1,93bb) |
 | L1 | Late | Facing RFI (NAI + AI), Risk Premium Quiz | SB, BB | todos | 0 a 15 | blinds curtos no late (20, −1,80bb) |
 | L2 | Late | RFI, Risk Premium Quiz | HJ, CO, BTN, SB | todos | 0 a 15 | shove demais no late (15, −0,61bb) |
