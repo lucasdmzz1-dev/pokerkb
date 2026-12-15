@@ -223,13 +223,15 @@ const m09: ModuloTeoria = {
               size: "B70",
               cor: "verde",
               valor:
-                "Top pair, second pair e dois pares. Com quatro cartas para sequência no board, os dois melhores dois pares ou melhor vão de B70, e um par não vira valor quando uma carta da mão já completa a sequência no board. Com flush possível, só dois pares que cobram dois pares piores ou melhor.",
+                "Top pair, second pair e dois pares. Com quatro cartas para sequência no board, um par isolado fica em check (no trainer, até o top pair), e os dois melhores dois pares ou melhor vão de B70. Com flush possível, só dois pares que cobram dois pares piores ou melhor.",
               valorMaos: [
                 { nome: "Top pair", cartas: ["Ah", "9h"] },
                 { nome: "Second pair", cartas: ["Kc", "8c"] },
                 { nome: "Dois pares", cartas: ["9h", "8h"] },
               ],
-              bluff: "Sem blefe neste size: o blefe sem par vai de B100.",
+              bluff:
+                "Blefe sem blocker da sequência (Q high, por exemplo). Visto no trainer com 9♦Q♣ em 2-4-7-6-3 (o exemplo da carta usa outro board).",
+              bluffMaos: [{ nome: "Q high", cartas: ["Qh", "Jh"] }],
             },
             {
               size: "B100",
@@ -237,10 +239,7 @@ const m09: ModuloTeoria = {
               valor: "Sequências ou melhor.",
               valorMaos: [{ nome: "Sequência", cartas: ["7h", "5h"] }],
               bluff: "Blefe sem par autorizado: blockers da sequência.",
-              bluffMaos: [
-                { nome: "Blocker do 7", cartas: ["Kc", "7c"] },
-                { nome: "Qx", cartas: ["Qh", "Jh"] },
-              ],
+              bluffMaos: [{ nome: "Blocker do 7", cartas: ["Kc", "7c"] }],
             },
           ]
         ),
@@ -264,7 +263,8 @@ const m09: ModuloTeoria = {
             {
               size: "B100",
               cor: "vermelho",
-              valor: "Trincas ou melhor.",
+              valor:
+                "Trincas próprias ou melhor: uma carta na mão com o par do board. Trinca só do board não conta (dúvida aberta com o coach).",
               valorMaos: [{ nome: "Trinca", cartas: ["Th", "9h"] }],
               bluff: "Blefe sem par: broadways e low cards.",
               bluffMaos: [

@@ -33,6 +33,7 @@ Adicionado:
 - Regras Consolidadas 11 a 21;
 - Complementos do painel "Regras atuais · correções do professor 03-04/11/2026" (terceiro par, pares não blefam, A-high estrita, all-in proporcional, flush de quatro cartas, stack 40 BB);
 - Decisão 05;
+- `04-Exercicios.md`: tabela com 35 mãos do trainer (prints de 14/12/2026) e regras 22 e 23 (um par checa com quatro cartas para sequência; trinca própria);
 - Pendências: a divergência foi incorporada; ficam só as duas dúvidas para o coach.
 
 <!-- graphify-links:start -->

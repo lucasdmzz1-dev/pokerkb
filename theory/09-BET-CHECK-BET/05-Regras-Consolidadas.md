@@ -55,7 +55,7 @@ O size depende do que o river mudou: blank usa B70; carta alta nova, flush, sequ
 
 
 12.
-Blefe sem par nos dinâmicos vai de B100, inclusive 9 high e low cards. Isso substitui as Regras 8 e 9 onde divergirem.
+Blefe sem par nos dinâmicos vai de B100, inclusive 9 high e low cards. Isso substitui as Regras 8 e 9 onde divergirem. Exceção vista no trainer: em board com quatro cartas para sequência, o blefe sem blocker vai de B70 (Regra 22).
 
 
 13.
@@ -92,6 +92,14 @@ Flush de quatro cartas do mesmo naipe na linha descontínua: flush em 9 ou maior
 
 21.
 Offsuit com flush completado precisa do blocker do naipe para blefar.
+
+
+22.
+Quatro cartas para sequência: um par isolado fica em check (também com flush possível); blefe sem blocker da sequência vai de B70; B100 só para sequências e blefes autorizados.
+
+
+23.
+Trinca própria usa uma carta da mão com o par do board. Trinca só do board não conta como trinca própria.
 
 <!-- graphify-links:start -->
 
