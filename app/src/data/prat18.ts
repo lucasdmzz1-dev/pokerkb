@@ -3937,4 +3937,52 @@ export const situacoes18: SituacaoRiver[] = [
   // Exercícios 9 e 10: o size muda com a ordem da high card e com a sequência.
   ...variacoes18,
   ...coach18,
+  // Mãos do trainer (BB XC-XX-B, teste às cegas do guia), dias 14 a 16/12/2026, confirmadas pelo painel e registradas na pendência.
+  coach(
+    "z28-second-pair-flush-high-nova",
+    "Flush",
+    ["2d", "7s", "3s", "4s", "8c"],
+    ["Qc", "7h"],
+    "B25",
+    "Second pair com flush possível e high card nova no river",
+    "second pair com três cartas do mesmo naipe na mesa: o degrau da high card nova não vale, fica no size baixo, B25."
+  ),
+  coach(
+    "z29-seq-broadway-dobrado",
+    "Dobra",
+    ["Qc", "Qd", "Jd", "As", "8s"],
+    ["Tc", "Kd"],
+    "B100",
+    "Sequência própria em dobrado, reserva de mão forte",
+    "sequência própria em board dobrado: reserva de mão forte, 50% bet e 50% check. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "z30-second-pair-dobrado-high-nova",
+    "Dobra",
+    ["4h", "3c", "5d", "3d", "Ks"],
+    ["5h", "6s"],
+    "B40",
+    "Second pair em dobrado com high card nova no river",
+    "correção final do professor: second pairs sempre usam o menor size da situação (B40), qualquer kicker."
+  ),
+  coach(
+    "z31-roda-para-cima",
+    "Sequência",
+    ["5s", "9c", "Ah", "2d", "4s"],
+    ["3s", "5c"],
+    "B100",
+    "Sequência para cima (roda com uma só carta que fecha)",
+    "sequência para cima ou mão superior: 50% B100 e 50% B40. Com RNG de 1 a 50, B100. De 51 a 100, B40.",
+    { ate: 50, acao: "B100", senao: "B40" }
+  ),
+  coach(
+    "z32-seq-dobrado-high-nova",
+    "Dobra",
+    ["3h", "2h", "4s", "3d", "Kc"],
+    ["As", "5c"],
+    "B70",
+    "Sequência própria em dobrado com high card nova no river",
+    "sequência própria: size alto único, B70, sem split. Só um exemplo, e é a roda: confirmar com o coach se vale para toda sequência."
+  ),
 ]
