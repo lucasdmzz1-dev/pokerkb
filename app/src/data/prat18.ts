@@ -3742,6 +3742,73 @@ const coach18: SituacaoRiver[] = [
     "Par baixo em dobrado com quatro do naipe",
     "par baixo (underpair) em board dobrado com quatro cartas do mesmo naipe. Dois pares e demais mãos fora do range de aposta ficam em check: 100% check."
   ),
+  // Mãos do trainer (BB XC-XX-B, blind test do módulo 18), confirmadas pelo painel do exercício em dezembro de 2026.
+  coach(
+    "z20-seq-quatro-naipe",
+    "Flush",
+    ["3s", "4s", "2c", "As", "Js"],
+    ["5h", "7c"],
+    "B100",
+    "Sequência própria com quatro do naipe na mesa",
+    "sequência própria (roda A-2-3-4-5) pertence ao valor de size alto, mesmo com quatro cartas do naipe na mesa e sem carta do naipe na mão: 100% B100, sem split. Só esse exemplo confirmado pelo painel."
+  ),
+  coach(
+    "z21-terceiro-par-turn",
+    "Sequência",
+    ["9h", "Ts", "Ks", "Jd", "3s"],
+    ["6s", "Td"],
+    "B40",
+    "Terceiro par com quatro cartas para a sequência já no turn",
+    "quatro cartas para a sequência já estavam no turn: no river B40 é o único size de aposta. A frequência segue o grupo desta mão: 75% B40 e 25% check. Com RNG de 1 a 75, B40. De 76 a 100, check.",
+    { ate: 75, acao: "B40", senao: "CHECK" }
+  ),
+  coach(
+    "z22-jhigh-duas-dobras",
+    "Dobra",
+    ["7h", "Th", "As", "7d", "Ah"],
+    ["9d", "Jd"],
+    "B100",
+    "J-high em duas dobras sem carta do naipe",
+    "duas dobras no board: B100 é o único size de aposta. River de flush: sem blocker para apostar alto, outros blefes elegíveis usam o size único B100. Não exigir blocker para o blefe baixo. Não há frequência universal definida para este grupo."
+  ),
+  coach(
+    "z23-par-anulado-k",
+    "Dobra",
+    ["4h", "3c", "Ah", "Ad", "4d"],
+    ["3s", "Kh"],
+    "CHECK",
+    "Par anulado, K-high em duas dobras",
+    "duas dobras no board: o par original foi anulado pelos dois pares maiores da mesa; não é terceiro par de valor. A carta própria restante só participa como kicker. A exceção de showdown de A-high e equivalentes é preservada: 100% check nesta textura."
+  ),
+  coach(
+    "z24-seq-nuts-dobra-flush",
+    "Dobra",
+    ["Td", "Jh", "Qh", "Ah", "Ac"],
+    ["Kc", "5s"],
+    "B100",
+    "Sequência própria em dobrado com quatro seguidas e flush possível",
+    "sequência própria: trincas ou melhor / overpair pertencem ao valor de size alto. Reserva de mão forte: 50% bet e 50% check para buscar check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "z25-trinca-kicker-a",
+    "Dobra",
+    ["9c", "Kh", "7c", "2h", "9s"],
+    ["9h", "Ad"],
+    "B100",
+    "Trinca na dobra com reserva de check-raise (kicker A)",
+    "dobra simples no board: trinca ou melhor usa B100, com a reserva de XR das mãos selecionadas. Reserva de mão forte: 50% bet e 50% check para buscar check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "z26-dois-pares-proprios",
+    "Dobra",
+    ["4c", "2s", "5h", "3s", "5c"],
+    ["3h", "4s"],
+    "B40",
+    "Dois pares próprios com quatro cartas para a sequência já no turn",
+    "quatro cartas para a sequência já estavam no turn. No river desta interação, B40 é o único size de aposta. A frequência segue o grupo desta mão, sem aplicar a regra de sequência formada apenas no river. Não há frequência universal definida para este grupo."
+  ),
 ]
 
 export const situacoes18: SituacaoRiver[] = [
