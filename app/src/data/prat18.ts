@@ -3985,4 +3985,14 @@ export const situacoes18: SituacaoRiver[] = [
     "Sequência própria em dobrado com high card nova no river",
     "sequência própria: size alto único, B70, sem split. Só um exemplo, e é a roda: confirmar com o coach se vale para toda sequência."
   ),
+  coach(
+    "z33-seq-nuts-antes-river",
+    "Sequência",
+    ["7c", "5s", "6d", "Qs", "3h"],
+    ["9c", "8h"],
+    "B100",
+    "Sequência própria que já era nuts antes do river",
+    "quatro cartas para a sequência abertas no river, sem flush possível. Nuts em valor alto, com a reserva de Check para XR. Já era nuts no turn: 75% bet e 25% check para buscar check-raise se o vilão apostar. Com RNG de 1 a 75, B100. De 76 a 100, check.",
+    { ate: 75, acao: "B100", senao: "CHECK" }
+  ),
 ]
