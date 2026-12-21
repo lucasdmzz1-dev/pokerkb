@@ -4005,4 +4005,89 @@ export const situacoes18: SituacaoRiver[] = [
     "dobra simples no board: trinca ou melhor usa B100, com a reserva de XR das mãos selecionadas. Reserva de mão forte: 50% bet e 50% check para buscar check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
     { ate: 50, acao: "B100", senao: "CHECK" }
   ),
+  // Mãos do blind test de 19 a 21/12/2026 registradas pelo guia, sem print do painel do trainer (confirmar quando o painel aparecer).
+  coach(
+    "z35-k-high-dobrado-tres-naipe",
+    "Dobra",
+    ["3d", "8s", "4d", "5s", "3s"],
+    ["Qd", "Kc"],
+    "B25",
+    "K high sem carta do naipe em dobrado com três do naipe",
+    "pelo guia, sem painel: bluff sem blocker em dobrado com três do naipe usa o size baixo, B25. O A high é a exceção e dá check."
+  ),
+  coach(
+    "z36-t-high-dobra",
+    "Dobra",
+    ["7d", "4c", "6c", "Ad", "As"],
+    ["Ts", "5h"],
+    "B100",
+    "Sem par com T high em dobrado",
+    "pelo guia, sem painel: sem par com T high ou maior em dobrado sem flush e sem quatro seguidas é bluff grande, B100 fixo."
+  ),
+  coach(
+    "z37-par-baixo-seq-river",
+    "Sequência",
+    ["Qs", "5c", "8h", "6h", "7s"],
+    ["5s", "Js"],
+    "B100",
+    "Par baixo com quatro cartas para a sequência",
+    "pelo guia, sem painel: par baixo com quatro seguidas formadas só no river funciona como bluff, 50% B100 e 50% check. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "z38-seq-nuts-flop",
+    "Blank",
+    ["8d", "Js", "9s", "5h", "4c"],
+    ["Tc", "Qc"],
+    "B100",
+    "Sequência que já era nuts antes do river",
+    "pelo guia, sem painel: sequência que já era a melhor antes do river, 75% bet e 25% check para buscar check-raise. Com RNG de 1 a 75, B100. De 76 a 100, check.",
+    { ate: 75, acao: "B100", senao: "CHECK" }
+  ),
+  coach(
+    "z39-top-pair-dobrado-tres-naipe",
+    "Dobra",
+    ["3s", "2s", "7s", "Ad", "3h"],
+    ["Ah", "5d"],
+    "B25",
+    "Top pair na dobra com flush possível",
+    "pelo guia, sem painel: dobra simples no board, top pair é mão média e usa o size baixo, B25 fixo."
+  ),
+  coach(
+    "z40-top-pair-dobra",
+    "Dobra",
+    ["9s", "4h", "7h", "7s", "3c"],
+    ["9c", "Ks"],
+    "B25",
+    "Top pair na dobra",
+    "pelo guia, sem painel: dobra simples no board, top pair é mão média e usa o size baixo, B25 fixo. O par da mesa não conta como dois pares seus."
+  ),
+  coach(
+    "z41-seq-dobrado-seq-river",
+    "Dobra",
+    ["4h", "5s", "7c", "4d", "6c"],
+    ["3s", "4c"],
+    "B40",
+    "Sequência com quatro seguidas fechadas no river em board dobrado",
+    "pelo guia, sem painel: sequência não nuts em dobrado com quatro seguidas, 75% B40 e 25% check. Com RNG de 1 a 75, B40. De 76 a 100, check.",
+    { ate: 75, acao: "B40", senao: "CHECK" }
+  ),
+  coach(
+    "z42-quinto-par-turn",
+    "Sequência",
+    ["Th", "7c", "6s", "9s", "Jc"],
+    ["6d", "5c"],
+    "CHECK",
+    "Quinto par com quatro cartas para a sequência já no turn",
+    "pelo guia, sem painel: quarto e quinto par com quatro seguidas já no turn ficam em check, sem split."
+  ),
+  coach(
+    "z43-full-house-dobra",
+    "Dobra",
+    ["Td", "3h", "4h", "8s", "3c"],
+    ["Th", "3d"],
+    "B100",
+    "Full house em dobrado",
+    "pelo guia, sem painel: full house em board dobrado é B100 fixo, sem split. A exceção é o full house que virou nuts no river, 50/50."
+  ),
 ]
