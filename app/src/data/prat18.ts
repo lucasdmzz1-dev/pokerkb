@@ -3995,4 +3995,14 @@ export const situacoes18: SituacaoRiver[] = [
     "quatro cartas para a sequência abertas no river, sem flush possível. Nuts em valor alto, com a reserva de Check para XR. Já era nuts no turn: 75% bet e 25% check para buscar check-raise se o vilão apostar. Com RNG de 1 a 75, B100. De 76 a 100, check.",
     { ate: 75, acao: "B100", senao: "CHECK" }
   ),
+  coach(
+    "z34-seq-dobrado-tres-naipe",
+    "Dobra",
+    ["Qs", "4h", "5c", "3s", "5s"],
+    ["7s", "6c"],
+    "B100",
+    "Sequência própria em dobrado com três do naipe",
+    "dobra simples no board: trinca ou melhor usa B100, com a reserva de XR das mãos selecionadas. Reserva de mão forte: 50% bet e 50% check para buscar check-raise se o vilão apostar. Com RNG de 1 a 50, B100. De 51 a 100, check.",
+    { ate: 50, acao: "B100", senao: "CHECK" }
+  ),
 ]
