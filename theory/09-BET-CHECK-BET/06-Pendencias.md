@@ -37,6 +37,8 @@ tags:
 
 - Trainer, board 6♦8♥8♠6♣A♣ com 4♥J♥: gabarito B70, mas a regra de 20/12 (sem flush possível, broadway B100) daria B100. A prática segue o trainer; confirmar com o professor o critério em board com dois pares.
 
+- Trainer, 28/12/2026: board T♦4♣7♦9♣5♣ com 8♥K♥ (sem blocker do flush) tem gabarito B100, pela "exceção específica confirmada" que o painel não detalha. As mãos 24, 26 e 29 de `04-Exercicios.md` voltaram para B100 na prática. Perguntar ao professor o critério da exceção.
+
 <!-- graphify-links:start -->
 
 ---
