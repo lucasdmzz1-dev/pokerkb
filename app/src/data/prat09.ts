@@ -602,9 +602,10 @@ const lista: Base[] = [
     tipo: T_FLUSH,
     board: ["Jd", "As", "3d", "3h", "8d"],
     hero: ["5s", "9s"],
-    certa: "B70",
+    certa: "B100",
     classe: "Sem par",
-    porque: "com flush possível e sem blocker do naipe, o blefe usa B70.",
+    porque:
+      "exceção específica do trainer: blefa B100 mesmo sem blocker do flush.",
   },
   {
     id: "m25",
@@ -620,9 +621,10 @@ const lista: Base[] = [
     tipo: T_HIGH,
     board: ["3h", "8h", "5h", "Jd", "Qs"],
     hero: ["6d", "9d"],
-    certa: "B70",
+    certa: "B100",
     classe: "Sem par",
-    porque: "com flush possível e sem blocker do naipe, o blefe usa B70.",
+    porque:
+      "exceção específica do trainer: blefa B100 mesmo sem blocker do flush.",
   },
   {
     id: "m27",
@@ -648,9 +650,10 @@ const lista: Base[] = [
     tipo: T_DOBRA,
     board: ["8s", "6h", "8d", "3s", "6s"],
     hero: ["4h", "Qh"],
-    certa: "B70",
+    certa: "B100",
     classe: "Q-high",
-    porque: "com flush possível e sem blocker do naipe, o blefe usa B70.",
+    porque:
+      "exceção específica do trainer: blefa B100 mesmo sem blocker do flush.",
   },
   {
     id: "m30",
@@ -771,6 +774,16 @@ const lista: Base[] = [
     classe: "Sem par",
     porque:
       "no board com dois pares, o J-high blefa B70 (gabarito do trainer).",
+  },
+  {
+    id: "r03",
+    tipo: T_FLUSH,
+    board: ["Td", "4c", "7d", "9c", "5c"],
+    hero: ["8h", "Kh"],
+    certa: "B100",
+    classe: "Sem par",
+    porque:
+      "exceção específica do trainer: blefa B100 mesmo sem blocker do flush.",
   },
 ]
 
