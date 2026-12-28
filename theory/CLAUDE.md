@@ -36,6 +36,9 @@ Módulos existentes (confira a pasta `theory/` para o estado atual):
 - 14 Probe Turn (BB fora de posição no turn depois de check-check no flop, BTN vs BB 40bb)
 - 15 Bet vs Missed C-Bet (flop em posição quando o agressor dá check: frequências 100/75/50/25, sizes B25 e B50 e cinco tipos de flop)
 - 16 PKO (BTN contra 1 open em PKO 50%: bounty, Help Value, stacks, cobertura, fase e ordem de entrada das mãos)
+- 17 BB Raised Pot vs SB Limp
+- 18 XC e Play River (BB no river depois de check-call no flop e check-check no turn)
+- 19 Delayed C-Bet Turn OOP (hero abre OOP, BTN paga, flop check-check, hero age no turn: B40, B70 ou B100)
 
 Ainda não existem módulos próprios de pré-flop para o torneio em geral (RFI/open jam, 3bet, squeeze). O módulo 12 cobre esses spots só na reta final. Quando os módulos gerais forem criados, a fonte primária será solver (Preflop Academy, GTOWizard), não aula.
 

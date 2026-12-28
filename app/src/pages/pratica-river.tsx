@@ -40,7 +40,10 @@ type Fase = "setup" | "jogo" | "fim"
 // A ação certa da mão. Nos spots de split o RNG decide entre as duas ações.
 function certaDe(q: SituacaoRiver, roll: number): AcaoRiver {
   if (!q.rng) return q.certa
-  return roll <= q.rng.ate ? q.rng.acao : q.rng.senao
+  if (roll <= q.rng.ate) return q.rng.acao
+  if (q.rng.ate2 !== undefined && q.rng.acao2 && roll <= q.rng.ate2)
+    return q.rng.acao2
+  return q.rng.senao
 }
 
 interface Config {
@@ -413,9 +416,11 @@ function PraticaRiver({
         total={fila.length}
         sequencia={sequencia}
         fichasHero={
-          resp && META[resp].frac
-            ? r2(atual.pote * META[resp].frac!)
-            : undefined
+          resp === "ALLIN"
+            ? atual.stack
+            : resp && META[resp].frac
+              ? r2(atual.pote * META[resp].frac!)
+              : undefined
         }
         gen={{
           heroPos: atual.heroPos,
@@ -431,9 +436,11 @@ function PraticaRiver({
         className={
           colunas === 2
             ? "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 md:gap-3"
-            : colunas === 5
-              ? "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-5 md:gap-3"
-              : "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-3 md:gap-3"
+            : colunas === 4
+              ? "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-4 md:gap-3"
+              : colunas === 5
+                ? "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-5 md:gap-3"
+                : "mx-auto mt-4 grid max-w-[880px] grid-cols-2 gap-2 sm:grid-cols-3 md:gap-3"
         }
       >
         {atual.acoes.map((a) => {
@@ -442,7 +449,13 @@ function PraticaRiver({
             <BotaoResposta
               key={a}
               rotulo={m.rotulo}
-              sub={m.frac ? `${fmt(r2(atual.pote * m.frac))} bb` : ""}
+              sub={
+                a === "ALLIN"
+                  ? `${fmt(atual.stack)} bb`
+                  : m.frac
+                    ? `${fmt(r2(atual.pote * m.frac))} bb`
+                    : ""
+              }
               tecla={m.tecla}
               cor={m.cor}
               estado={estadoDe(a, resp, certaNaTela)}
@@ -477,7 +490,17 @@ function PraticaRiver({
                 <strong className="text-foreground">
                   {META[atual.rng.acao].nome}
                 </strong>
-                , de {atual.rng.ate + 1} a 100 vale{" "}
+                {atual.rng.ate2 !== undefined && atual.rng.acao2 ? (
+                  <>
+                    , de {atual.rng.ate + 1} a {atual.rng.ate2} vale{" "}
+                    <strong className="text-foreground">
+                      {META[atual.rng.acao2].nome}
+                    </strong>
+                    , de {atual.rng.ate2 + 1} a 100 vale{" "}
+                  </>
+                ) : (
+                  <>, de {atual.rng.ate + 1} a 100 vale </>
+                )}
                 <strong className="text-foreground">
                   {META[atual.rng.senao].nome}
                 </strong>

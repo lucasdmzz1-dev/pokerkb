@@ -1,7 +1,14 @@
 export type AcaoBarrel = "Check" | "B40" | "B70" | "Geo"
 export type PosBarrel = "HJ" | "CO" | "BTN"
 export type TurnBarrel =
-  "blank" | "conecta" | "overcard" | "flushAlto" | "flushBaixo" | "dobra"
+  | "blank"
+  | "conecta"
+  | "conectaBroadway"
+  | "monotone"
+  | "overcard"
+  | "flushAlto"
+  | "flushBaixo"
+  | "dobra"
 
 // Pote single raised de 40bb: o herói abriu 2 e o BB pagou (4,5 bb). Depois o herói
 // deu c-bet no flop e o BB pagou. O flop de cada tipo vem do módulo 02.
@@ -30,6 +37,20 @@ export const TURN_BARREL: Record<TurnBarrel, TurnInfo> = {
     flop: 0.25,
     estrategia:
       "Turn que conecta o board: estratégia mais linear, em B70. Aposta quem conecta e quem tem blockers, e dá check para quem bloqueia o que o vilão folda.",
+  },
+  conectaBroadway: {
+    nome: "Turn que conecta: Broadway",
+    board: ["Ad", "Tc", "2s", "Jh"],
+    flop: 0.25,
+    estrategia:
+      "O valete conecta a Broadway: estratégia mais linear, em B70. Aposta o second pair com top kicker, os top pairs da linha do 8 e o bluff polar que ataca os T-x.",
+  },
+  monotone: {
+    nome: "Turn em board monotone",
+    board: ["Kh", "8h", "3h", "5d"],
+    flop: 0.25,
+    estrategia:
+      "O range de bluff do turn não pode ser só de copas: inclui combos off-suit com backdoors para ter com o que blefar quando a quarta copa completar.",
   },
   overcard: {
     nome: "Overcard no turn",
@@ -221,6 +242,60 @@ export const situacoesBarrel: SituacaoBarrel[] = [
     classe: "Top pair com kicker fraco",
     porque:
       "o ás com kicker fraco tem showdown e fica no range de check para pagar o vilão quando ele blefar.",
+  },
+
+  // Turn que conecta: Broadway (Ad Tc 2s, turn Jh)
+  {
+    id: "cb-kj",
+    tipo: "conectaBroadway",
+    pos: "HJ",
+    hero: ["Kh", "Jc"],
+    certa: "B70",
+    classe: "Second pair com top kicker",
+    porque:
+      "o range de bet precisa de uma mão de força absoluta no second pair: o K-J aposta sempre e pune os J-x, T-x e Q-x que pagam.",
+  },
+  {
+    id: "cb-qj",
+    tipo: "conectaBroadway",
+    pos: "HJ",
+    hero: ["Qs", "Jd"],
+    certa: "Check",
+    classe: "Second pair sem o top kicker",
+    porque:
+      "o Q-J já ganha vezes o suficiente e aposta só o K-J como second pair. O check não perde nada.",
+  },
+  {
+    id: "cb-a8",
+    tipo: "conectaBroadway",
+    pos: "HJ",
+    hero: ["As", "8d"],
+    certa: "B70",
+    classe: "Pior top pair que aposta",
+    porque:
+      "na linha do 8, o A-8 ou melhor aposta. É o pior top pair do range de bet, e se tomar check-raise o fold é tranquilo.",
+  },
+  {
+    id: "cb-55",
+    tipo: "conectaBroadway",
+    pos: "HJ",
+    hero: ["5s", "5h"],
+    certa: "B70",
+    classe: "Par baixo: bluff polar",
+    porque:
+      "o 55 aposta o turn porque faz foldar todos os T-x. Esse bluff só continua no river quando um draw completa.",
+  },
+
+  // Turn em board monotone (Kh 8h 3h, turn 5d)
+  {
+    id: "mo-t9",
+    tipo: "monotone",
+    pos: "HJ",
+    hero: ["Td", "9d"],
+    certa: "B70",
+    classe: "Bluff off-suit com backdoors",
+    porque:
+      "o T-9 de ouros faz foldar Q-8, K-5 e 3-x e guarda bluff para o flush completar no river.",
   },
 
   // Turn que conecta (Qh 9s 2h, turn 8d)

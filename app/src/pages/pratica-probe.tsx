@@ -131,6 +131,7 @@ export type Tema =
   | "tbarrel"
   | "xc"
   | "bcb"
+  | "delayed"
 
 // Temas agrupados pela street em que o herói decide. O pré-flop ainda não tem tema.
 const STREETS: { id: string; nome: string; temas: [Tema, string][] }[] = [
@@ -153,6 +154,7 @@ const STREETS: { id: string; nome: string; temas: [Tema, string][] }[] = [
     temas: [
       ["probe", "Probe Turn"],
       ["barrel", "Second Barrel IP"],
+      ["delayed", "Delayed C-Bet Turn OOP"],
     ],
   },
   {

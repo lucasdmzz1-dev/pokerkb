@@ -50,6 +50,7 @@ Os módulos 12 e 13 continuam sendo lidos juntos (ver `theory/CLAUDE.md`).
 | 14 Probe Turn | BB no turn após check-check |
 | 15 Bet vs Missed C-Bet | Flop IP quando o agressor dá check |
 | 18 XC e Play River | BB no river após check-call no flop e check-check no turn |
+| 19 Delayed C-Bet Turn OOP | Hero OOP no turn após check-check no flop (B40, B70, B100) |
 
 ---
 
