@@ -753,6 +753,25 @@ const lista: Base[] = [
     classe: "Sem par",
     porque: "com o blocker do flush possível (Q♠), o blefe usa B100.",
   },
+  {
+    id: "r01",
+    tipo: T_BLANK,
+    board: ["Ac", "9h", "7c", "2c", "Qd"],
+    hero: ["5s", "8s"],
+    certa: "B70",
+    classe: "Sem par",
+    porque: "com flush possível e sem blocker do naipe, o blefe usa B70.",
+  },
+  {
+    id: "r02",
+    tipo: T_HIGH,
+    board: ["6d", "8h", "8s", "6c", "Ac"],
+    hero: ["4h", "Jh"],
+    certa: "B70",
+    classe: "Sem par",
+    porque:
+      "no board com dois pares, o J-high blefa B70 (gabarito do trainer).",
+  },
 ]
 
 // Mãos montadas a partir das mesmas regras (n01 em diante). O que decide o size é o que o

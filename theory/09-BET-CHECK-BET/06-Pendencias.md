@@ -35,6 +35,8 @@ tags:
   - Quatro cartas para sequência sem flush: dois melhores dois pares ou melhor em B70, sequências e blefes autorizados em B100. A mão 10 do trainer (9♦Q♣) segue em B70: o river 3♣ é conexão baixa isolada, que não autoriza pot.
   - Mão 19 de `04-Exercicios.md`: o 2 do board é de paus (print original), não de espadas; com 2♠ o J♠A♠ seria flush e o check não faria sentido.
 
+- Trainer, board 6♦8♥8♠6♣A♣ com 4♥J♥: gabarito B70, mas a regra de 20/12 (sem flush possível, broadway B100) daria B100. A prática segue o trainer; confirmar com o professor o critério em board com dois pares.
+
 <!-- graphify-links:start -->
 
 ---
