@@ -32,7 +32,7 @@ tags:
 - Correção do professor de 20/12/2026 (prints do painel "BET Check bet") ainda não incorporada ao Guideline e às Regras; a prática do site já segue. Decisão de ampliar é do MAIN CHAT TEORIA:
   - Todo second pair aposta B70, sem corte por kicker e sem exigir blank (mantidas as restrições de quatro cartas para sequência ou flush).
   - Blefe já autorizado nos dinâmicos: com flush possível, B100 com blocker do naipe e B70 sem; sem flush possível, broadways B100 e cartas baixas B70. Substitui a Regra 12 (low cards no B100) e a Regra 25 (B100 sem blocker com três do naipe).
-  - Quatro cartas para sequência sem flush: dois melhores dois pares ou melhor em B70, sequências e blefes autorizados em B100. A mão 10 do trainer (9♦Q♣, B70) passou a B100 na prática; confirmar.
+  - Quatro cartas para sequência sem flush: dois melhores dois pares ou melhor em B70, sequências e blefes autorizados em B100. A mão 10 do trainer (9♦Q♣) segue em B70: o river 3♣ é conexão baixa isolada, que não autoriza pot.
   - Mão 19 de `04-Exercicios.md`: o 2 do board é de paus (print original), não de espadas; com 2♠ o J♠A♠ seria flush e o check não faria sentido.
 
 <!-- graphify-links:start -->

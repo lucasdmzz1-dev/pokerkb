@@ -472,9 +472,10 @@ const lista: Base[] = [
     tipo: T_SEQ,
     board: ["2d", "4c", "7d", "6h", "3c"],
     hero: ["9d", "Qc"],
-    certa: "B100",
+    certa: "B70",
     classe: "Q-high",
-    porque: "sem flush possível, o blefe com broadway (Q-high) usa B100.",
+    porque:
+      "o river só faz sequência baixa, e conexão baixa isolada não leva o blefe a B100.",
   },
   {
     id: "m11",
