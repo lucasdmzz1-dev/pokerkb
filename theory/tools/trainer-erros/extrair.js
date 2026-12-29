@@ -44,9 +44,11 @@ for (const e of ic) {
     .filter(m => +m[3] > 0).map(m => m[2] + ' ' + m[3]).join(' / ');
   const ev = (t.match(/BLUNDER \| (.*?) \| \$EV \| ([-\d.]+) \| ACAO CORRETA \| (.*?) \| \$EV \| ([-\d.]+)/) || []);
   const fields = [res.length, cards, act.replace(/^\S+ \S+ /, '').replace(/ BB( |$)/g, '$1'), h, v, stk[h] || '', seats[h] || '', stk[v] || '', seats[v] || '',
-    g(/Pot: ([\d.]+) BB/), mix, ev[2], ev[4], g(/% LEFT \| ([\d.]+)%/), g(/LEFT \| ([\d,]+) \//), g(/PLACES PAID \| ([\d,]+)/),
+    g(/Pot: ([\d.]+) BB/), mix, ev[2], ev[4], g(/% LEFT \| ([\d.]+)%/), g(/LEFT \| ([\d,]+) \//) || g(/SEMI FT · (\d+) LEFT/), g(/PLACES PAID \| ([\d,]+)/),
     g(/MÉDIA \| ([\d.]+)/), g(/\| ID \| (\d+)/), g(/4BET \| (.*?) \| [AKQJT2-9] \|/).slice(0, 20)];
   if (RP) fields.push(rpv, rpr);
+  // Fase da mesa (último campo): FT = "FINAL TABLE", SEMI FT = "SEMI FT · N LEFT"; vazio = demais mãos.
+  fields.push(/\| FINAL TABLE \|/.test(t) ? 'FT' : /SEMI FT · \d+ LEFT/.test(t) ? 'SEMI FT' : '');
   res.push(fields.join('¦'));
 }
 window.__x = res;

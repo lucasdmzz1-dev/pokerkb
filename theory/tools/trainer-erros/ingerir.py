@@ -9,7 +9,8 @@ Exemplos:
 
 raw.txt vem de extrair.js: uma linha por blunder, campos separados por "¦":
   idx¦cartas¦acao¦hero¦vilao¦hero_bb¦hero_ko¦vilao_bb¦vilao_ko¦pote¦freq_solver¦ev_minha¦ev_certa¦
-  pct_field¦restantes¦pagos¦media¦arvore_id¦torneio[¦rp_hero_vs_vilao¦rp_vilao_vs_hero]
+  pct_field¦restantes¦pagos¦media¦arvore_id¦torneio[¦rp_hero_vs_vilao¦rp_vilao_vs_hero]¦fase
+fase: FT, SEMI FT ou vazio (linhas antigas sem o campo também entram).
 Rodar de novo com a mesma SESSAO substitui as linhas dela (não duplica).
 """
 import csv, re, sys, subprocess, collections
@@ -50,7 +51,7 @@ def causa(r):
 
 old = list(csv.DictReader(open('erros.csv', encoding='utf-8')))
 fn = list(old[0].keys())
-for c in ('erro_tipo', 'faixa_stack', 'familia_mao', 'spot'):
+for c in ('erro_tipo', 'faixa_stack', 'familia_mao', 'spot', 'fase'):
     if c not in fn:
         fn.append(c)
 old = [r for r in old if r['sessao'] != SESSAO]
@@ -59,7 +60,8 @@ for l in open(raw_path, encoding='utf-8').read().splitlines():
     if not l.strip():
         continue
     f = l.split('¦')
-    assert len(f) in (19, 21), (len(f), l)
+    assert len(f) in (19, 20, 21, 22), (len(f), l)
+    fase = f.pop() if len(f) in (20, 22) else ''
     i, c, act, h, v, hs, hk, vs, vk, pot, mix, evm, evr, left, rest, paid, avg, tid, name = f[:19]
     rpv, rpr = (f[19], f[20]) if len(f) == 21 else ('', '')
     mine = re.search(r'(FOLD|CALL|RAISE [\d.]+|ALL IN [\d.]+)', act).group(1)
@@ -73,7 +75,7 @@ for l in open(raw_path, encoding='utf-8').read().splitlines():
                 'veredito': 'BLUNDER', 'ev_perdido_bb': f"{float(evr) - float(evm):.2f}", 'categoria': cen,
                 'torneio': name.strip(), 'restantes': rest.replace(',', ''), 'pagos': paid.replace(',', ''),
                 'pct_field': left, 'media_bb': avg, 'arvore_id': tid, 'rp_hero_vs_vilao': rpv,
-                'rp_vilao_vs_hero': rpr})
+                'rp_vilao_vs_hero': rpr, 'fase': fase})
     row['causa'] = causa(row)
     new.append(row)
 rows = old + new

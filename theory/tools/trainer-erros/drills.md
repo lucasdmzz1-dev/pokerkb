@@ -48,6 +48,20 @@ E2 é a prioridade (67 de 83 são fold demais; BB 36, BTN 25). Único ajuste: **
 
 **E3 mais específico (28/12/2026, pedido do dono):** o slot E3 passa a ser **Facing 3bet só SB (hero) contra o BB (vilão)**, NAI + AI, stack 15 a 100, grava como `treino` = `drill_E8`, sessões `drill_E8-23` em diante. Base: 57 dos 118 blunders de Facing 3bet de todas as diárias de early/mid (48%), -3,48bb; 38 são call demais, 17 fold demais. Não comparar direto com o `drill_E7` (Facing 3bet de todas as posições), que sai da rotina.
 
+## Drills de late por fase (29/12/2026)
+1 drill de late por dia, 100 mãos, em rodízio: L1F, L1I, L2F, L2I, L3F, L3I. Depois de 2 ou 3 voltas, a célula limpa sai e entra outra (Facing 3bet, SEMI FT ou bolha). No painel, "Late" é só ITM.
+
+| ID | Cenário | Hero | Vilão | Stack do hero | Fase (filtro Field Left) |
+|---|---|---|---|---|---|
+| L1F / L1I | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 0 a 15 | F: máx 9 / I: mín 19 |
+| L2F / L2I | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 15 a 30 | F: máx 9 / I: mín 19 |
+| L3F / L3I | RFI | HJ, CO, BTN, SB | (nenhum) | 0 a 15 | F: máx 9 / I: mín 19 |
+
+Painel: Vanilla + Bounty (PF 50%), só Late, só o cenário do drill (Squeeze desligado), sem filtro de % Field Left nem de tamanho do field, Risk Premium Aleatório, Mãos = 100, Instant, 1 mesa, Normal, RNG OFF, Timebank Off. Grava com `treino` = `drill_L1F` (etc.), sessões `drill_L1F-01` em diante.
+A conferir na 1a rodada: se Field Left máx 9 traz mesmo mãos de FINAL TABLE e se o hero SB aparece no L3 só com RFI ligado.
+
+Base (745 blunders de late, -77,7bb): Facing RFI até 15bb 145 (-27,2), 15-30bb 147 (-15,3), RFI até 15bb 114 (-7,2), todas as posições. L1 e L2 antigos (reserva, nunca jogados) são substituídos por estes.
+
 ## Definição dos drills
 
 | ID | Fase | Cenário | Hero | Vilão | Stack do hero | Por quê (blunders, EV) |
@@ -60,8 +74,6 @@ E2 é a prioridade (67 de 83 são fold demais; BB 36, BTN 25). Único ajuste: **
 | E7 (fora da rotina desde 28/12/2026, substituído pelo E8; voltou aos 5 principais em 14/12/2026, antigo E5) | Early + Mid | Facing 3bet (NAI + AI) | todos | todos | 15 a 100 | call e fold depois do 3bet (59 blunders, −8,6bb nas diárias até 08/12/2026); 44 blunders, −5,46bb nas diárias de 09 a 14/12 (20 do SB, 23 call demais); passou o E3 nos dois critérios |
 | E8 (slot E3 desde 28/12/2026) | Early + Mid | Facing 3bet (NAI + AI) | SB | BB | 15 a 100 | SB contra 3bet do BB (57 blunders, −3,48bb; 38 call demais) |
 | E6 | Early + Mid | RFI | UTG a BTN e SB | todos | 0 a 15 | shove demais ao abrir (19, −1,93bb) |
-| L1 | Late | Facing RFI (NAI + AI), Risk Premium Quiz | SB, BB | todos | 0 a 15 | blinds curtos no late (20, −1,80bb) |
-| L2 | Late | RFI, Risk Premium Quiz | HJ, CO, BTN, SB | todos | 0 a 15 | shove demais no late (15, −0,61bb) |
 
 O slider de stack é o stack do hero. Spots com vilão curto dando shove entram pelo toggle AI.
 
