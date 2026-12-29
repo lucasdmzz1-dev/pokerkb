@@ -33,6 +33,19 @@ Os 5 drills da rotina são chamados de E1 a E5 em conversa, mas o tema de um slo
 - Relatório por drill: sempre filtrar por `treino`, nunca pelo nome do slot.
 - Painel de cada drill: limite por **Mãos = 100** (nunca Unlimited).
 
+## Renovação de 28/12/2026
+Base: 359 blunders (-35,41bb) em 2.912 mãos de early/mid das sessões diárias de 15 a 28/12/2026 (sem os drills). Os 5 temas não mudam: **E1, E2, E4, E5 e E7** (o E7 é o "E3" das conversas). Por 100 mãos, de 09-14/12 para 15-28/12:
+
+| Drill | Blunders | EV perdido (bb) | Blunders por 100 mãos |
+|---|---|---|---|
+| E2 | 83 | -7,34 | 2,05 -> 2,85 |
+| E4 | 63 (sem a SB) | -3,60 | 2,03 -> 2,16 |
+| E5 | 39 | -4,62 | 1,17 -> 1,34 |
+| E1 | 31 | -3,84 | 1,29 -> 1,06 |
+| E7 | 26 | -3,28 | 1,12 -> 0,89 |
+
+E2 é a prioridade (67 de 83 são fold demais; BB 36, BTN 25). Único ajuste: **SB entra no hero do E4** (RFI da SB acima de 15bb foi de 0,48 para 0,96 por 100 mãos; 28 blunders, -1,95bb, sem drill: 21 fold demais, 5 limp demais). Ao comparar rodadas do E4 com as anteriores, avisar que a definição mudou. A defesa curta até 15bb (E3 antigo, reserva) teve 23 blunders e -4,16bb: perde mais EV que o E7, mas aparece menos.
+
 ## Definição dos drills
 
 | ID | Fase | Cenário | Hero | Vilão | Stack do hero | Por quê (blunders, EV) |
@@ -40,7 +53,7 @@ Os 5 drills da rotina são chamados de E1 a E5 em conversa, mas o tema de um slo
 | E1 | Early + Mid | Facing RFI (NAI + AI) | SB | LJ, HJ, CO, BTN | 0 a 450 | SB contra open (32, −5,31bb) |
 | E2 | Early + Mid | Facing RFI (NAI) | BB, BTN, CO, HJ (HJ entrou em 14/12/2026; SB sai, já está no E1) | todos | 30 a 450 | defesa deep: fold e call demais (63, −5,72bb); HJ com 30bb+ tinha 14 blunders, −2,62bb sem drill |
 | E3 (reserva desde 14/12/2026) | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 0 a 15 | defesa com stack curto (27, −4,83bb); 26 blunders, −3,44bb nas diárias de 09 a 14/12; 7 rodadas sem tendência de queda |
-| E4 | Early + Mid | RFI | MP, LJ, HJ, CO, BTN | todos | 30 a 450 | abrir e foldar errado (42, −5,52bb) |
+| E4 | Early + Mid | RFI | MP, LJ, HJ, CO, BTN, SB (SB entrou em 28/12/2026) | todos | 30 a 450 | abrir e foldar errado (42, −5,52bb); 63 blunders nas diárias de 15 a 28/12 sem a SB |
 | E5 | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN, CO (CO entrou em 14/12/2026) | todos | 15 a 30 | defesa 15-30bb, faixa sem drill (71 blunders, −8,3bb nas diárias até 08/12/2026) |
 | E7 (volta aos 5 principais em 14/12/2026, antigo E5) | Early + Mid | Facing 3bet (NAI + AI) | todos | todos | 15 a 100 | call e fold depois do 3bet (59 blunders, −8,6bb nas diárias até 08/12/2026); 44 blunders, −5,46bb nas diárias de 09 a 14/12 (20 do SB, 23 call demais); passou o E3 nos dois critérios |
 | E6 | Early + Mid | RFI | UTG a BTN e SB | todos | 0 a 15 | shove demais ao abrir (19, −1,93bb) |

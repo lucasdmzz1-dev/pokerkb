@@ -47,6 +47,7 @@ Os dois gravam no mesmo `erros.csv`, mas com `treino` diferente, então não se 
 - **Rodada 20 (19/12/2026):** E1 `drill_E1-20` 19 blunders -3.52bb (sessao de 68 maos descartada). E2 `drill_E2-20` 14 blunders -0.77. E3 novo (Facing 3bet) `drill_E7-20` 9 blunders -1.42. E4 `drill_E4-20` 14 blunders -1.07. E5 `drill_E5-20` 15 blunders -1.19. Rodada 20 completa (E1 a E5, 71 blunders). Proxima: rodada 21.
 - **Rodada 21 (20/12/2026):** E1 `drill_E1-21` 7 blunders -0.39bb. E2 `drill_E2-21` 13 blunders -0.26. E3 novo (Facing 3bet) `drill_E7-21` 9 blunders -1.64. E4 `drill_E4-21` 12 blunders -0.39. E5 `drill_E5-21` 14 blunders -1.00. Rodada 21 completa (E1 a E5, 55 blunders). Proxima: rodada 22.
 - **Rodada 22 (27/12/2026):** E1 `drill_E1-22` 13 blunders -0.80bb. E2 `drill_E2-22` 10 blunders -0.45. E3 novo (Facing 3bet) `drill_E7-22` 15 blunders -2.96. E4 `drill_E4-22` 5 blunders -0.14. E5 `drill_E5-22` 11 blunders -0.90. Rodada 22 completa. Proxima: rodada 23.
+- **Renovação 28/12/2026:** mesmos 5 temas (E1, E2, E4, E5, E7); SB entra no hero do E4 (MP, LJ, HJ, CO, BTN, SB; 30 a 450). Prioridade: E2. Números em `drills.md`. Próxima rodada: 23.
 - Primeira volta dos 5 drills completa (E1 a E5). E6 é reserva; L1 e L2 do late ficam fora da rotina por ora.
 - Último commit: `a93ed92`. Tudo o que veio depois (`drills.md`, `ingerir.py`, `extrair.js`, `retomada-trainer.md`, ajustes do `analisar.py`) está no stage, sem commit. Só commitar quando o dono pedir.
 - Padrões que já apareceram (early/mid): fold demais e call demais na defesa de blind/BTN contra open, stack curto (≤10bb) é a faixa mais cara, SB contra open é o spot mais caro. Nenhum spot específico passou de 5 blunders ainda; menos que isso é indício, não conclusão.
@@ -88,7 +89,7 @@ Regras de interação: **nunca criar drills na aba DRILLS** (o dono disse "não 
 | E1 | Facing RFI (NAI+AI) | SB; vilão LJ, HJ, CO, BTN | 0 a 450 |
 | E2 | Facing RFI (só NAI) | BB, SB, BTN, CO | 30 a 450 |
 | E3 | Facing RFI (NAI+AI) | SB, BB, BTN | 0 a 15 |
-| E4 | RFI | MP, LJ, HJ, CO, BTN | 30 a 450 |
+| E4 | RFI | MP, LJ, HJ, CO, BTN, SB (desde 28/12/2026) | 30 a 450 |
 | E5 (desde 08/12/2026) | Facing RFI (NAI+AI) | SB, BB, BTN | 15 a 30 |
 | E7 (reserva, antigo E5) | Facing 3bet (NAI+AI) | todos | 15 a 100 |
 | E6 (reserva) | RFI | UTG a BTN e SB | 0 a 15 |
