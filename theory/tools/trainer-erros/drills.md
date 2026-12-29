@@ -49,18 +49,18 @@ E2 é a prioridade (67 de 83 são fold demais; BB 36, BTN 25). Único ajuste: **
 **E3 mais específico (28/12/2026, pedido do dono):** o slot E3 passa a ser **Facing 3bet só SB (hero) contra o BB (vilão)**, NAI + AI, stack 15 a 100, grava como `treino` = `drill_E8`, sessões `drill_E8-23` em diante. Base: 57 dos 118 blunders de Facing 3bet de todas as diárias de early/mid (48%), -3,48bb; 38 são call demais, 17 fold demais. Não comparar direto com o `drill_E7` (Facing 3bet de todas as posições), que sai da rotina.
 
 ## Drills de late por fase (29/12/2026)
-1 drill de late por dia, 100 mãos, em rodízio: L1F, L1I, L2F, L2I, L3F, L3I. Depois de 2 ou 3 voltas, a célula limpa sai e entra outra (Facing 3bet, SEMI FT ou bolha). No painel, "Late" é só ITM.
+1 drill de late por dia, 50 mãos (pedido do dono em 29/12/2026; os E1-E5 seguem com 100), em rodízio: F1, L1, F2, L2, F3, L3 (F = FT, L = ITM). Depois de 2 ou 3 voltas, a célula limpa sai e entra outra (Facing 3bet, SEMI FT ou bolha). No painel, "Late" é só ITM.
 
 | ID | Cenário | Hero | Vilão | Stack do hero | Fase (filtro Field Left) |
 |---|---|---|---|---|---|
-| L1F / L1I | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 0 a 15 | F: máx 9 / I: mín 19 |
-| L2F / L2I | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 15 a 30 | F: máx 9 / I: mín 19 |
-| L3F / L3I | RFI | HJ, CO, BTN, SB | (nenhum) | 0 a 15 | F: máx 9 / I: mín 19 |
+| F1 / L1 | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 0 a 15 | F: máx 9 / L: mín 19 |
+| F2 / L2 | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 15 a 30 | F: máx 9 / L: mín 19 |
+| F3 / L3 | RFI | HJ, CO, BTN, SB | (nenhum) | 0 a 15 | F: máx 9 / L: mín 19 |
 
-Painel: Vanilla + Bounty (PF 50%), só Late, só o cenário do drill (Squeeze desligado), sem filtro de % Field Left nem de tamanho do field, Risk Premium Aleatório, Mãos = 100, Instant, 1 mesa, Normal, RNG OFF, Timebank Off. Grava com `treino` = `drill_L1F` (etc.), sessões `drill_L1F-01` em diante.
-A conferir na 1a rodada: se Field Left máx 9 traz mesmo mãos de FINAL TABLE e se o hero SB aparece no L3 só com RFI ligado.
+Painel: Vanilla + Bounty (PF 50%), só Late, só o cenário do drill (Squeeze desligado), sem filtro de % Field Left nem de tamanho do field, Risk Premium Aleatório, Mãos = 50, Instant, 1 mesa, Normal, RNG OFF, Timebank Off. Grava com `treino` = `drill_F1`, `drill_L1` (etc.), sessões `drill_F1-01` em diante.
+A conferir na 1a rodada: se Field Left máx 9 traz mesmo mãos de FINAL TABLE e se o hero SB aparece no F3/L3 só com RFI ligado.
 
-Base (745 blunders de late, -77,7bb): Facing RFI até 15bb 145 (-27,2), 15-30bb 147 (-15,3), RFI até 15bb 114 (-7,2), todas as posições. L1 e L2 antigos (reserva, nunca jogados) são substituídos por estes.
+Base (745 blunders de late, -77,7bb): Facing RFI até 15bb 145 (-27,2), 15-30bb 147 (-15,3), RFI até 15bb 114 (-7,2), todas as posições. As definições antigas de L1 e L2 (reserva, nunca jogadas) são substituídas por estas.
 
 ## Definição dos drills
 
