@@ -406,9 +406,10 @@ const lista: Base[] = [
     tipo: T_HIGH,
     board: ["Jc", "9c", "Js", "8s", "Kd"],
     hero: ["5d", "6d"],
-    certa: "B100",
+    certa: "B70",
     classe: "Sem par",
-    porque: "sem par e sem melhora no river, o blefe vai de B100.",
+    porque:
+      "sem flush possível, o blefe com cartas baixas (abaixo de T-high) usa B70.",
   },
   {
     id: "m04",
@@ -474,7 +475,7 @@ const lista: Base[] = [
     certa: "B70",
     classe: "Q-high",
     porque:
-      "com quatro cartas para sequência e sem flush, o blefe sem blocker usa B70.",
+      "o river só faz sequência baixa, e conexão baixa isolada não leva o blefe a B100.",
   },
   {
     id: "m11",
@@ -553,7 +554,7 @@ const lista: Base[] = [
   {
     id: "m19",
     tipo: T_DOBRA,
-    board: ["8s", "2s", "5d", "6s", "6h"],
+    board: ["8s", "2c", "5d", "6s", "6h"],
     hero: ["Js", "As"],
     certa: "CHECK",
     classe: "A-high",
@@ -604,7 +605,7 @@ const lista: Base[] = [
     certa: "B100",
     classe: "Sem par",
     porque:
-      "com três ouros no board, o blefe sem par vai de B100, mesmo sem blocker.",
+      "exceção específica do trainer: blefa B100 mesmo sem blocker do flush.",
   },
   {
     id: "m25",
@@ -623,7 +624,7 @@ const lista: Base[] = [
     certa: "B100",
     classe: "Sem par",
     porque:
-      "com três copas no board, o blefe sem par vai de B100, mesmo sem blocker.",
+      "exceção específica do trainer: blefa B100 mesmo sem blocker do flush.",
   },
   {
     id: "m27",
@@ -651,7 +652,8 @@ const lista: Base[] = [
     hero: ["4h", "Qh"],
     certa: "B100",
     classe: "Q-high",
-    porque: "no board duplamente dobrado, o blefe com Q-high vai de B100.",
+    porque:
+      "exceção específica do trainer: blefa B100 mesmo sem blocker do flush.",
   },
   {
     id: "m30",
@@ -707,6 +709,81 @@ const lista: Base[] = [
     certa: "CHECK",
     classe: "Top pair",
     porque: "com quatro cartas para sequência, um par fica em check.",
+  },
+  // Correção do professor de 20/12/2026: t09 e t10 voltam com B70; p = exemplos do painel.
+  {
+    id: "t09",
+    tipo: T_FLUSH,
+    board: ["8d", "6s", "9c", "3d", "Kd"],
+    hero: ["4h", "7h"],
+    certa: "B70",
+    classe: "Sem par",
+    porque: "com flush possível e sem blocker do naipe, o blefe usa B70.",
+  },
+  {
+    id: "t10",
+    tipo: T_FLUSH,
+    board: ["Ad", "3d", "2d", "Ks", "Ts"],
+    hero: ["7s", "8s"],
+    certa: "B70",
+    classe: "Sem par",
+    porque: "com flush possível e sem blocker do naipe, o blefe usa B70.",
+  },
+  {
+    id: "p01",
+    tipo: T_FLUSH,
+    board: ["As", "3s", "6c", "8c", "Js"],
+    hero: ["9h", "7h"],
+    certa: "B70",
+    classe: "Sem par",
+    porque: "com flush possível e sem blocker do naipe, o blefe usa B70.",
+  },
+  {
+    id: "p02",
+    tipo: T_BLANK,
+    board: ["As", "3s", "6c", "8c", "2d"],
+    hero: ["9h", "7h"],
+    certa: "B70",
+    classe: "Sem par",
+    porque: "river blank usa B70.",
+  },
+  {
+    id: "p03",
+    tipo: T_FLUSH,
+    board: ["As", "3s", "6c", "8c", "Js"],
+    hero: ["Qs", "Th"],
+    certa: "B100",
+    classe: "Sem par",
+    porque: "com o blocker do flush possível (Q♠), o blefe usa B100.",
+  },
+  {
+    id: "r01",
+    tipo: T_BLANK,
+    board: ["Ac", "9h", "7c", "2c", "Qd"],
+    hero: ["5s", "8s"],
+    certa: "B70",
+    classe: "Sem par",
+    porque: "com flush possível e sem blocker do naipe, o blefe usa B70.",
+  },
+  {
+    id: "r02",
+    tipo: T_HIGH,
+    board: ["6d", "8h", "8s", "6c", "Ac"],
+    hero: ["4h", "Jh"],
+    certa: "B70",
+    classe: "Sem par",
+    porque:
+      "no board com dois pares, o J-high blefa B70 (gabarito do trainer).",
+  },
+  {
+    id: "r03",
+    tipo: T_FLUSH,
+    board: ["Td", "4c", "7d", "9c", "5c"],
+    hero: ["8h", "Kh"],
+    certa: "B100",
+    classe: "Sem par",
+    porque:
+      "exceção específica do trainer: blefa B100 mesmo sem blocker do flush.",
   },
 ]
 
@@ -988,10 +1065,10 @@ const extras: Base[] = [
     tipo: T_FLUSH,
     board: BD,
     hero: ["As", "9c"],
-    certa: "CHECK",
+    certa: "B70",
     classe: "Second pair",
     porque:
-      "second pair não aposta quando o river completa o flush sem melhorar a mão.",
+      "todo second pair aposta B70, sem corte por kicker e sem exigir river blank.",
   },
   // Dobra J-7-4-K-7
   {
@@ -1017,20 +1094,20 @@ const extras: Base[] = [
     tipo: T_DOBRA,
     board: BE,
     hero: ["9s", "8s"],
-    certa: "B100",
+    certa: "B70",
     classe: "Sem par",
     porque:
-      "na dobra do river, o blefe sem par vai de B100, inclusive com low cards.",
+      "sem flush possível, o blefe com cartas baixas (abaixo de T-high) usa B70.",
   },
   {
     id: "n32",
     tipo: T_DOBRA,
     board: BE,
     hero: ["5c", "3c"],
-    certa: "B100",
+    certa: "B70",
     classe: "Sem par",
     porque:
-      "na dobra do river, o blefe sem par vai de B100, inclusive com low cards.",
+      "sem flush possível, o blefe com cartas baixas (abaixo de T-high) usa B70.",
   },
   // Dama no river 7-4-2-9-Q
   {
@@ -1075,10 +1152,10 @@ const extras: Base[] = [
     tipo: T_HIGH,
     board: BF,
     hero: ["6h", "5h"],
-    certa: "B100",
+    certa: "B70",
     classe: "Sem par",
     porque:
-      "a carta alta nova leva o blefe sem par a B100, inclusive com low cards.",
+      "sem flush possível, o blefe com cartas baixas (abaixo de T-high) usa B70.",
   },
   {
     id: "n38",
@@ -1140,10 +1217,10 @@ const extras: Base[] = [
     tipo: T_HIGH,
     board: BG,
     hero: ["9h", "7h"],
-    certa: "B100",
+    certa: "B70",
     classe: "Sem par",
     porque:
-      "a carta alta nova leva o blefe sem par a B100, inclusive com low cards.",
+      "sem flush possível, o blefe com cartas baixas (abaixo de T-high) usa B70.",
   },
   {
     id: "n45",

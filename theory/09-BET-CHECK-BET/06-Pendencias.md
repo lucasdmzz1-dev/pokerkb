@@ -29,6 +29,16 @@ tags:
   - **Resolvido:** a mão 9 do trainer (B100 sem blocker, três do naipe no board) segue valendo; ver Regra 25.
   - Dúvida: o exercício 05 (88 na dobra) pode virar check pela regra de terceiro par. Confirmar com o coach.
 
+- Correção do professor de 20/12/2026 (prints do painel "BET Check bet") ainda não incorporada ao Guideline e às Regras; a prática do site já segue. Decisão de ampliar é do MAIN CHAT TEORIA:
+  - Todo second pair aposta B70, sem corte por kicker e sem exigir blank (mantidas as restrições de quatro cartas para sequência ou flush).
+  - Blefe já autorizado nos dinâmicos: com flush possível, B100 com blocker do naipe e B70 sem; sem flush possível, broadways B100 e cartas baixas B70. Substitui a Regra 12 (low cards no B100) e a Regra 25 (B100 sem blocker com três do naipe).
+  - Quatro cartas para sequência sem flush: dois melhores dois pares ou melhor em B70, sequências e blefes autorizados em B100. A mão 10 do trainer (9♦Q♣) segue em B70: o river 3♣ é conexão baixa isolada, que não autoriza pot.
+  - Mão 19 de `04-Exercicios.md`: o 2 do board é de paus (print original), não de espadas; com 2♠ o J♠A♠ seria flush e o check não faria sentido.
+
+- Trainer, board 6♦8♥8♠6♣A♣ com 4♥J♥: gabarito B70, mas a regra de 20/12 (sem flush possível, broadway B100) daria B100. A prática segue o trainer; confirmar com o professor o critério em board com dois pares.
+
+- Trainer, 28/12/2026: board T♦4♣7♦9♣5♣ com 8♥K♥ (sem blocker do flush) tem gabarito B100, pela "exceção específica confirmada" que o painel não detalha. As mãos 24, 26 e 29 de `04-Exercicios.md` voltaram para B100 na prática. Perguntar ao professor o critério da exceção.
+
 <!-- graphify-links:start -->
 
 ---
