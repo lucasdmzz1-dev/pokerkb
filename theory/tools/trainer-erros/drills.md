@@ -46,6 +46,8 @@ Base: 359 blunders (-35,41bb) em 2.912 mãos de early/mid das sessões diárias 
 
 E2 é a prioridade (67 de 83 são fold demais; BB 36, BTN 25). Único ajuste: **SB entra no hero do E4** (RFI da SB acima de 15bb foi de 0,48 para 0,96 por 100 mãos; 28 blunders, -1,95bb, sem drill: 21 fold demais, 5 limp demais). Ao comparar rodadas do E4 com as anteriores, avisar que a definição mudou. A defesa curta até 15bb (E3 antigo, reserva) teve 23 blunders e -4,16bb: perde mais EV que o E7, mas aparece menos.
 
+**E3 mais específico (28/12/2026, pedido do dono):** o slot E3 passa a ser **Facing 3bet só SB (hero) contra o BB (vilão)**, NAI + AI, stack 15 a 100, grava como `treino` = `drill_E8`, sessões `drill_E8-23` em diante. Base: 57 dos 118 blunders de Facing 3bet de todas as diárias de early/mid (48%), -3,48bb; 38 são call demais, 17 fold demais. Não comparar direto com o `drill_E7` (Facing 3bet de todas as posições), que sai da rotina.
+
 ## Definição dos drills
 
 | ID | Fase | Cenário | Hero | Vilão | Stack do hero | Por quê (blunders, EV) |
@@ -55,7 +57,8 @@ E2 é a prioridade (67 de 83 são fold demais; BB 36, BTN 25). Único ajuste: **
 | E3 (reserva desde 14/12/2026) | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN | todos | 0 a 15 | defesa com stack curto (27, −4,83bb); 26 blunders, −3,44bb nas diárias de 09 a 14/12; 7 rodadas sem tendência de queda |
 | E4 | Early + Mid | RFI | MP, LJ, HJ, CO, BTN, SB (SB entrou em 28/12/2026) | todos | 30 a 450 | abrir e foldar errado (42, −5,52bb); 63 blunders nas diárias de 15 a 28/12 sem a SB |
 | E5 | Early + Mid | Facing RFI (NAI + AI) | SB, BB, BTN, CO (CO entrou em 14/12/2026) | todos | 15 a 30 | defesa 15-30bb, faixa sem drill (71 blunders, −8,3bb nas diárias até 08/12/2026) |
-| E7 (volta aos 5 principais em 14/12/2026, antigo E5) | Early + Mid | Facing 3bet (NAI + AI) | todos | todos | 15 a 100 | call e fold depois do 3bet (59 blunders, −8,6bb nas diárias até 08/12/2026); 44 blunders, −5,46bb nas diárias de 09 a 14/12 (20 do SB, 23 call demais); passou o E3 nos dois critérios |
+| E7 (fora da rotina desde 28/12/2026, substituído pelo E8; voltou aos 5 principais em 14/12/2026, antigo E5) | Early + Mid | Facing 3bet (NAI + AI) | todos | todos | 15 a 100 | call e fold depois do 3bet (59 blunders, −8,6bb nas diárias até 08/12/2026); 44 blunders, −5,46bb nas diárias de 09 a 14/12 (20 do SB, 23 call demais); passou o E3 nos dois critérios |
+| E8 (slot E3 desde 28/12/2026) | Early + Mid | Facing 3bet (NAI + AI) | SB | BB | 15 a 100 | SB contra 3bet do BB (57 blunders, −3,48bb; 38 call demais) |
 | E6 | Early + Mid | RFI | UTG a BTN e SB | todos | 0 a 15 | shove demais ao abrir (19, −1,93bb) |
 | L1 | Late | Facing RFI (NAI + AI), Risk Premium Quiz | SB, BB | todos | 0 a 15 | blinds curtos no late (20, −1,80bb) |
 | L2 | Late | RFI, Risk Premium Quiz | HJ, CO, BTN, SB | todos | 0 a 15 | shove demais no late (15, −0,61bb) |
