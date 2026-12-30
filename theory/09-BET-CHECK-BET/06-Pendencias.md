@@ -39,6 +39,8 @@ tags:
 
 - Trainer, 28/12/2026: board T♦4♣7♦9♣5♣ com 8♥K♥ (sem blocker do flush) tem gabarito B100, pela "exceção específica confirmada" que o painel não detalha. As mãos 24, 26 e 29 de `04-Exercicios.md` voltaram para B100 na prática. Perguntar ao professor o critério da exceção.
 
+- Trainer atualizado (visto em 30/12/2026): a mão 5 de `04-Exercicios.md` (8♠9♠ em 3♦6♣7♦3♠3♣) passou de CHECK para B70. A prática segue o gabarito novo.
+
 <!-- graphify-links:start -->
 
 ---

@@ -425,10 +425,10 @@ const lista: Base[] = [
     tipo: T_DOBRA,
     board: ["3d", "6c", "7d", "3s", "3c"],
     hero: ["8s", "9s"],
-    certa: "CHECK",
+    certa: "B70",
     classe: "Trinca do board",
     porque:
-      "a trinca do board feita no river não é trinca própria, e 8-9 são low cards conectadas: check.",
+      "a trinca é só do board; sem flush possível, o blefe com cartas baixas usa B70.",
   },
   {
     id: "m06",
