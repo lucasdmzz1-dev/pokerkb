@@ -48,7 +48,9 @@ Os dois gravam no mesmo `erros.csv`, mas com `treino` diferente, então não se 
 - **Rodada 21 (20/12/2026):** E1 `drill_E1-21` 7 blunders -0.39bb. E2 `drill_E2-21` 13 blunders -0.26. E3 novo (Facing 3bet) `drill_E7-21` 9 blunders -1.64. E4 `drill_E4-21` 12 blunders -0.39. E5 `drill_E5-21` 14 blunders -1.00. Rodada 21 completa (E1 a E5, 55 blunders). Proxima: rodada 22.
 - **Rodada 22 (27/12/2026):** E1 `drill_E1-22` 13 blunders -0.80bb. E2 `drill_E2-22` 10 blunders -0.45. E3 novo (Facing 3bet) `drill_E7-22` 15 blunders -2.96. E4 `drill_E4-22` 5 blunders -0.14. E5 `drill_E5-22` 11 blunders -0.90. Rodada 22 completa. Proxima: rodada 23.
 - **Renovação 28/12/2026:** temas E1, E2, E4, E5 e E8 (o E8, Facing 3bet só SB contra BB, é o "E3" das conversas e substitui o E7; `treino` = `drill_E8`, sessões `drill_E8-23` em diante); SB entra no hero do E4 (MP, LJ, HJ, CO, BTN, SB; 30 a 450). Prioridade: E2. Números em `drills.md`. Próxima rodada: 23.
+- **Drills de late por fase (29/12/2026):** 1 por dia em rodízio (F1, L1, F2, L2, F3, L3; F = FT, L = ITM), definição em `drills.md`. `extrair.js` passou a gravar a coluna `fase` (FT, SEMI FT ou vazio) como último campo; usar nas diárias também. No histórico de late sem a coluna, `restantes` vazio = FINAL TABLE ou SEMI FT.
 - **Rodada 23 (28 e 29/12/2026):** E1 `drill_E1-23` 9 blunders -0.62bb. E2 `drill_E2-23` 9 blunders -0.44. E3 novo (Facing 3bet SB x BB) `drill_E8-23` 23 blunders -4.87 (fold demais 18). E4 `drill_E4-23` 12 blunders -0.65. E5 `drill_E5-23` 10 blunders -0.35. Rodada 23 completa (E1 a E5, 63 blunders). Proxima: rodada 24.
+- **Rodada 24 (29/12/2026):** E1 `drill_E1-24` 12 blunders -3.50bb. E2 `drill_E2-24` 14 blunders -0.63. E3 (SB x BB) `drill_E8-24` 19 blunders -3.79. E4 `drill_E4-24` 12 blunders -0.28. E5 `drill_E5-24` 12 blunders -4.65. Rodada 24 completa (E1 a E5, 69 blunders). Proxima: rodada 25.
 - Primeira volta dos 5 drills completa (E1 a E5). E6 é reserva; L1 e L2 do late ficam fora da rotina por ora.
 - Último commit: `a93ed92`. Tudo o que veio depois (`drills.md`, `ingerir.py`, `extrair.js`, `retomada-trainer.md`, ajustes do `analisar.py`) está no stage, sem commit. Só commitar quando o dono pedir.
 - Padrões que já apareceram (early/mid): fold demais e call demais na defesa de blind/BTN contra open, stack curto (≤10bb) é a faixa mais cara, SB contra open é o spot mais caro. Nenhum spot específico passou de 5 blunders ainda; menos que isso é indício, não conclusão.
@@ -95,7 +97,7 @@ Regras de interação: **nunca criar drills na aba DRILLS** (o dono disse "não 
 | E7 (reserva, antigo E5) | Facing 3bet (NAI+AI) | todos | 15 a 100 |
 | E8 (slot E3 desde 28/12/2026) | Facing 3bet (NAI+AI) | SB; vilão BB | 15 a 100 |
 | E6 (reserva) | RFI | UTG a BTN e SB | 0 a 15 |
-| L1 / L2 (late) | Facing RFI curto / RFI curto, Risk Premium Quiz | SB, BB / HJ, CO, BTN, SB | 0 a 15 |
+| F1-F3 e L1-L3 (late, desde 29/12/2026) | ver "Drills de late por fase" em `drills.md` | | |
 
 Ordem de rotina: E1, E2, E3, E4, E5. Um drill de cada vez: configurar, o dono joga as 100 mãos, avisa, o chat lê e grava, e depois configura o próximo. Comparar sempre com a rodada anterior do mesmo drill (taxa de blunders por 100 mãos).
 
